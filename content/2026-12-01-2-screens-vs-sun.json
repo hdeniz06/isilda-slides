@@ -1,5 +1,5 @@
 {
-  "id": "2026-12-01-2-phone-blue-light",
+  "id": "2026-12-01-2-screens-vs-sun",
   "title": "Phone blue light myth",
   "date": "2026-12-01",
   "slot": 2,
@@ -26,7 +26,7 @@
       "num": 2,
       "title": "Visible light still *counts*",
       "body": "Research links the sun's visible light to dark spots, especially on deeper skin tones. Tinted mineral sunscreens with *iron oxides* help block it.",
-      "photo": "sunscreen cream hand"
+      "photo": "sunscreen bottle"
     },
     {
       "type": "point",
@@ -39,7 +39,7 @@
       "type": "list",
       "title": "What to *actually* do",
       "items": ["Broad-spectrum SPF every morning", "A *tinted* formula if dark spots bother you", "SPF near windows too, UVA passes glass", "Wipe your phone screen"],
-      "photo": "woman applying sunscreen face"
+      "photo": "woman sunny window"
     },
     {
       "type": "app",
