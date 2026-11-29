@@ -5299,5 +5299,41 @@
   "url": "https://pixabay.com/photos/goddess-statue-head-sculpture-185457/",
   "photographer": "LeeTravathan",
   "provider": "pixabay"
+ },
+ "px-4542275": {
+  "slideshow": "2026-12-01-2-phone-blue-light",
+  "slide": 1,
+  "query": "woman scrolling smartphone",
+  "src": "https://pixabay.com/get/g3899358e1eb69868d71a323aeba4550839104996b4352da1a5f414f772a119b8c997bf77a73693b7895b2740eb2deb003ca6a69f0439727007c8448d30a22b45_1280.jpg",
+  "url": "https://pixabay.com/photos/instagram-technology-smartphone-4542275/",
+  "photographer": "enb2max",
+  "provider": "pixabay"
+ },
+ "px-7123447": {
+  "slideshow": "2026-12-01-2-phone-blue-light",
+  "slide": 2,
+  "query": "woman walking sunlight street",
+  "src": "https://pixabay.com/get/ge2573a799fb5ebf98686839eb1596d98856dfaad3748b0646c8a9560c03724cf6ac74b027b9f87ee986fd375cab14d951af5ae6299a5c82acc229baf6e54d963_1280.jpg",
+  "url": "https://pixabay.com/photos/woman-sunglasses-walking-sidewalk-7123447/",
+  "photographer": "Surprising_Media",
+  "provider": "pixabay"
+ },
+ "px-2763644": {
+  "slideshow": "2026-12-01-2-phone-blue-light",
+  "slide": 3,
+  "query": "sunscreen cream hand",
+  "src": "https://pixabay.com/get/gdf006632efb88dbe99413827451d6214ef1648bd1ea53f93277cef69f817ea7782cb0925de774b0560e326b1856f7b7b826a9a8c13088681ed9a383feea2e280_1280.png",
+  "url": "https://pixabay.com/photos/ice-cream-summer-yummy-2763644/",
+  "photographer": "Alexas_Fotos",
+  "provider": "pixabay"
+ },
+ "px-9315452": {
+  "slideshow": "2026-12-01-2-phone-blue-light",
+  "slide": 4,
+  "query": "woman smartphone call",
+  "src": "https://pixabay.com/get/gb683f75c44457a64cc84b539513b9dd13dfd674c56697755021c750b211b20e342738e30d428d605b6a98862c8508c58dfa2aa3df7084655ce022d7d38650cc0_1280.jpg",
+  "url": "https://pixabay.com/photos/woman-phone-call-talk-girl-casual-9315452/",
+  "photographer": "Surprising_Media",
+  "provider": "pixabay"
  }
 }
