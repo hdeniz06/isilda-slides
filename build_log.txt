@@ -1,8 +1,8 @@
-slide 1: pixabay px-4542275 (woman scrolling smartphone)
-slide 2: pixabay px-7123447 (woman walking sunlight street)
-slide 3: pixabay px-2763644 (sunscreen cream hand)
-slide 4: pixabay px-9315452 (woman smartphone call)
-slide 5: no photo for 'woman applying sunscreen face', rendering without
+slide 1: pixabay px-7291892 (woman scrolling smartphone)
+slide 2: pixabay px-4361006 (woman walking sunlight street)
+slide 3: pixabay px-5478092 (sunscreen bottle)
+slide 4: pixabay px-19148 (woman smartphone call)
+slide 5: pixabay px-5095383 (woman sunny window)
 slide 6: app screenshot 0
 slide 6: app screenshot 0 (tr)
-rendered 2026-12-01-2-phone-blue-light en+tr
+rendered 2026-12-01-2-screens-vs-sun en+tr
