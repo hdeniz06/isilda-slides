@@ -1,0 +1,79 @@
+{
+  "id": "2026-12-01-2-phone-blue-light-myth",
+  "title": "Phone blue light myth",
+  "date": "2026-12-01",
+  "slot": 2,
+  "style": "photo",
+  "hook_formula": "F5",
+  "mentions_app": true,
+  "caption": "Scary posts about phone blue light ruining your skin are everywhere, but screens give off only a small fraction of the visible light you get from the sun. The habits that matter are a lot less dramatic: daily sunscreen, a tinted formula if dark spots bother you, and a clean phone screen. Did you ever buy something just for blue light? #bluelight #sunscreen #skincaremyths #skincaretips #skintok",
+  "slides": [
+    {
+      "type": "hook",
+      "text": "Phone blue light isn't your skin's *real* problem",
+      "sub": "#3 is the phone habit that matters",
+      "photo": "woman using phone bed"
+    },
+    {
+      "type": "point",
+      "num": 1,
+      "title": "The sun *outshines* your screen",
+      "body": "Screens give off only a small fraction of the visible light you get from daylight. Ten minutes outside beats hours of scrolling.",
+      "photo": "woman walking sunlight street"
+    },
+    {
+      "type": "point",
+      "num": 2,
+      "title": "Visible light still *counts*",
+      "body": "Research links the sun's visible light to dark spots, especially on deeper skin tones. Tinted mineral sunscreens with *iron oxides* help block it.",
+      "photo": "sunscreen cream hand"
+    },
+    {
+      "type": "point",
+      "num": 3,
+      "title": "Your phone *touches* your face",
+      "body": "Calls press the screen against your cheek, along with oil, makeup and whatever your hands carried. Wipe it down regularly.",
+      "photo": "woman talking on phone"
+    },
+    {
+      "type": "list",
+      "title": "What to *actually* do",
+      "items": ["Broad-spectrum SPF every morning", "A *tinted* formula if dark spots bother you", "SPF near windows too, UVA passes glass", "Wipe your phone screen"],
+      "photo": "woman applying sunscreen face"
+    },
+    {
+      "type": "app",
+      "title": "Less panic, more facts. *Glowtrack* scans your skin and tracks your skin score *week by week*.",
+      "screenshot": 0
+    }
+  ],
+  "tr": {
+    "title": "Telefonun mavi ışığı efsanesi",
+    "caption": "Telefonun mavi ışığının cildini mahvettiğini söyleyen korkutucu videolar her yerde, ama ekranlar güneşten aldığın görünür ışığın çok küçük bir kısmını veriyor. Asıl önemli olanlar çok daha sıradan: her gün güneş kremi, leke derdin varsa renkli bir formül ve temiz bir telefon ekranı. Sen hiç sırf mavi ışık için ürün aldın mı? #ciltbakımı #ciltbakimi #güneşkremi #maviışık #skincaremyths",
+    "slides": [
+      {
+        "text": "Cildinin *asıl* derdi telefonun mavi ışığı değil",
+        "sub": "3. madde gerçekten önemli olan telefon alışkanlığı"
+      },
+      {
+        "title": "Güneş ekranını *açık ara* geçer",
+        "body": "Ekranlar gün ışığından aldığın görünür ışığın çok küçük bir kısmını verir. On dakika dışarıda olmak saatlerce telefona bakmaktan fazlası."
+      },
+      {
+        "title": "Görünür ışık yine de *önemli*",
+        "body": "Araştırmalar güneşin görünür ışığını lekelerle ilişkilendiriyor, özellikle koyu tenlerde. *Demir oksitli* renkli mineral güneş kremleri bunu engellemeye yardım eder."
+      },
+      {
+        "title": "Telefonun *yüzüne* değiyor",
+        "body": "Konuşurken ekran yanağına yapışır; üstünde yağ, makyaj ve ellerinden geçen her şey var. Düzenli olarak sil."
+      },
+      {
+        "title": "*Asıl* yapman gerekenler",
+        "items": ["Her sabah geniş spektrumlu SPF", "Leke derdin varsa *renkli* formül", "Pencere kenarında da SPF, UVA camdan geçer", "Telefon ekranını sil"]
+      },
+      {
+        "title": "Panik değil, bilgi. *Işılda* cildini tarar ve cilt skorunu *hafta hafta* takip eder."
+      }
+    ]
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "id": "2026-12-01-1-blackheads-or-filaments",
+  "title": "Blackheads or filaments?",
+  "date": "2026-12-01",
+  "slot": 1,
+  "style": "photo",
+  "hook_formula": "F4",
+  "mentions_app": true,
+  "caption": "Most of the tiny dots on your nose aren't clogged pores at all. They're sebaceous filaments, a normal part of how skin moves oil to the surface, and squeezing them only makes them come back angrier. Here's how to tell them apart from real blackheads and what keeps both less visible. Did you think yours were blackheads too? #blackheads #poreskincare #skincaretips #oilyskin #skintok",
+  "slides": [
+    {
+      "type": "hook",
+      "text": "Those dots on your nose aren't *blackheads* if…",
+      "sub": "slide 3 is the 5-second check",
+      "photo": "woman nose closeup mirror"
+    },
+    {
+      "type": "point",
+      "num": 1,
+      "title": "Meet *sebaceous filaments*",
+      "body": "They're tiny channels that guide oil to your skin's surface. Everyone has them, mostly on the nose, chin and forehead.",
+      "photo": "woman looking mirror skin"
+    },
+    {
+      "type": "point",
+      "num": 2,
+      "title": "The *color* check",
+      "body": "Filaments look grey or tan, sit flat and appear in even clusters. Blackheads are darker, often slightly raised, and fewer.",
+      "photo": "face skin texture closeup"
+    },
+    {
+      "type": "point",
+      "num": 3,
+      "title": "Why *squeezing* backfires",
+      "body": "You'll pull out a pale, waxy strand, and the pore refills within weeks. Pinching also irritates skin and can leave marks.",
+      "photo": "woman bathroom mirror morning"
+    },
+    {
+      "type": "list",
+      "title": "What keeps them *less visible*",
+      "items": ["Gentle cleansing, morning and night", "A salicylic acid (*BHA*) product a few times a week", "A non-comedogenic moisturizer", "Hands off, no pinching"],
+      "photo": "skincare serum bottle"
+    },
+    {
+      "type": "app",
+      "title": "Done staring at your nose? *Glowtrack* scans your skin and builds a routine for your *T-zone*.",
+      "screenshot": 0
+    }
+  ],
+  "tr": {
+    "title": "Siyah nokta mı, filament mi?",
+    "caption": "Burnundaki minik noktaların çoğu aslında tıkalı gözenek değil. Bunlar sebase filament; cildin yağı yüzeye taşıdığı normal kanallar ve sıktıkça daha da belirginleşip geri geliyorlar. Gerçek siyah noktadan nasıl ayırt edeceğini ve ikisini de daha az görünür yapan şeyleri anlattım. Sen de onları siyah nokta mı sanıyordun? #ciltbakımı #ciltbakimi #siyahnokta #gözenek #skincare",
+    "slides": [
+      {
+        "text": "Burnundaki noktalar *siyah nokta* değilse…",
+        "sub": "3. slaytta 5 saniyelik kontrol var"
+      },
+      {
+        "title": "Tanış: *sebase filament*",
+        "body": "Cildin yağı yüzeye taşıdığı minik kanallar. Herkeste var, en çok burunda, çenede ve alında görünür."
+      },
+      {
+        "title": "*Renk* kontrolü",
+        "body": "Filamentler gri ya da ten rengidir, düz durur ve düzenli kümeler halinde görünür. Siyah noktalar daha koyu, hafif kabarık ve daha azdır."
+      },
+      {
+        "title": "*Sıkmak* neden ters teper",
+        "body": "Soluk, mumsu bir şerit çıkar ve gözenek birkaç haftada yeniden dolar. Sıkmak cildi tahriş eder, iz de bırakabilir."
+      },
+      {
+        "title": "Onları *daha az belli* eden şeyler",
+        "items": ["Sabah akşam nazik temizlik", "Haftada birkaç kez salisilik asit (*BHA*)", "Gözenek tıkamayan bir nemlendirici", "Ellerini çek, sıkmak yok"]
+      },
+      {
+        "title": "Burnuna bakmaktan yoruldun mu? *Işılda* cildini tarar ve *T bölgene* göre rutin çıkarır."
+      }
+    ]
+  }
+}
