@@ -1,9 +1,16 @@
-slide 1: reused pixabay photo
-slide 2: reused pixabay photo
-slide 3: reused pixabay photo
-slide 4: reused pixabay photo
-slide 5: pixabay px-6359060 (face cream)
-slide 6: reused pixabay photo
-slide 7: app screenshot 0
-slide 7: app screenshot 0 (tr)
-rendered 2026-11-30-1-humidifier-mistakes en+tr
+slide 1: pixabay px-2306334 (woman nose closeup mirror)
+slide 2: pixabay px-2498663 (woman looking mirror skin)
+slide 3: pixabay px-909341 (face skin texture closeup)
+slide 4: pixabay px-2907130 (woman bathroom mirror morning)
+slide 5: pixabay px-10181985 (skincare serum bottle)
+slide 6: app screenshot 0
+slide 6: app screenshot 0 (tr)
+rendered 2026-12-01-1-blackheads-or-filaments en+tr
+slide 1: pixabay px-7892509 (woman using phone bed)
+slide 2: pixabay px-5623207 (woman walking sunlight street)
+slide 3: pixabay px-4265726 (sunscreen cream hand)
+slide 4: pixabay px-3316429 (woman talking on phone)
+slide 5: pixabay px-185457 (woman applying sunscreen face)
+slide 6: app screenshot 0
+slide 6: app screenshot 0 (tr)
+rendered 2026-12-01-2-phone-blue-light-myth en+tr
