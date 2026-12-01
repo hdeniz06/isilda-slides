@@ -1,32 +1,8 @@
-slide 1: no photo for 'woman applying face cream', rendering without
-slide 2: pixabay px-8280809 (skincare gel texture)
-slide 3: pixabay px-551554 (moisturizer cream jar)
-slide 4: pixabay px-6663373 (woman touching cheek mirror)
-slide 5: pixabay px-10579974 (woman dry skin winter)
+slide 1: pixabay px-6629592 (face cream)
+slide 2: reused pixabay photo
+slide 3: reused pixabay photo
+slide 4: reused pixabay photo
+slide 5: reused pixabay photo
 slide 6: app screenshot 0
 slide 6: app screenshot 0 (tr)
 rendered 2026-12-02-1-gel-vs-cream en+tr
-slide 1: pixabay px-698988 (woman blowing nose tissue)
-slide 2: pixabay px-18656 (tissue box table)
-slide 3: pixabay px-10502958 (soft white tissues)
-slide 4: pixabay px-7288718 (lip balm jar)
-slide 5: pixabay px-7089300 (gentle cleanser bottle)
-slide 6: app screenshot 0
-slide 6: app screenshot 0 (tr)
-rendered 2026-12-02-2-tissue-nose-skin en+tr
-slide 1: pixabay px-597173 (woman looking mirror face)
-slide 2: pixabay px-5577956 (woman touching face)
-slide 3: pixabay px-4743443 (hands washing soap)
-slide 4: pixabay px-3516261 (woman skin closeup)
-slide 5: pixabay px-7463137 (pimple patch face)
-slide 6: app screenshot 0
-slide 6: app screenshot 0 (tr)
-rendered 2026-12-03-1-stop-popping en+tr
-slide 1: pixabay px-3262547 (sunscreen bottle hand)
-slide 2: pixabay px-7461797 (woman sunlight face)
-slide 3: pixabay px-852766 (applying sunscreen face)
-slide 4: pixabay px-6800571 (woman swimming pool)
-slide 5: pixabay px-9474607 (sunscreen tube table)
-slide 6: app screenshot 0
-slide 6: app screenshot 0 (tr)
-rendered 2026-12-03-2-sunscreen-label-3-things en+tr
