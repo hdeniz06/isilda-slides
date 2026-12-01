@@ -1,0 +1,89 @@
+{
+  "id": "2026-12-03-1-stop-popping",
+  "title": "Stop popping pimples",
+  "date": "2026-12-03",
+  "slot": 1,
+  "style": "photo",
+  "hook_formula": "F3",
+  "mentions_app": true,
+  "caption": "Squeezing a pimple feels like a quick fix, especially before a party, but it can push the gunk deeper, make the spot angrier and leave a dark mark that lasts far longer than the pimple did. Hands off is the boring answer, and the one that saves you weeks. Are you a popper or a patcher? #pimples #breakouts #skincaretips #skincare #skintok",
+  "slides": [
+    {
+      "type": "hook",
+      "text": "Stop *squeezing* that pimple before the party",
+      "sub": "slide 3 is why it lasts longer",
+      "photo": "woman looking mirror face"
+    },
+    {
+      "type": "point",
+      "num": 1,
+      "title": "You push it *deeper*",
+      "body": "Squeezing can force oil and bacteria further into the skin, so the spot gets more swollen and red, not less.",
+      "photo": "woman touching face"
+    },
+    {
+      "type": "point",
+      "num": 2,
+      "title": "Your fingers aren't *clean*",
+      "body": "Hands carry dirt and bacteria all day. Pressing them onto an open spot adds more of both.",
+      "photo": "hands washing soap"
+    },
+    {
+      "type": "point",
+      "num": 3,
+      "title": "The *mark* outlasts the pimple",
+      "body": "Picking makes dark spots and scars more likely. A pimple fades in days; a mark can stay for *months*.",
+      "photo": "woman skin closeup"
+    },
+    {
+      "type": "list",
+      "title": "What to do *instead*",
+      "items": [
+        "Hands off, phone away from the mirror",
+        "Cover it with a pimple patch",
+        "Keep your routine gentle, no extra scrubbing",
+        "See a dermatologist for painful, deep spots"
+      ],
+      "photo": "pimple patch face"
+    },
+    {
+      "type": "app",
+      "title": "Hands off, phone up. *Glowtrack* scans your skin and builds a *gentle* routine for breakout-prone days.",
+      "screenshot": 0
+    }
+  ],
+  "tr": {
+    "title": "Sivilceyi sıkmayı bırak",
+    "caption": "Sivilceyi sıkmak hızlı çözüm gibi gelir, özellikle bir davetten önce. Ama içindekini daha derine itebilir, sivilceyi daha da kızartır ve sivilceden çok daha uzun kalan bir leke bırakabilir. Elini çekmek sıkıcı cevap, ama sana haftalar kazandırır. Sen sıkanlardan mısın, bant yapıştıranlardan mı? #ciltbakımı #ciltbakimi #sivilce #ciltbakımıtüyoları #skincaretips",
+    "slides": [
+      {
+        "text": "Davetten önce o sivilceyi *sıkma*",
+        "sub": "neden daha uzun sürdüğü 3. slaytta"
+      },
+      {
+        "title": "Onu *daha derine* itiyorsun",
+        "body": "Sıkmak yağı ve bakterileri cildin daha içine itebilir; sivilce küçülmek yerine daha çok şişer ve kızarır."
+      },
+      {
+        "title": "Parmakların *temiz* değil",
+        "body": "Eller gün boyu kir ve bakteri taşır. Açık bir sivilceye bastırmak ikisini de artırır."
+      },
+      {
+        "title": "*Leke* sivilceden uzun kalır",
+        "body": "Sıkmak koyu leke ve iz riskini artırır. Sivilce birkaç günde geçer, leke *aylarca* kalabilir."
+      },
+      {
+        "title": "Bunun *yerine* yap",
+        "items": [
+          "Elini çek, aynadan uzaklaş",
+          "Üstüne sivilce bandı yapıştır",
+          "Rutinini nazik tut, ekstra ovalama yok",
+          "Ağrılı, derin sivilceler için dermatoloğa git"
+        ]
+      },
+      {
+        "title": "Elini çek, telefonu al. *Işılda* cildini tarar ve sivilceye yatkın günler için *nazik* bir rutin hazırlar."
+      }
+    ]
+  }
+}

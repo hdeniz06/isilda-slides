@@ -1,0 +1,87 @@
+{
+  "id": "2026-12-03-2-sunscreen-label-3-things",
+  "title": "Sunscreen label: 3 things",
+  "date": "2026-12-03",
+  "slot": 2,
+  "style": "photo",
+  "hook_formula": "F11",
+  "mentions_app": true,
+  "caption": "Sunscreen bottles are covered in claims, but in the US only a few words on the label are regulated and actually tell you how you're protected. Broad spectrum, the SPF number and water resistance with a time limit are the ones to check, and winter is no reason to skip them. What do you look at first when you buy sunscreen? #sunscreen #spf #skincaretips #winterskincare #skintok",
+  "slides": [
+    {
+      "type": "hook",
+      "text": "Your sunscreen label: only *3 things* matter",
+      "sub": "#3 has a time limit",
+      "photo": "sunscreen bottle hand"
+    },
+    {
+      "type": "point",
+      "num": 1,
+      "title": "*Broad spectrum*",
+      "body": "It means protection from both UVA and UVB rays. Without these words, you only know about sunburn protection.",
+      "photo": "woman sunlight face"
+    },
+    {
+      "type": "point",
+      "num": 2,
+      "title": "SPF *30* or higher",
+      "body": "SPF measures protection from UVB. SPF 30 or higher is the common recommendation for daily use, winter included.",
+      "photo": "applying sunscreen face"
+    },
+    {
+      "type": "point",
+      "num": 3,
+      "title": "Water resistant: *40 or 80* minutes",
+      "body": "No sunscreen is waterproof. The label tells you how long it lasts while swimming or sweating, then reapply.",
+      "photo": "woman swimming pool"
+    },
+    {
+      "type": "list",
+      "title": "Also worth a *glance*",
+      "items": [
+        "The expiration date",
+        "Enough for your face and neck",
+        "A texture you'll *actually* wear daily"
+      ],
+      "photo": "sunscreen tube table"
+    },
+    {
+      "type": "app",
+      "title": "Label checked. *Glowtrack* scans your skin and builds the *morning routine* your SPF finishes.",
+      "screenshot": 0
+    }
+  ],
+  "tr": {
+    "title": "Güneş kremi etiketi: 3 şey",
+    "caption": "Güneş kremi şişeleri iddialarla dolu, ama etiketteki sadece birkaç ifade seni nasıl koruduğunu gerçekten söylüyor. Geniş spektrum, SPF değeri ve süresi yazılı suya dayanıklılık bakman gerekenler; kış da bunları atlamak için bahane değil. Güneş kremi alırken ilk neye bakıyorsun? #ciltbakımı #ciltbakimi #güneşkremi #spf #skincaretips",
+    "slides": [
+      {
+        "text": "Güneş kremi etiketinde sadece *3 şey* önemli",
+        "sub": "3. maddenin bir süre sınırı var"
+      },
+      {
+        "title": "*Geniş spektrum*",
+        "body": "UVA ve UVB ışınlarına karşı koruma demek. Bu ifade yoksa sadece güneş yanığına karşı korumayı biliyorsun."
+      },
+      {
+        "title": "SPF *30* veya üstü",
+        "body": "SPF, UVB'ye karşı korumayı ölçer. Günlük kullanım için yaygın öneri SPF 30 ve üstü, kış dahil."
+      },
+      {
+        "title": "Suya dayanıklı: *40 ya da 80* dakika",
+        "body": "Su geçirmez güneş kremi yok. Etiket yüzerken ya da terlerken ne kadar dayandığını söyler, sonra yeniden sür."
+      },
+      {
+        "title": "Bunlara da *bir göz at*",
+        "items": [
+          "Son kullanma tarihi",
+          "Yüzüne ve boynuna yetecek miktar",
+          "Her gün *gerçekten* süreceğin bir doku"
+        ]
+      },
+      {
+        "title": "Etiket tamam. *Işılda* cildini tarar ve güneş kreminle biten *sabah rutinini* hazırlar."
+      }
+    ]
+  }
+}

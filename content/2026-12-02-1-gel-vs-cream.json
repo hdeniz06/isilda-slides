@@ -1,0 +1,89 @@
+{
+  "id": "2026-12-02-1-gel-vs-cream",
+  "title": "Gel vs cream moisturizer",
+  "date": "2026-12-02",
+  "slot": 1,
+  "style": "photo",
+  "hook_formula": "F7",
+  "mentions_app": true,
+  "caption": "Cold air and indoor heating pull water out of your skin, so the light gel that worked all summer can start to feel like nothing by December. Gel and cream moisturizers aren't better or worse, they just do different jobs, and plenty of people need a bit of both. Which one is in your routine right now? #moisturizer #winterskincare #dryskin #skincaretips #skintok",
+  "slides": [
+    {
+      "type": "hook",
+      "text": "Gel or cream: which one is *yours* now?",
+      "sub": "slide 4 is the trick for mixed skin",
+      "photo": "woman applying face cream"
+    },
+    {
+      "type": "point",
+      "num": 1,
+      "title": "Gels are mostly *water*",
+      "body": "Light, fast-absorbing and rarely greasy. Great for oily skin, humid weather and mornings under SPF or makeup.",
+      "photo": "skincare gel texture"
+    },
+    {
+      "type": "point",
+      "num": 2,
+      "title": "Creams *seal* moisture in",
+      "body": "Richer formulas with ingredients like *ceramides*, shea butter or petrolatum slow water loss. That's what dry winter air calls for.",
+      "photo": "moisturizer cream jar"
+    },
+    {
+      "type": "point",
+      "num": 3,
+      "title": "Oily T-zone, *dry cheeks*? Use both",
+      "body": "Gel on the shiny areas, cream where you get tight or flaky. Nobody says one face needs one jar.",
+      "photo": "woman touching cheek mirror"
+    },
+    {
+      "type": "list",
+      "title": "Time to switch to *cream* if…",
+      "items": [
+        "Your skin feels tight an hour after moisturizing",
+        "Flakes show up around your nose",
+        "Makeup clings to dry patches",
+        "Your heater runs all day"
+      ],
+      "photo": "woman dry skin winter"
+    },
+    {
+      "type": "app",
+      "title": "Gel or cream? *Glowtrack* scans your skin and builds a routine with the *right texture* for it.",
+      "screenshot": 0
+    }
+  ],
+  "tr": {
+    "title": "Jel mi krem mi",
+    "caption": "Soğuk hava ve kaloriferler cildindeki suyu çekiyor; yaz boyunca yeten hafif jel Aralık'ta sürdüğünü bile hissettirmeyebilir. Jel ve krem nemlendirici birbirinden iyi ya da kötü değil, farklı işler yapıyorlar ve çoğu kişinin ikisine de biraz ihtiyacı var. Sen şu an hangisini kullanıyorsun? #ciltbakımı #ciltbakimi #nemlendirici #kışcildi #skincaretips",
+    "slides": [
+      {
+        "text": "Jel mi krem mi: şimdi *sana* hangisi lazım?",
+        "sub": "karma cilt için taktik 4. slaytta"
+      },
+      {
+        "title": "Jelin büyük kısmı *su*",
+        "body": "Hafif, hızlı emilir, nadiren yağlı his bırakır. Yağlı cilt, nemli hava ve güneş kremi ya da makyaj altı için ideal."
+      },
+      {
+        "title": "Krem nemi *hapseder*",
+        "body": "*Seramid*, shea yağı veya vazelin gibi içerikli zengin formüller su kaybını yavaşlatır. Kışın kuru havası tam bunu ister."
+      },
+      {
+        "title": "T bölgen yağlı, *yanakların kuru* mu? İkisini de kullan",
+        "body": "Parlayan yerlere jel, gerilen ya da pullanan yerlere krem. Bir yüze tek kavanoz diye bir kural yok."
+      },
+      {
+        "title": "*Kreme* geçme vakti geldiyse…",
+        "items": [
+          "Nemlendiriciden bir saat sonra cildin geriliyor",
+          "Burun kenarında pullanma başladı",
+          "Makyaj kuru bölgelere yapışıyor",
+          "Kalorifer gün boyu açık"
+        ]
+      },
+      {
+        "title": "Jel mi krem mi? *Işılda* cildini tarar ve ona uygun *dokuda* bir rutin hazırlar."
+      }
+    ]
+  }
+}

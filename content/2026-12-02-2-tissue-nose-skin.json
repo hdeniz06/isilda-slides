@@ -1,0 +1,80 @@
+{
+  "id": "2026-12-02-2-tissue-nose-skin",
+  "title": "Cold season nose skin",
+  "date": "2026-12-02",
+  "slot": 2,
+  "style": "photo",
+  "hook_formula": "F12",
+  "mentions_app": true,
+  "caption": "Cold season means tissues, lots of them, and the skin around your nose pays for every wipe. Dry air plus constant rubbing leaves it red, raw and flaky, and the usual routine can make it sting even more. A few small swaps make those weeks a lot more comfortable. What's your go-to when your nose gets raw? #winterskincare #dryskin #coldseason #skincaretips #skintok",
+  "slides": [
+    {
+      "type": "hook",
+      "text": "Tissue season is *wrecking* your nose skin",
+      "sub": "#4 is the swap most people skip",
+      "photo": "woman blowing nose tissue"
+    },
+    {
+      "type": "point",
+      "num": 1,
+      "title": "Every wipe is *friction*",
+      "body": "Dozens of tissue wipes a day rub away moisture and leave the skin red and flaky. *Pat* instead of rubbing.",
+      "photo": "tissue box table"
+    },
+    {
+      "type": "point",
+      "num": 2,
+      "title": "Pick *softer* tissues",
+      "body": "Rough paper towels and napkins scratch more. Soft tissues, including lotion ones, are easier on already dry skin.",
+      "photo": "soft white tissues"
+    },
+    {
+      "type": "point",
+      "num": 3,
+      "title": "Add a thin *barrier* layer",
+      "body": "A dab of petroleum jelly or a thick balm around the nostrils keeps the skin from drying out between wipes.",
+      "photo": "lip balm jar"
+    },
+    {
+      "type": "point",
+      "num": 4,
+      "title": "Pause the *strong* stuff there",
+      "body": "Skip retinol, acids and scrubs on raw, flaky patches until they calm down. Gentle cleanser and moisturizer only.",
+      "photo": "gentle cleanser bottle"
+    },
+    {
+      "type": "app",
+      "title": "Sniffle season? I built *Glowtrack* to scan your skin and track how it's *holding up* all winter.",
+      "screenshot": 0
+    }
+  ],
+  "tr": {
+    "title": "Nezle mevsiminde burun cildi",
+    "caption": "Nezle mevsimi bol mendil demek ve burnunun etrafındaki cilt her silişin bedelini ödüyor. Kuru hava ve sürekli sürtünme orayı kızarık, tahriş olmuş ve pul pul bırakıyor, normal rutinin bile yakabiliyor. Birkaç küçük değişiklik o haftaları çok daha rahat geçirtir. Burnun tahriş olunca sen ne yapıyorsun? #ciltbakımı #ciltbakimi #kışcildi #kurucilt #skincaretips",
+    "slides": [
+      {
+        "text": "Mendil mevsimi burnunun cildini *mahvediyor*",
+        "sub": "çoğu kişinin atladığı değişiklik 4. maddede"
+      },
+      {
+        "title": "Her siliş bir *sürtünme*",
+        "body": "Günde onlarca kez mendil sürmek nemi alır, cildi kızarık ve pul pul bırakır. Ovma, *hafifçe bastır*."
+      },
+      {
+        "title": "*Yumuşak* mendil seç",
+        "body": "Kâğıt havlu ve peçete daha çok çizer. Yumuşak mendiller, losyonlu olanlar dahil, zaten kuru cilde daha nazik."
+      },
+      {
+        "title": "İnce bir *koruyucu* katman sür",
+        "body": "Burun deliklerinin çevresine biraz vazelin ya da yoğun bir balm, iki siliş arasında cildin kurumasını önler."
+      },
+      {
+        "title": "Oraya *güçlü* ürün sürme",
+        "body": "Tahriş olmuş, pullanan bölgelerde retinol, asit ve peelingi ara ver. Sadece nazik temizleyici ve nemlendirici."
+      },
+      {
+        "title": "Burnun akıyor mu? *Işılda*'yı cildini tarayıp kış boyunca nasıl *dayandığını* takip etmen için geliştirdim."
+      }
+    ]
+  }
+}
