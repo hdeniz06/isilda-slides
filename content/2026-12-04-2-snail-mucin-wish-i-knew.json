@@ -1,0 +1,80 @@
+{
+  "id": "2026-12-04-2-snail-mucin-wish-i-knew",
+  "title": "Snail mucin: what I wish I knew",
+  "date": "2026-12-04",
+  "slot": 2,
+  "style": "photo",
+  "hook_formula": "F10",
+  "mentions_app": true,
+  "caption": "Snail mucin is one of the most hyped ingredients on this app, and the honest version is simpler than the hype: it's a hydrating layer, the research is still small, and it doesn't suit everyone. Used the right way, it can still earn a spot in a winter routine. Have you tried it, or does the idea gross you out? #snailmucin #skincare #kbeauty #skincaretips #skintok",
+  "slides": [
+    {
+      "type": "hook",
+      "text": "What I wish I knew before *snail mucin*",
+      "sub": "#3 changes where it goes in your routine",
+      "photo": "skincare serum dropper"
+    },
+    {
+      "type": "point",
+      "num": 1,
+      "title": "It's mostly about *hydration*",
+      "body": "On the label it's \"snail secretion filtrate.\" It helps skin hold water, like other humectants. A hydrating step, not a *miracle*.",
+      "photo": "woman hydrated skin"
+    },
+    {
+      "type": "point",
+      "num": 2,
+      "title": "The research is still *small*",
+      "body": "Most studies are small, so big before-and-after promises go further than the evidence does.",
+      "photo": "skincare bottles shelf"
+    },
+    {
+      "type": "point",
+      "num": 3,
+      "title": "It goes *before* your cream",
+      "body": "Apply the watery layer on clean, slightly damp skin, then *seal it in* with your moisturizer.",
+      "photo": "woman applying moisturizer"
+    },
+    {
+      "type": "point",
+      "num": 4,
+      "title": "*Patch test* it first",
+      "body": "Some people react to it, and some formulas add fragrance. Try it on a small spot for a few days first.",
+      "photo": "cream on arm"
+    },
+    {
+      "type": "app",
+      "title": "Trying snail mucin? *Glowtrack* scans your skin before you start and tracks your *skin score* after.",
+      "screenshot": 0
+    }
+  ],
+  "tr": {
+    "title": "Salyangoz özü: keşke önceden bilseydim",
+    "caption": "Salyangoz özü TikTok'un en çok konuşulan içeriklerinden biri, ama gerçeği abartıdan çok daha sade: nem veren bir katman, araştırmalar hâlâ küçük ve herkese uymuyor. Doğru kullanınca kış rutininde yine de yerini hak edebilir. Sen denedin mi, yoksa fikri bile sana tuhaf mı geliyor? #ciltbakımı #ciltbakimi #salyangozözü #kbeauty #skincare",
+    "slides": [
+      {
+        "text": "Salyangoz özünden önce *keşke* bilseydim",
+        "sub": "3. madde rutindeki yerini değiştiriyor"
+      },
+      {
+        "title": "Asıl işi *nem* vermek",
+        "body": "Etikette \"snail secretion filtrate\" yazar. Cildin suyu tutmasına yardım eder, diğer nem çekiciler gibi. Nem adımı, *mucize* değil."
+      },
+      {
+        "title": "Araştırmalar hâlâ *küçük*",
+        "body": "Çalışmaların çoğu küçük; o büyük önce-sonra vaatleri, kanıtların söylediğinin ötesine geçiyor."
+      },
+      {
+        "title": "Kremden *önce* sürülür",
+        "body": "Bu sulu katmanı temiz, hafif nemli cilde sür, sonra nemlendiricinle *üstünü kapat*."
+      },
+      {
+        "title": "Önce *yama testi* yap",
+        "body": "Bazı ciltler tepki verebilir, bazı ürünlerde parfüm de var. Önce birkaç gün küçük bir bölgede dene."
+      },
+      {
+        "title": "Salyangoz özü mü deneyeceksin? *Işılda* başlamadan önce cildini tarar, sonrasında *cilt skorunu* takip eder."
+      }
+    ]
+  }
+}

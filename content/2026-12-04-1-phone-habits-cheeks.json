@@ -1,0 +1,100 @@
+{
+  "id": "2026-12-04-1-phone-habits-cheeks",
+  "title": "Phone habits your cheeks hate",
+  "date": "2026-12-04",
+  "slot": 1,
+  "style": "photo",
+  "hook_formula": "F2",
+  "mentions_app": true,
+  "caption": "Your phone spends hours a day in your hands and pressed against your face, and it picks up oil, makeup and whatever your fingers touched along the way. None of these fixes cost anything, they just take a little attention. Which one are you doing right now? #skincaretips #skincare #breakouts #skintok #phonehabits",
+  "slides": [
+    {
+      "type": "hook",
+      "text": "4 phone habits your *cheeks* hate",
+      "sub": "#3 is probably happening right now",
+      "photo": "woman phone call"
+    },
+    {
+      "type": "point",
+      "num": 1,
+      "title": "Long calls pressed to your *cheek*",
+      "body": "Pressure, heat and rubbing on the same spot for an hour. Use speaker or earbuds for the long ones.",
+      "photo": "woman talking smartphone"
+    },
+    {
+      "type": "point",
+      "num": 2,
+      "title": "Never *wiping* the screen",
+      "body": "Your screen collects oil, makeup and whatever was on your hands, then goes right back on your *face*.",
+      "photo": "cleaning smartphone screen"
+    },
+    {
+      "type": "point",
+      "num": 3,
+      "title": "Scrolling with your *chin in your hand*",
+      "body": "Hours of resting your face on your palm means steady pressure and hand contact on the same patch of skin.",
+      "photo": "woman chin hand phone"
+    },
+    {
+      "type": "point",
+      "num": 4,
+      "title": "Picking while you *scroll*",
+      "body": "Mindless touching and picking happens most when your eyes are busy. Your hands wander, your skin pays.",
+      "photo": "woman touching face"
+    },
+    {
+      "type": "list",
+      "title": "Easy *fixes*",
+      "items": [
+        "Speaker or earbuds for long calls",
+        "Wipe the screen often, with a phone-safe wipe",
+        "Hands in your lap while you scroll",
+        "Notice when your hand drifts to your face"
+      ],
+      "photo": "woman using smartphone"
+    },
+    {
+      "type": "app",
+      "title": "A better job for your *phone*: *Glowtrack* scans your skin and builds your *routine*.",
+      "screenshot": 0
+    }
+  ],
+  "tr": {
+    "title": "Yanaklarının sevmediği telefon alışkanlıkları",
+    "caption": "Telefonun gün boyu elinde ve yüzüne yapışık. Bu sürede yağ, makyaj ve parmaklarının değdiği her şeyi topluyor. Buradaki çözümlerin hiçbiri para istemiyor, sadece biraz dikkat istiyor. Hangisini şu an yapıyorsun, dürüst ol? #ciltbakımı #ciltbakimi #ciltbakımıtüyoları #sivilce #skincaretips",
+    "slides": [
+      {
+        "text": "Yanaklarının *sevmediği* 4 telefon alışkanlığı",
+        "sub": "3. muhtemelen şu an oluyor"
+      },
+      {
+        "title": "Yanağına *yapıştırıp* uzun konuşmak",
+        "body": "Bir saat boyunca aynı noktada baskı, sıcaklık ve sürtünme. Uzun konuşmalarda hoparlör ya da kulaklık kullan."
+      },
+      {
+        "title": "Ekranı hiç *silmemek*",
+        "body": "Ekran yağı, makyajı ve elinde ne varsa toplar, sonra hepsi geri *yüzüne* gelir."
+      },
+      {
+        "title": "Çenen *elinde* gezinmek",
+        "body": "Saatlerce yüzünü avucuna dayamak, cildin aynı bölgesine sürekli baskı ve el teması demek."
+      },
+      {
+        "title": "Gezinirken *kurcalamak*",
+        "body": "Gözlerin ekrandayken elin yüzüne kayar, farkında olmadan kurcalarsın. Bedelini cildin öder."
+      },
+      {
+        "title": "Kolay *çözümler*",
+        "items": [
+          "Uzun konuşmalarda hoparlör ya da kulaklık",
+          "Ekranı sık sık, telefona uygun bir mendille sil",
+          "Gezinirken ellerin kucağında",
+          "Elin yüzüne gidince fark et"
+        ]
+      },
+      {
+        "title": "Telefonuna daha *iyi* bir iş: *Işılda* cildini tarar ve sana özel *rutin* hazırlar."
+      }
+    ]
+  }
+}
