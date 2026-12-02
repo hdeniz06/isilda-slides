@@ -1,8 +1,17 @@
-slide 1: pixabay px-6629592 (face cream)
-slide 2: reused pixabay photo
-slide 3: reused pixabay photo
-slide 4: reused pixabay photo
-slide 5: reused pixabay photo
+slide 1: pixabay px-6396815 (woman phone call)
+slide 2: pixabay px-8664667 (woman talking smartphone)
+slide 3: pixabay px-4388310 (cleaning smartphone screen)
+slide 4: pixabay px-18965 (woman chin hand phone)
+slide 5: pixabay px-5596483 (woman touching face)
+slide 6: pixabay px-9018311 (woman using smartphone)
+slide 7: app screenshot 0
+slide 7: app screenshot 0 (tr)
+rendered 2026-12-04-1-phone-habits-cheeks en+tr
+slide 1: pixabay px-10570956 (skincare serum dropper)
+slide 2: pixabay px-10579983 (woman hydrated skin)
+slide 3: pixabay px-196619 (skincare bottles shelf)
+slide 4: pixabay px-7340874 (woman applying moisturizer)
+slide 5: pixabay px-7895953 (cream on arm)
 slide 6: app screenshot 0
 slide 6: app screenshot 0 (tr)
-rendered 2026-12-02-1-gel-vs-cream en+tr
+rendered 2026-12-04-2-snail-mucin-wish-i-knew en+tr
