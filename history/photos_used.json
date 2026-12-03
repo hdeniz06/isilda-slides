@@ -5749,5 +5749,23 @@
   "url": "https://pixabay.com/photos/summer-baby-beach-children-little-1765351/",
   "photographer": "hisins30",
   "provider": "pixabay"
+ },
+ "px-7711546": {
+  "slideshow": "2026-12-05-1-skincare-fridge-myth",
+  "slide": 2,
+  "query": "cosmetic bottles",
+  "src": "https://pixabay.com/get/gdd974683447b46fa6621fff9553f03fcd4b56e12ca9e2746ccf391a6f7e74e9ea45db748ee43dea85a8d5a1fdd6a53b2cc8b44d2eded67909388fb8f78b0fec7_1280.jpg",
+  "url": "https://pixabay.com/photos/bottle-perfume-corset-woman-luxury-7711546/",
+  "photographer": "joanna770",
+  "provider": "pixabay"
+ },
+ "px-10361726": {
+  "slideshow": "2026-12-05-2-winter-swimmers",
+  "slide": 5,
+  "query": "face cream",
+  "src": "https://pixabay.com/get/g7253049c2e756fb26ce50700a93d6d31f181ed9f7ed284f4e4cd78e2c35cc2f11c17f3793a2826c8a4a6b359b23be17f44cc09eb707d04a08dbfe9a6129d9fab_1280.jpg",
+  "url": "https://pixabay.com/photos/lion-white-park-animal-nature-10361726/",
+  "photographer": "Carla_Manneh",
+  "provider": "pixabay"
  }
 }
