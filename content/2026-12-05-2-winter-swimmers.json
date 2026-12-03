@@ -1,0 +1,98 @@
+{
+  "id": "2026-12-05-2-winter-swimmers",
+  "title": "Winter swimmers skin",
+  "date": "2026-12-05",
+  "slot": 2,
+  "style": "photo",
+  "hook_formula": "F8",
+  "mentions_app": true,
+  "caption": "Indoor pool laps are a great winter habit, but chlorine plus dry heated air is a rough combo for skin. Pool water can strip the natural oils that keep skin soft, so what you do in the first few minutes after you get out matters most. Do you swim in winter, and does your skin feel tight afterwards? #swimmer #skincare #winterskincare #dryskin #skincaretips",
+  "slides": [
+    {
+      "type": "hook",
+      "text": "If you swim *indoors* this winter, save this",
+      "sub": "#2 is the step most swimmers skip",
+      "photo": "indoor swimming pool"
+    },
+    {
+      "type": "point",
+      "num": 1,
+      "title": "Chlorine strips your skin's *oils*",
+      "body": "Pool water can pull away the natural oils that keep skin soft. Add dry heated air after, and skin feels *tight* fast.",
+      "photo": "swimmer pool lane"
+    },
+    {
+      "type": "point",
+      "num": 2,
+      "title": "Shower *right after*, not at home",
+      "body": "Rinse off as soon as you're out, with lukewarm water and a gentle cleanser. Don't let pool water *dry on you*.",
+      "photo": "woman shower rinse"
+    },
+    {
+      "type": "point",
+      "num": 3,
+      "title": "Moisturize while skin is *still damp*",
+      "body": "Pat dry, don't rub, then apply a rich moisturizer within a few minutes to *lock in* water.",
+      "photo": "woman applying body lotion"
+    },
+    {
+      "type": "point",
+      "num": 4,
+      "title": "Skip *harsh* steps on swim days",
+      "body": "Strong scrubs and acids can sting more on skin chlorine already dried out. Keep swim nights *simple*.",
+      "photo": "woman applying face cream"
+    },
+    {
+      "type": "list",
+      "title": "Your swim bag *checklist*",
+      "items": [
+        "A gentle cleanser for the shower",
+        "A rich cream for damp skin",
+        "Lip balm before you head into the cold"
+      ],
+      "photo": "swim bag towel"
+    },
+    {
+      "type": "app",
+      "title": "Swimming all winter? *Glowtrack* scans your skin weekly and tracks how it *handles* the pool.",
+      "screenshot": 0
+    }
+  ],
+  "tr": {
+    "title": "Kışın yüzenler için cilt bakımı",
+    "caption": "Kışın kapalı havuzda yüzmek harika bir alışkanlık, ama klor ve kaloriferin kuru havası cilt için zorlu bir ikili. Havuz suyu cildi yumuşak tutan doğal yağları azaltabilir; bu yüzden havuzdan çıktıktan sonraki ilk birkaç dakika çok önemli. Sen kışın yüzüyor musun, sonrasında cildin geriliyor mu? #ciltbakımı #ciltbakimi #yüzme #kurucilt #skincare",
+    "slides": [
+      {
+        "text": "Kışın *kapalı havuza* gidiyorsan bunu kaydet",
+        "sub": "çoğu yüzücü 2. adımı atlıyor"
+      },
+      {
+        "title": "Klor cildin *yağlarını* alır",
+        "body": "Havuz suyu cildi yumuşak tutan doğal yağları azaltabilir. Üstüne kaloriferin kuru havası gelince cilt hemen *gerilir*."
+      },
+      {
+        "title": "Duşu *hemen* al, eve bırakma",
+        "body": "Havuzdan çıkar çıkmaz ılık suyla ve nazik bir temizleyiciyle durulan. Havuz suyu *üstünde kurumasın*."
+      },
+      {
+        "title": "Kremi cilt *nemliyken* sür",
+        "body": "Havluyla ovma, hafifçe bastırarak kurula; birkaç dakika içinde zengin bir krem sürüp *nemi içeride tut*."
+      },
+      {
+        "title": "Havuz günü *sert* adımlara ara ver",
+        "body": "Güçlü peeling ve asitler, klorun kuruttuğu ciltte daha çok yakabilir. Havuz akşamlarını *sade* tut."
+      },
+      {
+        "title": "Havuz çantası *listesi*",
+        "items": [
+          "Duş için nazik bir temizleyici",
+          "Nemli cilde zengin bir krem",
+          "Soğuğa çıkmadan önce dudak balmı"
+        ]
+      },
+      {
+        "title": "Bütün kış yüzüyor musun? *Işılda* cildini her hafta tarar ve havuza nasıl *dayandığını* takip eder."
+      }
+    ]
+  }
+}

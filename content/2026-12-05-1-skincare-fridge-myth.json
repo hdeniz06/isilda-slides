@@ -1,0 +1,100 @@
+{
+  "id": "2026-12-05-1-skincare-fridge-myth",
+  "title": "Skincare fridge myth",
+  "date": "2026-12-05",
+  "slot": 1,
+  "style": "photo",
+  "hook_formula": "F5",
+  "mentions_app": true,
+  "caption": "Skincare fridges are all over gift guides right now, and they look great on a shelf. But cold doesn't make a serum stronger: most products are made to stay stable at room temperature, and heat and light do far more damage than a missing fridge. Is a skincare fridge on your wishlist, or is your bathroom shelf doing fine? #skincare #skincarefridge #skincaretips #skintok #giftideas",
+  "slides": [
+    {
+      "type": "hook",
+      "text": "Your skincare fridge won't make serums *work better*",
+      "sub": "#3 is what actually matters",
+      "photo": "skincare mini fridge"
+    },
+    {
+      "type": "point",
+      "num": 1,
+      "title": "Most products are made for *room temp*",
+      "body": "Skincare is formulated and tested to stay stable on a normal shelf. Unless the label says refrigerate, cold isn't required.",
+      "photo": "skincare bottles shelf"
+    },
+    {
+      "type": "point",
+      "num": 2,
+      "title": "Cold feels nice. That's *most* of it.",
+      "body": "A chilled eye gel or mask can feel soothing and refreshing. It's a nice feeling, not a *stronger* formula.",
+      "photo": "woman cooling eye mask"
+    },
+    {
+      "type": "point",
+      "num": 3,
+      "title": "*Heat and light* are the real problem",
+      "body": "A steamy shower shelf or a sunny windowsill is worse than no fridge. Vitamin C and retinol especially like it *cool and dark*.",
+      "photo": "sunny bathroom window"
+    },
+    {
+      "type": "point",
+      "num": 4,
+      "title": "Some products *hate* the cold",
+      "body": "Oils, balms and some creams can harden or separate when chilled. Check the label before moving everything in.",
+      "photo": "face oil dropper bottle"
+    },
+    {
+      "type": "list",
+      "title": "What *actually* helps",
+      "items": [
+        "A closed drawer, away from the shower",
+        "Caps on tight after every use",
+        "Finish it within the open-jar date",
+        "Your kitchen fridge works for a gel or mask"
+      ],
+      "photo": "skincare products drawer"
+    },
+    {
+      "type": "app",
+      "title": "Skip the fridge, scan your face: *Glowtrack* scores your skin and builds your *routine*.",
+      "screenshot": 0
+    }
+  ],
+  "tr": {
+    "title": "Cilt bakım buzdolabı efsanesi",
+    "caption": "Mini cilt bakım buzdolapları bu aralar hediye listelerinin yıldızı, rafta da çok şık duruyor. Ama soğuk, serumunu güçlendirmiyor: ürünlerin çoğu oda sıcaklığında bozulmayacak şekilde yapılıyor, asıl zararı sıcak ve ışık veriyor. Senin listende mini buzdolabı var mı, yoksa banyo rafın gayet iş görüyor mu? #ciltbakımı #ciltbakimi #ciltbakımönerileri #skincare #skintok",
+    "slides": [
+      {
+        "text": "Mini buzdolabı serumunu *daha iyi* yapmaz",
+        "sub": "asıl önemli olan 3. maddede"
+      },
+      {
+        "title": "Çoğu ürün *oda sıcaklığına* göre yapılır",
+        "body": "Kozmetikler normal bir rafta bozulmayacak şekilde formüle edilip test edilir. Etikette yazmıyorsa soğuk şart değil."
+      },
+      {
+        "title": "Soğuk iyi hissettirir, *o kadar*",
+        "body": "Soğutulmuş göz jeli ya da maske ferahlatıcı gelir. Bu güzel bir his, *daha güçlü* bir formül değil."
+      },
+      {
+        "title": "Asıl sorun *sıcak ve ışık*",
+        "body": "Buharlı duş rafı ya da güneş alan pencere önü, buzdolabı olmamasından daha kötü. C vitamini ve retinol özellikle *serin ve karanlık* yer sever."
+      },
+      {
+        "title": "Bazı ürünler soğuğu *hiç sevmez*",
+        "body": "Yağlar, balmlar ve bazı kremler soğukta katılaşabilir ya da ayrışabilir. Hepsini taşımadan önce etikete bak."
+      },
+      {
+        "title": "Gerçekten *işe yarayanlar*",
+        "items": [
+          "Duştan uzak, kapalı bir çekmece",
+          "Her kullanımdan sonra kapağı sıkıca kapat",
+          "Açık kavanoz simgesindeki süre içinde bitir",
+          "Jel ya da maske için mutfak buzdolabı yeter"
+        ]
+      },
+      {
+        "title": "Buzdolabını boş ver, yüzünü tara: *Işılda* cildine skor verir ve *rutinini* oluşturur."
+      }
+    ]
+  }
+}
