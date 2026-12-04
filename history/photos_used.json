@@ -5866,5 +5866,14 @@
   "url": "https://pixabay.com/photos/woman-model-bath-towel-bathtub-5515969/",
   "photographer": "innamykytas",
   "provider": "pixabay"
+ },
+ "px-20811": {
+  "slideshow": "2026-12-06-2-morning-wash-water",
+  "slide": 5,
+  "query": "face cream",
+  "src": "https://pixabay.com/get/gfe58632e331d42d63c426f50bac012d1adc16dafb0f6b6e9665461c6ca5d7a15803848bbc28d422dc2eb2216d4256229_1280.jpg",
+  "url": "https://pixabay.com/photos/alpaca-animal-single-brown-white-20811/",
+  "photographer": "PublicDomainPictures",
+  "provider": "pixabay"
  }
 }

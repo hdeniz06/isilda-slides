@@ -1,18 +1,9 @@
-slide 1: pixabay px-10579973 (dry skin winter)
-slide 2: pixabay px-2322835 (woman applying body lotion)
-slide 3: pixabay px-1239343 (woman applying hand cream)
-slide 4: pixabay px-3644919 (feet wool socks)
-slide 5: pixabay px-5243152 (cream jar texture)
-slide 6: pixabay px-1867887 (body lotion bottle)
-slide 7: app screenshot 0
-slide 7: app screenshot 0 (tr)
-rendered 2026-12-06-1-urea-if en+tr
-slide 1: pixabay px-7459037 (washing face sink)
-slide 2: pixabay px-9473442 (woman removing makeup night)
-slide 3: pixabay px-2637806 (face cleanser foam)
-slide 4: pixabay px-1846475 (splashing water face)
-slide 5: no photo for 'woman applying face cream', rendering without
-slide 6: pixabay px-5515969 (towel bathroom morning)
+slide 1: reused pixabay photo
+slide 2: reused pixabay photo
+slide 3: reused pixabay photo
+slide 4: reused pixabay photo
+slide 5: pixabay px-20811 (face cream)
+slide 6: reused pixabay photo
 slide 7: app screenshot 0
 slide 7: app screenshot 0 (tr)
 rendered 2026-12-06-2-morning-wash-water en+tr
