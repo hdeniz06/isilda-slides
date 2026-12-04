@@ -1,0 +1,100 @@
+{
+  "id": "2026-12-06-1-urea-if",
+  "title": "When you need urea",
+  "date": "2026-12-06",
+  "slot": 1,
+  "style": "photo",
+  "hook_formula": "F4",
+  "mentions_app": true,
+  "caption": "Urea sounds strange on a label, but it's one of the most useful ingredients for rough, dry winter skin. It pulls water into skin and, at higher strengths, helps soften built-up roughness on elbows, knees and heels. Have you ever checked your lotion for urea, or is this the first time you're hearing about it? #urea #dryskin #winterskincare #skincareingredients #skincare",
+  "slides": [
+    {
+      "type": "hook",
+      "text": "Your moisturizer needs *urea* if…",
+      "sub": "#3 is the spot most people forget",
+      "photo": "dry skin winter"
+    },
+    {
+      "type": "point",
+      "num": 1,
+      "title": "Skin feels *rough*, not just dry",
+      "body": "Sandpapery patches on arms, legs or elbows. Urea pulls in water and helps soften that *built-up* texture.",
+      "photo": "woman applying body lotion"
+    },
+    {
+      "type": "point",
+      "num": 2,
+      "title": "Lotion *disappears* within an hour",
+      "body": "Urea is a humectant like glycerin, and part of skin's own natural moisturizing factor. Good for skin that feels thirsty *by lunch*.",
+      "photo": "woman applying hand cream"
+    },
+    {
+      "type": "point",
+      "num": 3,
+      "title": "Your *heels* keep cracking",
+      "body": "Soles have some of the thickest skin on your body. Higher-strength urea creams are made for them. Apply at night, add *socks*.",
+      "photo": "feet wool socks"
+    },
+    {
+      "type": "point",
+      "num": 4,
+      "title": "The percentage *matters*",
+      "body": "Low strengths (around 5–10%) mainly hydrate, even on faces. 20% and up softens rough patches and is usually meant for *body and feet*.",
+      "photo": "cream jar texture"
+    },
+    {
+      "type": "list",
+      "title": "Before you *try it*",
+      "items": [
+        "Patch test first",
+        "It can *sting* on cracked or irritated skin",
+        "Keep high-strength formulas off your face",
+        "Give it a couple of weeks"
+      ],
+      "photo": "body lotion bottle"
+    },
+    {
+      "type": "app",
+      "title": "Urea or just a richer cream? *Glowtrack* scans your skin and builds your *winter routine*.",
+      "screenshot": 0
+    }
+  ],
+  "tr": {
+    "title": "Üre ne zaman gerekir",
+    "caption": "Etikette üre görünce garip gelebilir, ama kışın pürüzlü ve kuru cilt için en işe yarar içeriklerden biri. Cilde nem çeker; yüksek oranlarda da dirsek, diz ve topuklardaki pürüzü yumuşatmaya yardım eder. Hiç losyonunun içeriğinde üre aradın mı, yoksa ilk kez mi duyuyorsun? #ciltbakımı #ciltbakimi #kurucilt #kışbakımı #skincare",
+    "slides": [
+      {
+        "text": "Nemlendiricinde *üre* olmalı, eğer…",
+        "sub": "çoğu kişi 3. bölgeyi unutuyor"
+      },
+      {
+        "title": "Cildin kuru değil, *pürüzlü*",
+        "body": "Kollarda, bacaklarda, dirseklerde zımpara gibi bölgeler. Üre cilde nem çeker ve o *birikmiş* pürüzü yumuşatmaya yardım eder."
+      },
+      {
+        "title": "Losyon bir saatte *kayboluyor*",
+        "body": "Üre de gliserin gibi nem çekici bir içerik, üstelik cildin kendi doğal nem faktörünün parçası. Öğlene kadar *susayan* ciltlere göre."
+      },
+      {
+        "title": "*Topukların* sürekli çatlıyor",
+        "body": "Ayak tabanı vücudun en kalın derili bölgelerinden. Yüksek oranlı üreli kremler tam bunun için. Gece sür, üstüne *çorap* giy."
+      },
+      {
+        "title": "Oran *önemli*",
+        "body": "Düşük oranlar (%5–10 civarı) daha çok nem verir, yüzde bile. %20 ve üstü pürüzü yumuşatır, genelde *vücut ve ayak* için."
+      },
+      {
+        "title": "Denemeden *önce*",
+        "items": [
+          "Önce küçük bir bölgede dene",
+          "Çatlak ya da tahriş olmuş ciltte *yakabilir*",
+          "Yüksek oranlıyı yüzüne sürme",
+          "Fark için birkaç hafta bekle"
+        ]
+      },
+      {
+        "title": "Üre mi lazım, daha zengin bir krem mi? *Işılda* cildini tarar ve *kış rutinini* oluşturur."
+      }
+    ]
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "id": "2026-12-06-2-morning-wash-water",
+  "title": "Morning wash: cleanser or water",
+  "date": "2026-12-06",
+  "slot": 2,
+  "style": "photo",
+  "hook_formula": "F7",
+  "mentions_app": true,
+  "caption": "Your night cleanse is non-negotiable, but the morning wash is where skin types split. Oily or breakout-prone skin usually does better with a gentle cleanser, while dry or sensitive skin may only need lukewarm water in winter. Which camp are you in: cleanser every morning or just a splash of water? #facewash #skincareroutine #morningroutine #dryskin #skincaretips",
+  "slides": [
+    {
+      "type": "hook",
+      "text": "Morning face wash: cleanser or *just water*?",
+      "sub": "slide 4 is the one people forget",
+      "photo": "washing face sink"
+    },
+    {
+      "type": "point",
+      "num": 1,
+      "title": "Night is the *non-negotiable* wash",
+      "body": "SPF, makeup and the day's buildup need a real cleanse before bed. In the morning, your skin type *decides*.",
+      "photo": "woman removing makeup night"
+    },
+    {
+      "type": "point",
+      "num": 2,
+      "title": "Oily or breakout-prone? *Cleanser*",
+      "body": "Oil, sweat and leftover night products build up overnight. A gentle cleanser keeps skin *fresh* before SPF.",
+      "photo": "face cleanser foam"
+    },
+    {
+      "type": "point",
+      "num": 3,
+      "title": "Dry or sensitive? *Water* can work",
+      "body": "If skin feels tight after washing, a lukewarm rinse or a gentle, non-foaming cleanser may be *enough* in winter.",
+      "photo": "splashing water face"
+    },
+    {
+      "type": "point",
+      "num": 4,
+      "title": "Heavy night products? *Cleanse*",
+      "body": "Used a rich cream, oil or balm last night? A gentle wash helps your morning SPF go on *evenly*.",
+      "photo": "woman applying face cream"
+    },
+    {
+      "type": "list",
+      "title": "Your morning wash *check*",
+      "items": [
+        "Tight afterwards? *Go gentler*",
+        "Shiny by 10 a.m.? Keep the cleanser",
+        "Lukewarm water, never hot",
+        "Pat dry, then moisturizer and SPF"
+      ],
+      "photo": "towel bathroom morning"
+    },
+    {
+      "type": "app",
+      "title": "Cleanser or water? I built *Glowtrack* to scan your skin and plan your *morning* around it.",
+      "screenshot": 0
+    }
+  ],
+  "tr": {
+    "title": "Sabah: temizleyici mi su mu",
+    "caption": "Akşam yüz yıkamak şart, ama sabah yıkamasında cilt tipleri ayrışıyor. Yağlı ya da sivilceye yatkın ciltler genelde nazik bir temizleyiciyle daha iyi; kuru ya da hassas ciltlere kışın ılık su yetebiliyor. Sen hangi taraftasın: her sabah temizleyici mi, sadece su mu? #ciltbakımı #ciltbakimi #sabahrutini #yüzyıkama #skincare",
+    "slides": [
+      {
+        "text": "Sabah yüz yıkama: temizleyici mi, *sadece su* mu?",
+        "sub": "4. slaytı çoğu kişi unutuyor"
+      },
+      {
+        "title": "Asıl şart olan *akşam* yıkaması",
+        "body": "Güneş kremi, makyaj ve günün kiri yatmadan önce gerçekten temizlenmeli. Sabahsa cilt tipin *karar verir*."
+      },
+      {
+        "title": "Yağlı ya da sivilceye yatkın mı? *Temizleyici*",
+        "body": "Gece boyunca yağ, ter ve gece ürünleri birikir. Nazik bir temizleyici, güneş kreminden önce cildi *ferah* tutar."
+      },
+      {
+        "title": "Kuru ya da hassas mı? *Su* yetebilir",
+        "body": "Yıkayınca cildin geriliyorsa, kışın ılık suyla durulamak ya da köpürmeyen nazik bir temizleyici *yeterli* olabilir."
+      },
+      {
+        "title": "Gece ağır ürün mü sürdün? *Yıka*",
+        "body": "Dün gece zengin krem, yağ ya da balm mı kullandın? Nazik bir yıkama, sabah güneş kreminin *eşit* yayılmasına yardım eder."
+      },
+      {
+        "title": "Sabah yıkaması *kontrolü*",
+        "items": [
+          "Sonrasında gerginlik mi var? *Daha nazik* ol",
+          "Saat 10'da parlıyor musun? Temizleyici kalsın",
+          "Su ılık olsun, asla sıcak değil",
+          "Hafifçe kurula, sonra nemlendirici ve SPF"
+        ]
+      },
+      {
+        "title": "Temizleyici mi, su mu? *Işılda* cildini tarar ve *sabah rutinini* ona göre kurar."
+      }
+    ]
+  }
+}
