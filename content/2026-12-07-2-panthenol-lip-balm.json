@@ -1,0 +1,100 @@
+{
+  "id": "2026-12-07-2-panthenol-lip-balm",
+  "title": "Panthenol, the hidden vitamin",
+  "date": "2026-12-07",
+  "slot": 2,
+  "style": "photo",
+  "hook_formula": "F6",
+  "mentions_app": true,
+  "caption": "Panthenol is one of those ingredients you have probably used for years without noticing. It's a form of vitamin B5 that pulls water into skin, which is why it shows up in lip balms, rich creams and even shampoo. Have you ever spotted panthenol on one of your labels, or is this news to you? #panthenol #vitaminb5 #skincareingredients #dryskin #skincare",
+  "slides": [
+    {
+      "type": "hook",
+      "text": "The *vitamin* hiding in your lip balm",
+      "sub": "it's probably in your moisturizer too",
+      "photo": "lip balm winter"
+    },
+    {
+      "type": "point",
+      "num": 1,
+      "title": "Meet *panthenol*",
+      "body": "Also listed as provitamin B5 or dexpanthenol. Your skin converts it into pantothenic acid, a form of *vitamin B5*.",
+      "photo": "cosmetic ingredients label"
+    },
+    {
+      "type": "point",
+      "num": 2,
+      "title": "It pulls in *water*",
+      "body": "Panthenol is a humectant, like glycerin. It draws water into the outer layer of skin, so it feels *softer* and less tight.",
+      "photo": "woman touching face"
+    },
+    {
+      "type": "point",
+      "num": 3,
+      "title": "Why it's in *rich* creams",
+      "body": "You'll find it in barrier creams, lip balms and after-sun lotions because it hydrates and *conditions* without feeling heavy.",
+      "photo": "cream jar texture"
+    },
+    {
+      "type": "point",
+      "num": 4,
+      "title": "Usually *easy* to get along with",
+      "body": "It's generally well tolerated and layers with most routines. Reactions are uncommon, but a *patch test* is still smart.",
+      "photo": "woman applying moisturizer"
+    },
+    {
+      "type": "list",
+      "title": "How to *spot* it",
+      "items": [
+        "Scan the ingredient list for panthenol",
+        "Or dexpanthenol / D-panthenol",
+        "Higher on the list usually means more",
+        "Apply on damp skin, then *seal*"
+      ],
+      "photo": "skincare products shelf"
+    },
+    {
+      "type": "app",
+      "title": "Label read, now your face: I built *Glowtrack* to scan it and track your *skin score*.",
+      "screenshot": 0
+    }
+  ],
+  "tr": {
+    "title": "Panthenol: gizli vitamin",
+    "caption": "Panthenol, yıllardır fark etmeden kullandığın içeriklerden biri olabilir. B5 vitamininin bir formu; cilde nem çekiyor, bu yüzden dudak balmlarında, zengin kremlerde, hatta şampuanlarda karşına çıkıyor. Hiç etiketlerinde panthenol gördün mü, yoksa ilk kez mi duyuyorsun? #ciltbakımı #ciltbakimi #panthenol #kurucilt #skincare",
+    "slides": [
+      {
+        "text": "Dudak balmında *gizli* bir vitamin var",
+        "sub": "büyük ihtimalle kreminde de"
+      },
+      {
+        "title": "Karşında *panthenol*",
+        "body": "Etikette provitamin B5 ya da dexpanthenol diye de geçer. Cildin onu pantotenik aside, yani bir tür *B5 vitaminine* çevirir."
+      },
+      {
+        "title": "Cilde *nem* çeker",
+        "body": "Panthenol, gliserin gibi nem çekici bir içerik. Suyu cildin üst katmanına çeker; cilt daha *yumuşak*, daha az gergin hisseder."
+      },
+      {
+        "title": "Neden *zengin* kremlerde",
+        "body": "Bariyer kremlerinde, dudak balmlarında ve güneş sonrası losyonlarda bulunur; çünkü ağırlık yapmadan nem verir ve cildi *besler*."
+      },
+      {
+        "title": "Genelde *sorunsuz* bir içerik",
+        "body": "Çoğu cilt iyi tolere eder, rutindeki çoğu ürünle birlikte kullanılır. Reaksiyon nadirdir ama yine de *önce dene*."
+      },
+      {
+        "title": "Etikette nasıl *bulursun*",
+        "items": [
+          "İçerik listesinde panthenol ara",
+          "Ya da dexpanthenol / D-panthenol",
+          "Listede ne kadar üstteyse genelde o kadar fazla",
+          "Nemli cilde sür, sonra *kilitle*"
+        ]
+      },
+      {
+        "title": "Etiketi okudun, sıra yüzünde: *Işılda*'yı cildini tarayıp *cilt skorunu* takip etmen için geliştirdim."
+      }
+    ]
+  }
+}

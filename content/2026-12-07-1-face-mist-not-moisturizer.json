@@ -1,0 +1,100 @@
+{
+  "id": "2026-12-07-1-face-mist-not-moisturizer",
+  "title": "Face mist isn't moisturizer",
+  "date": "2026-12-07",
+  "slot": 1,
+  "style": "photo",
+  "hook_formula": "F3",
+  "mentions_app": true,
+  "caption": "A face mist feels great in a dry, heated room, but water on its own evaporates fast and the fresh feeling fades just as quickly. Used the right way, a mist can still earn its spot as a damp base before your moisturizer. Do you use a face mist on its own, or do you always follow it with cream? #facemist #dryskin #winterskincare #skincaretips #skincare",
+  "slides": [
+    {
+      "type": "hook",
+      "text": "Stop using your *face mist* as moisturizer",
+      "sub": "#3 takes ten seconds",
+      "photo": "woman spraying face mist"
+    },
+    {
+      "type": "point",
+      "num": 1,
+      "title": "Water alone *evaporates* fast",
+      "body": "Heated winter air pulls water off your skin quickly. Mist with nothing on top feels fresh, then *tight* again within minutes.",
+      "photo": "radiator window winter"
+    },
+    {
+      "type": "point",
+      "num": 2,
+      "title": "Check the label for *alcohol*",
+      "body": "Alcohol (often listed as alcohol denat.) near the top of a mist can feel cooling but may leave dry skin feeling *drier*.",
+      "photo": "spray bottle cosmetic"
+    },
+    {
+      "type": "point",
+      "num": 3,
+      "title": "Mist, then *seal it* in",
+      "body": "Spritz, then apply moisturizer while skin is still damp, within about a minute. Now that water has something *holding it* there.",
+      "photo": "woman applying face cream"
+    },
+    {
+      "type": "point",
+      "num": 4,
+      "title": "Look for *humectants* inside",
+      "body": "Glycerin or hyaluronic acid on the label help a mist do more than just *splash water* on your face.",
+      "photo": "skincare bottles bathroom"
+    },
+    {
+      "type": "list",
+      "title": "When a mist *does* make sense",
+      "items": [
+        "As a damp base before moisturizer",
+        "Over makeup for a dewy finish, then pat in",
+        "Midday, followed by a little cream",
+        "Never as your *only* step"
+      ],
+      "photo": "woman mirror skincare"
+    },
+    {
+      "type": "app",
+      "title": "Mist or moisturizer? *Glowtrack* scans your skin and builds the *winter routine* your mist fits into.",
+      "screenshot": 0
+    }
+  ],
+  "tr": {
+    "title": "Yüz spreyi nemlendirici değil",
+    "caption": "Kaloriferli, kuru bir odada yüz spreyi çok iyi geliyor; ama tek başına su hızla buharlaşıyor ve o ferahlık da çabucak geçiyor. Doğru kullanınca sprey, nemlendiriciden önce nemli bir zemin olarak işe yarayabilir. Sen yüz spreyini tek başına mı kullanıyorsun, yoksa hep üstüne krem mi sürüyorsun? #ciltbakımı #ciltbakimi #kurucilt #kışbakımı #skincare",
+    "slides": [
+      {
+        "text": "Yüz spreyini *nemlendirici* yerine kullanma",
+        "sub": "3. adım 10 saniye sürüyor"
+      },
+      {
+        "title": "Su tek başına hemen *uçar*",
+        "body": "Kaloriferli kış havası cildindeki suyu hızla çeker. Üstüne bir şey sürmezsen önce ferahlatır, birkaç dakika sonra cilt yine *gerilir*."
+      },
+      {
+        "title": "Etikette *alkole* bak",
+        "body": "Spreyin içeriğinde alkol (genelde alcohol denat. diye yazar) başlarda yer alıyorsa serinletir ama kuru cildi daha da *kurutabilir*."
+      },
+      {
+        "title": "Sık, sonra *kilitle*",
+        "body": "Spreyi sıktıktan sonra cilt hâlâ nemliyken, yaklaşık bir dakika içinde nemlendiricini sür. O su artık cildinde *kalacak*."
+      },
+      {
+        "title": "İçinde *nem çekici* olsun",
+        "body": "Etikette gliserin ya da hiyalüronik asit varsa sprey yüzüne sadece *su serpmekten* fazlasını yapar."
+      },
+      {
+        "title": "Sprey *ne zaman* mantıklı",
+        "items": [
+          "Nemlendiriciden önce nemli zemin olarak",
+          "Makyajın üstüne, ışıltı için, sonra hafifçe bastır",
+          "Gün ortasında, ardından biraz krem",
+          "Asla *tek adımın* olarak değil"
+        ]
+      },
+      {
+        "title": "Sprey mi nemlendirici mi? *Işılda* cildini tarar, spreyinin de yer aldığı *kış rutinini* oluşturur."
+      }
+    ]
+  }
+}
