@@ -1,18 +1,9 @@
-slide 1: pixabay px-10258342 (woman spraying face mist)
-slide 2: pixabay px-4651268 (radiator window winter)
-slide 3: pixabay px-1433630 (spray bottle cosmetic)
-slide 4: no photo for 'woman applying face cream', rendering without
-slide 5: pixabay px-4246082 (skincare bottles bathroom)
-slide 6: pixabay px-4255832 (woman mirror skincare)
+slide 1: reused pixabay photo
+slide 2: reused pixabay photo
+slide 3: reused pixabay photo
+slide 4: pixabay px-8262506 (face moisturizer)
+slide 5: reused pixabay photo
+slide 6: reused pixabay photo
 slide 7: app screenshot 0
 slide 7: app screenshot 0 (tr)
 rendered 2026-12-07-1-face-mist-not-moisturizer en+tr
-slide 1: pixabay px-2359593 (lip balm winter)
-slide 2: pixabay px-3979499 (cosmetic ingredients label)
-slide 3: pixabay px-8107099 (woman touching face)
-slide 4: pixabay px-10422309 (cream jar texture)
-slide 5: pixabay px-10514828 (woman applying moisturizer)
-slide 6: pixabay px-4097327 (skincare products shelf)
-slide 7: app screenshot 0
-slide 7: app screenshot 0 (tr)
-rendered 2026-12-07-2-panthenol-lip-balm en+tr
