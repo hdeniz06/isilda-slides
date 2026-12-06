@@ -1,0 +1,91 @@
+{
+  "id": "2026-12-08-2-cica-cream-truths",
+  "title": "Cica cream truths",
+  "date": "2026-12-08",
+  "slot": 2,
+  "style": "photo",
+  "hook_formula": "F10",
+  "mentions_app": true,
+  "caption": "Cica is everywhere in winter skincare, but the word on the front of the tube tells you less than you think. It's short for Centella asiatica, and what matters is how much is actually inside and how your skin gets along with it. Have you tried a cica cream yet, and did your skin like it? #cica #centellaasiatica #kbeauty #winterskincare #skincare",
+  "slides": [
+    {
+      "type": "hook",
+      "text": "Things nobody told me about *cica cream*",
+      "sub": "#3 changes how you shop",
+      "photo": "woman applying face cream"
+    },
+    {
+      "type": "point",
+      "num": 1,
+      "title": "*Cica* is just a nickname",
+      "body": "It's short for Centella asiatica, a plant also called *tiger grass*. On labels, look for the plant name, not just 'cica'.",
+      "photo": "green leaves close up"
+    },
+    {
+      "type": "point",
+      "num": 2,
+      "title": "The key parts have *long names*",
+      "body": "Madecassoside, asiaticoside, asiatic and madecassic acid. These compounds are why brands pick centella for *soothing* formulas.",
+      "photo": "skincare serum bottle"
+    },
+    {
+      "type": "point",
+      "num": 3,
+      "title": "'Cica' on the front proves *nothing*",
+      "body": "A product can say cica on the tube and hold very little. Check where centella sits in the *ingredient list*.",
+      "photo": "cosmetic tube hand"
+    },
+    {
+      "type": "point",
+      "num": 4,
+      "title": "A *supporting* player",
+      "body": "Research is mostly small or lab-based. Think comfort and hydration for dry winter skin, not a *fix-everything* cream.",
+      "photo": "cream jar texture"
+    },
+    {
+      "type": "point",
+      "num": 5,
+      "title": "Plant doesn't mean *zero reactions*",
+      "body": "Plant extracts can still irritate some people. Try it on a small spot for a few days *first*.",
+      "photo": "woman touching cheek"
+    },
+    {
+      "type": "app",
+      "title": "Adding cica this winter? *Glowtrack* scans your skin and shows your *skin score* before and after.",
+      "screenshot": 0
+    }
+  ],
+  "tr": {
+    "title": "Cica kremi gerçekleri",
+    "caption": "Cica kış bakımında her yerde ama tüpün önündeki o kelime sandığından az şey söylüyor. Centella asiatica'nın kısaltması; asıl önemli olan içinde gerçekten ne kadar olduğu ve cildinin onunla nasıl anlaştığı. Sen hiç cica kremi denedin mi, cildin sevdi mi? #ciltbakımı #ciltbakimi #cica #kışbakımı #kbeauty",
+    "slides": [
+      {
+        "text": "*Cica kremi* hakkında kimsenin söylemediği şeyler",
+        "sub": "3. madde alışverişini değiştirir"
+      },
+      {
+        "title": "*Cica* sadece bir lakap",
+        "body": "Centella asiatica'nın kısaltması; bu bitkiye *kaplan otu* da denir. Etikette sadece 'cica' yazısına değil, bitkinin adına bak."
+      },
+      {
+        "title": "Asıl işi yapanların *adı uzun*",
+        "body": "Madecassoside, asiaticoside, asiatik ve madekasik asit. Markalar centella'yı bu bileşenler yüzünden *yatıştırıcı* formüllerde kullanıyor."
+      },
+      {
+        "title": "Tüpte 'cica' yazması *yetmez*",
+        "body": "Bir ürün üstünde cica yazıp içinde çok az barındırabilir. Centella'nın *içerik listesinde* nerede durduğuna bak."
+      },
+      {
+        "title": "Yardımcı oyuncu, *kahraman* değil",
+        "body": "Araştırmalar çoğunlukla küçük ya da laboratuvar ölçeğinde. Kuru kış cildi için konfor ve nem diye düşün, *mucize krem* diye değil."
+      },
+      {
+        "title": "Bitkisel diye *risksiz* değil",
+        "body": "Bitki özleri de bazı kişileri tahriş edebilir. Önce birkaç gün küçük bir bölgede *dene*."
+      },
+      {
+        "title": "Bu kış cica mı deneyeceksin? *Işılda* cildini tarar, *cilt skorunu* önce ve sonra gösterir."
+      }
+    ]
+  }
+}

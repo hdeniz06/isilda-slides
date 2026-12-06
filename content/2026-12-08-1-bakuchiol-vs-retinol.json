@@ -1,0 +1,89 @@
+{
+  "id": "2026-12-08-1-bakuchiol-vs-retinol",
+  "title": "Bakuchiol vs retinol",
+  "date": "2026-12-08",
+  "slot": 1,
+  "style": "photo",
+  "hook_formula": "F7",
+  "mentions_app": true,
+  "caption": "Bakuchiol keeps getting called the gentle, plant-based retinol, but the two aren't the same thing. Retinol has decades of research behind it, while bakuchiol is newer and usually easier on sensitive skin. Which side are you on, retinol or bakuchiol, and why? #bakuchiol #retinol #skincareingredients #sensitiveskin #skincare",
+  "slides": [
+    {
+      "type": "hook",
+      "text": "Bakuchiol vs retinol: is gentler *actually* better?",
+      "sub": "slide 4 settles it",
+      "photo": "serum dropper bottle"
+    },
+    {
+      "type": "point",
+      "num": 1,
+      "title": "What *retinol* is",
+      "body": "A vitamin A derivative with decades of research behind it. It can also bring *dryness*, flaking and stinging at first.",
+      "photo": "woman night skincare"
+    },
+    {
+      "type": "point",
+      "num": 2,
+      "title": "What *bakuchiol* is",
+      "body": "A plant extract from babchi seeds. It isn't vitamin A, but it's often called a *plant-based alternative* to retinol.",
+      "photo": "botanical oil bottle"
+    },
+    {
+      "type": "point",
+      "num": 3,
+      "title": "What the research *says*",
+      "body": "Retinol has the far bigger evidence base. Bakuchiol studies are fewer and smaller, but they suggest it's *gentler* to use.",
+      "photo": "woman reading laptop"
+    },
+    {
+      "type": "list",
+      "title": "Which one is *yours*?",
+      "items": [
+        "Retinol: you want the most-studied option",
+        "Bakuchiol: retinol keeps irritating your skin",
+        "Either way: start slow, wear SPF daily",
+        "Patch test *before* your whole face"
+      ],
+      "photo": "woman looking mirror"
+    },
+    {
+      "type": "app",
+      "title": "Made your pick? *Glowtrack* scans your skin and builds your *night routine* around it.",
+      "screenshot": 0
+    }
+  ],
+  "tr": {
+    "title": "Bakuchiol mü retinol mü",
+    "caption": "Bakuchiol'e sık sık \"nazik, bitkisel retinol\" deniyor ama ikisi aynı şey değil. Retinolün arkasında onlarca yıllık araştırma var; bakuchiol daha yeni ve hassas ciltler için genelde daha rahat. Sen hangi taraftasın, retinol mü bakuchiol mü, neden? #ciltbakımı #ciltbakimi #retinol #hassascilt #skincare",
+    "slides": [
+      {
+        "text": "Bakuchiol mü retinol mü? *Nazik* olan kazanır mı?",
+        "sub": "cevap 4. slaytta"
+      },
+      {
+        "title": "*Retinol* nedir",
+        "body": "A vitamini türevi, arkasında onlarca yıllık araştırma var. Ama ilk haftalarda *kuruluk*, pullanma ve batma yapabilir."
+      },
+      {
+        "title": "*Bakuchiol* nedir",
+        "body": "Babchi bitkisinin tohumlarından elde edilen bir özüt. A vitamini değil ama genelde retinolün *bitkisel alternatifi* olarak anılır."
+      },
+      {
+        "title": "Araştırmalar ne *diyor*",
+        "body": "Retinolün kanıtı çok daha geniş. Bakuchiol çalışmaları daha az ve küçük; ama kullanımının *daha nazik* olduğuna işaret ediyor."
+      },
+      {
+        "title": "Hangisi *senin* için?",
+        "items": [
+          "Retinol: en çok araştırılanı istiyorsan",
+          "Bakuchiol: retinol cildini sürekli tahriş ediyorsa",
+          "İkisinde de: yavaş başla, her gün SPF",
+          "Tüm yüze sürmeden *önce dene*"
+        ]
+      },
+      {
+        "title": "Seçimini yaptın mı? *Işılda* cildini tarar ve *gece rutinini* ona göre kurar."
+      }
+    ]
+  }
+}
