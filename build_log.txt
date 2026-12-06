@@ -1,9 +1,17 @@
-slide 1: reused pixabay photo
-slide 2: reused pixabay photo
-slide 3: reused pixabay photo
-slide 4: pixabay px-8262506 (face moisturizer)
-slide 5: reused pixabay photo
-slide 6: reused pixabay photo
+slide 1: pixabay px-5323009 (serum dropper bottle)
+slide 2: pixabay px-5630886 (woman night skincare)
+slide 3: pixabay px-3405775 (botanical oil bottle)
+slide 4: pixabay px-2245807 (woman reading laptop)
+slide 5: pixabay px-6990141 (woman looking mirror)
+slide 6: app screenshot 0
+slide 6: app screenshot 0 (tr)
+rendered 2026-12-08-1-bakuchiol-vs-retinol en+tr
+slide 1: no photo for 'woman applying face cream', rendering without
+slide 2: pixabay px-9752522 (green leaves close up)
+slide 3: no photo for 'skincare serum bottle', rendering without
+slide 4: pixabay px-4374418 (cosmetic tube hand)
+slide 5: pixabay px-4231472 (cream jar texture)
+slide 6: pixabay px-7198067 (woman touching cheek)
 slide 7: app screenshot 0
 slide 7: app screenshot 0 (tr)
-rendered 2026-12-07-1-face-mist-not-moisturizer en+tr
+rendered 2026-12-08-2-cica-cream-truths en+tr
