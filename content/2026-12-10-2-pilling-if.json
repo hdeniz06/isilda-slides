@@ -11,15 +11,13 @@
     {
       "type": "hook",
       "text": "Your skincare keeps *pilling* because…",
-      "sub": "most people do #2",
-      "photo": "sun cream face"
+      "sub": "most people do #2"
     },
     {
       "type": "point",
       "num": 1,
       "title": "You're using *too much*",
-      "body": "Extra product has nowhere to go, so it sits on top and rolls up. A *pea-sized* amount covers most of the face.",
-      "photo": "cream fingertip"
+      "body": "Extra product has nowhere to go, so it sits on top and rolls up. A *pea-sized* amount covers most of the face."
     },
     {
       "type": "point",
@@ -32,15 +30,13 @@
       "type": "point",
       "num": 3,
       "title": "Your bases *clash*",
-      "body": "Water-based and silicone-heavy formulas don't always mix. If two products pill together, try *swapping one*.",
-      "photo": "cosmetic jars"
+      "body": "Water-based and silicone-heavy formulas don't always mix. If two products pill together, try *swapping one*."
     },
     {
       "type": "point",
       "num": 4,
       "title": "You're *rubbing*, not patting",
-      "body": "Rubbing over a half-dry layer lifts it into little balls. *Press* or pat the last steps in.",
-      "photo": "hands face cream"
+      "body": "Rubbing over a half-dry layer lifts it into little balls. *Press* or pat the last steps in."
     },
     {
       "type": "point",
