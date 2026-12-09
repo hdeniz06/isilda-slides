@@ -1,59 +1,36 @@
-slide 1: pixabay px-9211475 (woman sleeping bed)
-slide 2: pixabay px-2350462 (makeup brushes)
-slide 3: pixabay px-5190759 (mascara eyelashes)
-slide 4: pixabay px-6558655 (white pillow bed)
-slide 5: pixabay px-9011240 (washing face sink)
-slide 6: pixabay px-8025984 (cotton pads)
-slide 7: app screenshot 0
-slide 7: app screenshot 0 (tr)
-rendered 2026-12-09-1-one-night-in-makeup en+tr
-slide 1: pixabay px-5441191 (face oil dropper)
+slide 1: reused pixabay photo
 slide 2: no photo for 'skincare serum bottle', rendering without
-slide 3: pixabay px-7025557 (woman touching face)
-slide 4: pixabay px-1433611 (glass dropper bottle)
-slide 5: pixabay px-4041101 (olives olive oil)
+slide 3: reused pixabay photo
+slide 4: reused pixabay photo
+slide 5: reused pixabay photo
 slide 6: no photo for 'woman applying face cream', rendering without
 slide 7: app screenshot 0
 slide 7: app screenshot 0 (tr)
 rendered 2026-12-09-2-squalane-oil-shy en+tr
-slide 1: pixabay px-653671 (shower head water)
-slide 2: pixabay px-4981769 (water drops glass)
-slide 3: pixabay px-1319686 (bathroom shower)
-slide 4: pixabay px-6785201 (woman shower steam)
-slide 5: pixabay px-254120 (woman applying body lotion)
-slide 6: app screenshot 0
-slide 6: app screenshot 0 (tr)
-rendered 2026-12-10-1-shower-filter-myth en+tr
-slide 1: photo search failed: The read operation timed out
 slide 1: no photo for 'woman applying sunscreen face', rendering without
-slide 2: photo search failed: The read operation timed out
-slide 2: no photo for 'cream on finger', rendering without
-slide 3: photo search failed: The read operation timed out
-slide 3: no photo for 'woman looking mirror', rendering without
-slide 4: photo search failed: The read operation timed out
+slide 2: pixabay px-3148755 (cream on finger)
+slide 3: pixabay px-9123356 (woman looking mirror)
 slide 4: no photo for 'skincare products shelf', rendering without
-slide 5: pixabay px-10466969 (hands face cream)
-slide 6: photo search failed: The read operation timed out
-slide 6: no photo for 'serum bottles', rendering without
+slide 5: reused pixabay photo
+slide 6: pixabay px-3287397 (serum bottles)
 slide 7: app screenshot 0
 slide 7: app screenshot 0 (tr)
 rendered 2026-12-10-2-pilling-if en+tr
 slide 1: no photo for 'skincare serum bottles', rendering without
-slide 2: pixabay px-4004913 (dropper serum)
-slide 3: pixabay px-6157941 (cream tube)
-slide 4: pixabay px-5295644 (face scrub)
-slide 5: pixabay px-5180078 (vitamin c serum orange)
-slide 6: pixabay px-1840538 (woman applying serum)
+slide 2: reused pixabay photo
+slide 3: reused pixabay photo
+slide 4: reused pixabay photo
+slide 5: reused pixabay photo
+slide 6: reused pixabay photo
 slide 7: app screenshot 0
 slide 7: app screenshot 0 (tr)
 rendered 2026-12-11-1-actives-not-same-night en+tr
-slide 1: photo search failed: The read operation timed out
 slide 1: no photo for 'skincare serum bottle', rendering without
-slide 2: pixabay px-4981310 (dropper serum)
-slide 3: pixabay px-5905209 (woman touching cheek)
+slide 2: reused pixabay photo
+slide 3: reused pixabay photo
 slide 4: no photo for 'skincare products shelf', rendering without
-slide 5: pixabay px-5884 (sunscreen bottle)
-slide 6: pixabay px-5551153 (calendar desk)
+slide 5: reused pixabay photo
+slide 6: reused pixabay photo
 slide 7: app screenshot 0
 slide 7: app screenshot 0 (tr)
 rendered 2026-12-11-2-tranexamic-acid en+tr
