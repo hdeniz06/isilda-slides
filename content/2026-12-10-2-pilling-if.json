@@ -12,28 +12,28 @@
       "type": "hook",
       "text": "Your skincare keeps *pilling* because…",
       "sub": "most people do #2",
-      "photo": "woman applying sunscreen face"
+      "photo": "sun cream face"
     },
     {
       "type": "point",
       "num": 1,
       "title": "You're using *too much*",
       "body": "Extra product has nowhere to go, so it sits on top and rolls up. A *pea-sized* amount covers most of the face.",
-      "photo": "cream on finger"
+      "photo": "cream fingertip"
     },
     {
       "type": "point",
       "num": 2,
       "title": "You're not *waiting*",
       "body": "Layering before the step below settles is a classic cause. Give each layer *a minute or two*.",
-      "photo": "woman looking mirror"
+      "photo": "bathroom mirror reflection"
     },
     {
       "type": "point",
       "num": 3,
       "title": "Your bases *clash*",
       "body": "Water-based and silicone-heavy formulas don't always mix. If two products pill together, try *swapping one*.",
-      "photo": "skincare products shelf"
+      "photo": "cosmetic jars"
     },
     {
       "type": "point",
@@ -47,7 +47,7 @@
       "num": 5,
       "title": "Too many *layers*",
       "body": "Toner, essence, two serums, cream, SPF. Fewer steps means less to *roll up*.",
-      "photo": "serum bottles"
+      "photo": "glass cosmetic bottles"
     },
     {
       "type": "app",
