@@ -1,36 +1,35 @@
-slide 1: reused pixabay photo
-slide 2: pixabay px-5195317 (cosmetic oil bottle)
-slide 3: reused pixabay photo
-slide 4: reused pixabay photo
-slide 5: reused pixabay photo
-slide 6: pixabay px-4604201 (beauty cream woman)
-slide 7: app screenshot 0
-slide 7: app screenshot 0 (tr)
-rendered 2026-12-09-2-squalane-oil-shy en+tr
-slide 1: pixabay px-4401300 (sun cream face)
 slide 2: reused pixabay photo
 slide 3: reused pixabay photo
-slide 4: pixabay px-548198 (cosmetic jars)
+slide 4: reused pixabay photo
 slide 5: reused pixabay photo
 slide 6: reused pixabay photo
 slide 7: app screenshot 0
 slide 7: app screenshot 0 (tr)
-rendered 2026-12-10-2-pilling-if en+tr
-slide 1: pixabay px-196627 (amber dropper bottle)
+rendered 2026-12-09-2-squalane-oil-shy en+tr
+slide 1: reused pixabay photo
 slide 2: reused pixabay photo
 slide 3: reused pixabay photo
 slide 4: reused pixabay photo
+slide 6: app screenshot 0
+slide 6: app screenshot 0 (tr)
+rendered 2026-12-10-1-shower-filter-myth en+tr
+slide 3: reused pixabay photo
+slide 6: reused pixabay photo
+slide 7: app screenshot 0
+slide 7: app screenshot 0 (tr)
+rendered 2026-12-10-2-pilling-if en+tr
+slide 1: reused pixabay photo
+slide 2: reused pixabay photo
+slide 3: reused pixabay photo
 slide 5: reused pixabay photo
 slide 6: reused pixabay photo
 slide 7: app screenshot 0
 slide 7: app screenshot 0 (tr)
 rendered 2026-12-11-1-actives-not-same-night en+tr
-slide 1: pixabay px-9848839 (beauty serum)
+slide 1: reused pixabay photo
 slide 2: reused pixabay photo
 slide 3: reused pixabay photo
-slide 4: pixabay px-4726517 (cosmetics flat lay)
-slide 5: reused pixabay photo
-slide 6: reused pixabay photo
+slide 4: reused pixabay photo
 slide 7: app screenshot 0
 slide 7: app screenshot 0 (tr)
 rendered 2026-12-11-2-tranexamic-acid en+tr
