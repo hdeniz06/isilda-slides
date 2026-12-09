@@ -1,22 +1,22 @@
 slide 1: reused pixabay photo
-slide 2: no photo for 'skincare serum bottle', rendering without
+slide 2: pixabay px-5195317 (cosmetic oil bottle)
 slide 3: reused pixabay photo
 slide 4: reused pixabay photo
 slide 5: reused pixabay photo
-slide 6: no photo for 'woman applying face cream', rendering without
+slide 6: pixabay px-4604201 (beauty cream woman)
 slide 7: app screenshot 0
 slide 7: app screenshot 0 (tr)
 rendered 2026-12-09-2-squalane-oil-shy en+tr
-slide 1: no photo for 'woman applying sunscreen face', rendering without
-slide 2: pixabay px-3148755 (cream on finger)
-slide 3: pixabay px-9123356 (woman looking mirror)
-slide 4: no photo for 'skincare products shelf', rendering without
+slide 1: pixabay px-4401300 (sun cream face)
+slide 2: reused pixabay photo
+slide 3: reused pixabay photo
+slide 4: pixabay px-548198 (cosmetic jars)
 slide 5: reused pixabay photo
-slide 6: pixabay px-3287397 (serum bottles)
+slide 6: reused pixabay photo
 slide 7: app screenshot 0
 slide 7: app screenshot 0 (tr)
 rendered 2026-12-10-2-pilling-if en+tr
-slide 1: no photo for 'skincare serum bottles', rendering without
+slide 1: pixabay px-196627 (amber dropper bottle)
 slide 2: reused pixabay photo
 slide 3: reused pixabay photo
 slide 4: reused pixabay photo
@@ -25,10 +25,10 @@ slide 6: reused pixabay photo
 slide 7: app screenshot 0
 slide 7: app screenshot 0 (tr)
 rendered 2026-12-11-1-actives-not-same-night en+tr
-slide 1: no photo for 'skincare serum bottle', rendering without
+slide 1: pixabay px-9848839 (beauty serum)
 slide 2: reused pixabay photo
 slide 3: reused pixabay photo
-slide 4: no photo for 'skincare products shelf', rendering without
+slide 4: pixabay px-4726517 (cosmetics flat lay)
 slide 5: reused pixabay photo
 slide 6: reused pixabay photo
 slide 7: app screenshot 0
