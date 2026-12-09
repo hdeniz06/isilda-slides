@@ -1,0 +1,91 @@
+{
+  "id": "2026-12-09-2-squalane-oil-shy",
+  "title": "Squalane for oil-shy skin",
+  "date": "2026-12-09",
+  "slot": 2,
+  "style": "photo",
+  "hook_formula": "F8",
+  "mentions_app": true,
+  "caption": "If every face oil you've tried felt greasy, squalane might change your mind. It's a stable, lightweight version of something your skin already makes, and a couple of drops go a long way in winter. Have you tried squalane yet, or are you still team no-oil? #squalane #faceoil #winterskincare #skincareingredients #skincare",
+  "slides": [
+    {
+      "type": "hook",
+      "text": "Face oils feel *greasy* on you? Read this",
+      "sub": "#3 is why it's different",
+      "photo": "face oil dropper"
+    },
+    {
+      "type": "point",
+      "num": 1,
+      "title": "Meet *squalane*",
+      "body": "A lightweight oil that sinks in fast. It's one of the few oils people with *oily skin* often say they can wear.",
+      "photo": "skincare serum bottle"
+    },
+    {
+      "type": "point",
+      "num": 2,
+      "title": "Your skin already *makes* a version",
+      "body": "Squalene, with an E, is part of your skin's natural oil. Squalane, with an A, is the *skincare* version.",
+      "photo": "woman touching face"
+    },
+    {
+      "type": "point",
+      "num": 3,
+      "title": "Why the *A* matters",
+      "body": "Squalene oxidizes easily. Squalane is hydrogenated, so it's far more *stable* on the shelf and on your skin.",
+      "photo": "glass dropper bottle"
+    },
+    {
+      "type": "point",
+      "num": 4,
+      "title": "Where it comes from *now*",
+      "body": "Most squalane today is plant-derived, often from olives or sugarcane. Check the label if *sourcing* matters to you.",
+      "photo": "olives olive oil"
+    },
+    {
+      "type": "point",
+      "num": 5,
+      "title": "How to use it",
+      "body": "Two or three drops after moisturizer, or mixed into it. In winter, it helps *lock in* what's underneath.",
+      "photo": "woman applying face cream"
+    },
+    {
+      "type": "app",
+      "title": "Oil-shy? I built *Glowtrack* to scan your skin and build a routine that feels *light enough*.",
+      "screenshot": 0
+    }
+  ],
+  "tr": {
+    "title": "Yağdan çekinenlere skualan",
+    "caption": "Denediğin her yüz yağı yağlı his bıraktıysa skualan fikrini değiştirebilir. Cildinin zaten ürettiği bir maddenin stabil ve hafif hali; kışın birkaç damlası bile yeter. Sen skualan denedin mi, yoksa hâlâ yağa mesafeli misin? #ciltbakımı #ciltbakimi #yüzyağı #kışbakımı #skincare",
+    "slides": [
+      {
+        "text": "Yüz yağları sende *yağlı* his bırakıyorsa bunu oku",
+        "sub": "3. madde neden farklı olduğunu anlatıyor"
+      },
+      {
+        "title": "*Skualan* ile tanış",
+        "body": "Hızla emilen hafif bir yağ. *Yağlı ciltlerin* bile çoğu zaman rahatça kullanabildiği nadir yağlardan biri."
+      },
+      {
+        "title": "Cildin zaten bir türünü *üretiyor*",
+        "body": "E harfiyle skualen, cildinin doğal yağının bir parçası. A harfiyle skualan ise onun *cilt bakım* versiyonu."
+      },
+      {
+        "title": "O tek harf neden *önemli*?",
+        "body": "Skualen kolayca oksitlenir. Skualan hidrojenlenmiştir; rafta da cildinde de çok daha *stabil* kalır."
+      },
+      {
+        "title": "Bugün nereden *geliyor*?",
+        "body": "Günümüzde çoğu skualan bitkisel; genelde zeytin ya da şeker kamışından. *Kaynak* senin için önemliyse etikete bak."
+      },
+      {
+        "title": "Nasıl kullanılır?",
+        "body": "Nemlendiriciden sonra iki üç damla, ya da kremine karıştır. Kışın altındaki nemi *hapsetmeye* yardım eder."
+      },
+      {
+        "title": "Yağdan çekiniyor musun? *Işılda*'yı cildini tarayıp ona *uygun hafiflikte* bir rutin kursun diye geliştirdim."
+      }
+    ]
+  }
+}

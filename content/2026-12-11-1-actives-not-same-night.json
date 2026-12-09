@@ -1,0 +1,91 @@
+{
+  "id": "2026-12-11-1-actives-not-same-night",
+  "title": "Actives not to stack",
+  "date": "2026-12-11",
+  "slot": 1,
+  "style": "photo",
+  "hook_formula": "F2",
+  "mentions_app": true,
+  "caption": "Strong actives can each be great on their own and still be too much when they land on your face in the same session. Splitting them between morning and night, or alternating nights, keeps your skin a lot calmer, especially in winter. Which combo did you learn about the hard way? #skincareactives #retinol #exfoliation #skincareroutine #skincare",
+  "slides": [
+    {
+      "type": "hook",
+      "text": "4 actives you shouldn't *stack* in one night",
+      "sub": "#4 catches a lot of people",
+      "photo": "skincare serum bottles"
+    },
+    {
+      "type": "point",
+      "num": 1,
+      "title": "Retinol + *exfoliating acids*",
+      "body": "AHAs or BHAs on top of retinol is a fast track to stinging and flaking. *Alternate nights* instead.",
+      "photo": "dropper serum"
+    },
+    {
+      "type": "point",
+      "num": 2,
+      "title": "Retinoids + *benzoyl peroxide*",
+      "body": "Benzoyl peroxide can break down some retinoids, and both are drying. Use them at *different times* of day.",
+      "photo": "cream tube"
+    },
+    {
+      "type": "point",
+      "num": 3,
+      "title": "Two *exfoliants* at once",
+      "body": "Acid toner, acid serum, then a scrub? That's *over-exfoliating*. Pick one per night.",
+      "photo": "face scrub"
+    },
+    {
+      "type": "point",
+      "num": 4,
+      "title": "Vitamin C + *strong acids*",
+      "body": "Both are low pH, so together they often sting. Many people move vitamin C to the *morning*.",
+      "photo": "vitamin c serum orange"
+    },
+    {
+      "type": "point",
+      "num": 5,
+      "title": "Good news: niacinamide + vitamin C",
+      "body": "That old 'never mix' rule is outdated. Most people can use them together *just fine*.",
+      "photo": "woman applying serum"
+    },
+    {
+      "type": "app",
+      "title": "Juggling actives? *Glowtrack* scans your skin and splits your routine into *morning and night*.",
+      "screenshot": 0
+    }
+  ],
+  "tr": {
+    "title": "Aynı gece sürülmeyecek aktifler",
+    "caption": "Güçlü aktiflerin her biri tek başına harika olabilir ama aynı seansta yüzüne geldiklerinde fazla gelebilir. Onları sabah ve akşama bölmek ya da gün aşırı kullanmak cildini özellikle kışın çok daha sakin tutar. Sen hangi kombinasyonu acı tecrübeyle öğrendin? #ciltbakımı #ciltbakimi #retinol #aktifler #skincare",
+    "slides": [
+      {
+        "text": "Aynı gece *üst üste* sürmemen gereken 4 aktif",
+        "sub": "4. maddeye çoğu kişi takılıyor"
+      },
+      {
+        "title": "Retinol + *peeling asitleri*",
+        "body": "Retinolün üstüne AHA ya da BHA, batma ve soyulmanın kestirme yolu. Onun yerine *gün aşırı* kullan."
+      },
+      {
+        "title": "Retinoid + *benzoil peroksit*",
+        "body": "Benzoil peroksit bazı retinoidleri bozabilir, ikisi de kurutur. Günün *farklı saatlerinde* kullan."
+      },
+      {
+        "title": "Aynı anda iki *peeling*",
+        "body": "Asitli tonik, asitli serum, üstüne bir de scrub mı? Bu *aşırı peeling*. Her gece birini seç."
+      },
+      {
+        "title": "C vitamini + *güçlü asitler*",
+        "body": "İkisinin de pH'ı düşük, birlikte çoğu zaman batar. Pek çok kişi C vitaminini *sabaha* alır."
+      },
+      {
+        "title": "İyi haber: niasinamid + C vitamini",
+        "body": "O eski 'asla karıştırma' kuralı artık geçerli değil. Çoğu kişi ikisini birlikte *rahatça* kullanabilir."
+      },
+      {
+        "title": "Aktifler birbirine mi karıştı? *Işılda* cildini tarar, rutinini *sabah ve akşam* diye ayırır."
+      }
+    ]
+  }
+}

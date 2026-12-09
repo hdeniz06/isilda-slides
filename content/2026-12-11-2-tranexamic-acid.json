@@ -1,0 +1,91 @@
+{
+  "id": "2026-12-11-2-tranexamic-acid",
+  "title": "Tranexamic acid basics",
+  "date": "2026-12-11",
+  "slot": 2,
+  "style": "photo",
+  "hook_formula": "F6",
+  "mentions_app": true,
+  "caption": "Tranexamic acid keeps showing up in serums aimed at dark spots and uneven tone, often next to niacinamide or vitamin C. It's generally well tolerated, but it's slow, and without daily SPF it has a much harder job. Have you seen tranexamic acid on any of your labels yet? #tranexamicacid #darkspots #eventone #skincareingredients #skincare",
+  "slides": [
+    {
+      "type": "hook",
+      "text": "The *dark spot* ingredient flying under the radar",
+      "sub": "#4 is the step everyone skips",
+      "photo": "skincare serum bottle"
+    },
+    {
+      "type": "point",
+      "num": 1,
+      "title": "Meet *tranexamic acid*",
+      "body": "A synthetic ingredient derived from the amino acid lysine. In skincare, it's studied for *dark spots* and uneven tone.",
+      "photo": "dropper serum"
+    },
+    {
+      "type": "point",
+      "num": 2,
+      "title": "Usually *easy-going*",
+      "body": "It's generally well tolerated, which is why it often shows up in formulas for *sensitive* skin.",
+      "photo": "woman touching cheek"
+    },
+    {
+      "type": "point",
+      "num": 3,
+      "title": "It plays well with *others*",
+      "body": "You'll often see it paired with niacinamide or vitamin C in the *same* serum.",
+      "photo": "skincare products shelf"
+    },
+    {
+      "type": "point",
+      "num": 4,
+      "title": "SPF is *non-negotiable*",
+      "body": "Sun exposure keeps dark spots going. Without daily sunscreen, any brightening step has a much *harder* job.",
+      "photo": "sunscreen bottle"
+    },
+    {
+      "type": "point",
+      "num": 5,
+      "title": "Think *months*, not days",
+      "body": "Dark spots fade slowly, if they fade. Give any brightening routine *two to three months* before judging.",
+      "photo": "calendar desk"
+    },
+    {
+      "type": "app",
+      "title": "Spot routines take months. I built *Glowtrack* to scan your skin and log your score *monthly*.",
+      "screenshot": 0
+    }
+  ],
+  "tr": {
+    "title": "Traneksamik asit",
+    "caption": "Traneksamik asit koyu leke ve ton eşitsizliğine yönelik serumlarda giderek daha sık görünüyor, çoğu zaman niasinamid ya da C vitaminiyle birlikte. Genelde iyi tolere ediliyor ama yavaş çalışıyor ve günlük SPF olmadan işi çok zor. Senin ürünlerinin etiketinde traneksamik asit var mı? #ciltbakımı #ciltbakimi #lekebakımı #traneksamikasit #skincare",
+    "slides": [
+      {
+        "text": "Pek bilinmeyen bir *leke* içeriği",
+        "sub": "4. maddeyi herkes atlıyor"
+      },
+      {
+        "title": "*Traneksamik asit* ile tanış",
+        "body": "Lizin amino asidinden türetilen sentetik bir içerik. Cilt bakımında *koyu lekeler* ve ton eşitsizliği için araştırılıyor."
+      },
+      {
+        "title": "Genelde *uyumlu*",
+        "body": "Çoğu cilt tarafından iyi tolere edilir; bu yüzden *hassas* ciltlere yönelik formüllerde sık görülür."
+      },
+      {
+        "title": "Başkalarıyla *iyi anlaşır*",
+        "body": "Çoğu zaman niasinamid ya da C vitaminiyle *aynı* serumda karşına çıkar."
+      },
+      {
+        "title": "SPF *pazarlık konusu* değil",
+        "body": "Güneş lekeleri besler. Her gün güneş kremi yoksa hiçbir aydınlatıcı adım işini *kolay* yapamaz."
+      },
+      {
+        "title": "Gün değil, *ay* say",
+        "body": "Lekeler yavaş açılır, açılırsa. Bir aydınlatıcı rutini yargılamadan önce *iki üç ay* ver."
+      },
+      {
+        "title": "Leke rutinleri aylar sürer. *Işılda*'yı cildini tarayıp skorunu *ay ay* kaydetsin diye geliştirdim."
+      }
+    ]
+  }
+}

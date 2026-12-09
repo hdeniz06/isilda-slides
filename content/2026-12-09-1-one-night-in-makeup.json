@@ -1,0 +1,91 @@
+{
+  "id": "2026-12-09-1-one-night-in-makeup",
+  "title": "One night in makeup",
+  "date": "2026-12-09",
+  "slot": 1,
+  "style": "photo",
+  "hook_formula": "F9",
+  "mentions_app": true,
+  "caption": "Party season means a few nights where your makeup comes off at 2am, or not at all. One night won't wreck your skin, but it's worth knowing what actually happens and how to make the morning after easier. Be honest: how often do you fall asleep with your makeup on? #partyseason #makeupremoval #skincaretips #nightroutine #skincare",
+  "slides": [
+    {
+      "type": "hook",
+      "text": "What *one night* in makeup actually does",
+      "sub": "slide 6 saves your next party",
+      "photo": "woman sleeping bed"
+    },
+    {
+      "type": "point",
+      "num": 1,
+      "title": "One night won't *ruin* your skin",
+      "body": "But makeup, oil and sweat sit there for hours. On breakout-prone skin, that mix can *clog pores*.",
+      "photo": "makeup brushes"
+    },
+    {
+      "type": "point",
+      "num": 2,
+      "title": "Your eyes feel it *first*",
+      "body": "Mascara and liner can flake into your eyes overnight. That's often why they feel *itchy* or gritty by morning.",
+      "photo": "mascara eyelashes"
+    },
+    {
+      "type": "point",
+      "num": 3,
+      "title": "Your pillowcase *wears it* too",
+      "body": "Foundation and oil rub off onto the fabric. Swap or wash it, so your face doesn't *sleep in it* again.",
+      "photo": "white pillow bed"
+    },
+    {
+      "type": "point",
+      "num": 4,
+      "title": "The morning after: go *gentle*",
+      "body": "No scrubbing. Melt it off with a cleansing balm or oil, follow with a mild cleanser, then *moisturize*.",
+      "photo": "washing face sink"
+    },
+    {
+      "type": "point",
+      "num": 5,
+      "title": "The *30-second* backup plan",
+      "body": "Keep micellar water and cotton pads by your bed. Not perfect, but *way better* than sleeping in it.",
+      "photo": "cotton pads"
+    },
+    {
+      "type": "app",
+      "title": "Party season? *Glowtrack* scans your skin the morning after and shows how your *skin score* compares.",
+      "screenshot": 0
+    }
+  ],
+  "tr": {
+    "title": "Makyajla bir gece",
+    "caption": "Parti sezonunda makyajın gece 2'de çıktığı, hatta hiç çıkmadığı geceler oluyor. Tek bir gece cildini mahvetmez ama gerçekte ne olduğunu ve ertesi sabahı nasıl kolaylaştıracağını bilmek işine yarar. Dürüst ol: kaç kere makyajla uyuyakaldın? #ciltbakımı #ciltbakimi #makyajtemizleme #gecerutini #skincare",
+    "slides": [
+      {
+        "text": "Makyajla *bir gece* uyumak aslında ne yapar?",
+        "sub": "6. slayt bir sonraki partini kurtarır"
+      },
+      {
+        "title": "Tek gece cildini *mahvetmez*",
+        "body": "Ama makyaj, yağ ve ter saatlerce cildinde kalır. Sivilceye yatkın ciltte bu karışım *gözenekleri tıkayabilir*."
+      },
+      {
+        "title": "İlk *gözlerin* hisseder",
+        "body": "Rimel ve eyeliner gece boyunca gözüne dökülebilir. Sabah gözlerinin *kaşınması* ya da batması çoğu zaman bundandır."
+      },
+      {
+        "title": "Makyajı *yastığın* da taşır",
+        "body": "Fondöten ve yağ kılıfa bulaşır. Kılıfı değiştir ya da yıka, yüzün ertesi gece de *onun üstünde* yatmasın."
+      },
+      {
+        "title": "Ertesi sabah: *nazik* ol",
+        "body": "Ovalamak yok. Önce temizleme balmı ya da yağıyla erit, sonra yumuşak bir temizleyici, ardından *nemlendirici*."
+      },
+      {
+        "title": "*30 saniyelik* yedek plan",
+        "body": "Yatağının yanında misel su ve pamuk dursun. Kusursuz değil ama makyajla uyumaktan *çok daha iyi*."
+      },
+      {
+        "title": "Parti sezonu mu? *Işılda* ertesi sabah cildini tarar, *cilt skorunu* önceki günlerle karşılaştırır."
+      }
+    ]
+  }
+}

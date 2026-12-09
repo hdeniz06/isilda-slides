@@ -1,0 +1,80 @@
+{
+  "id": "2026-12-10-1-shower-filter-myth",
+  "title": "Shower filter reality",
+  "date": "2026-12-10",
+  "slot": 1,
+  "style": "photo",
+  "hook_formula": "F5",
+  "mentions_app": true,
+  "caption": "Shower filters are all over social media as the fix for dry skin and dull hair. The catch: most showerhead filters target chlorine, not the minerals that make water hard, and the research on skin is thin. What helps more is how you shower. Do you have hard water where you live? #showerfilter #hardwater #dryskin #winterskincare #skincare",
+  "slides": [
+    {
+      "type": "hook",
+      "text": "Your shower filter probably isn't *softening* your water",
+      "sub": "#2 is what the box won't say",
+      "photo": "shower head water"
+    },
+    {
+      "type": "point",
+      "num": 1,
+      "title": "What makes water *hard*",
+      "body": "Calcium and magnesium. They leave that film on your shower glass, and some people feel it as *tight, dry* skin.",
+      "photo": "water drops glass"
+    },
+    {
+      "type": "point",
+      "num": 2,
+      "title": "Most filters don't *remove* them",
+      "body": "Showerhead filters mostly target chlorine. Softening hard water usually takes an *ion-exchange* water softener.",
+      "photo": "bathroom shower"
+    },
+    {
+      "type": "point",
+      "num": 3,
+      "title": "The skin evidence is *thin*",
+      "body": "There's little solid research showing shower filters improve skin. Results online are mostly *personal* impressions.",
+      "photo": "woman shower steam"
+    },
+    {
+      "type": "point",
+      "num": 4,
+      "title": "What helps *more*",
+      "body": "Lukewarm water, shorter showers, a gentle cleanser, and moisturizer on *damp skin* within a few minutes.",
+      "photo": "woman applying body lotion"
+    },
+    {
+      "type": "app",
+      "title": "Before buying gadgets, scan. *Glowtrack* scores your skin so you see if changes *show*.",
+      "screenshot": 0
+    }
+  ],
+  "tr": {
+    "title": "Duş filtresi gerçeği",
+    "caption": "Duş filtreleri sosyal medyada kuru cilt ve cansız saçın çözümü diye anlatılıyor. Ama çoğu duş başlığı filtresi suyu sertleştiren mineralleri değil klor gibi maddeleri hedefliyor ve cilt üzerine araştırmalar çok az. Asıl fark yaratan, nasıl duş aldığın. Senin yaşadığın yerde su sert mi? #ciltbakımı #ciltbakimi #kireçlisu #kurucilt #skincare",
+    "slides": [
+      {
+        "text": "Duş filtren büyük ihtimalle suyu *yumuşatmıyor*",
+        "sub": "2. madde kutuda yazmayan kısım"
+      },
+      {
+        "title": "Suyu *sert* yapan ne?",
+        "body": "Kalsiyum ve magnezyum. Duşakabindeki o lekeyi bırakırlar; bazı insanlar bunu *gergin, kuru* cilt olarak hisseder."
+      },
+      {
+        "title": "Çoğu filtre bunları *tutmaz*",
+        "body": "Duş başlığı filtreleri çoğunlukla klorü hedefler. Sert suyu yumuşatmak için genelde *iyon değişimli* yumuşatıcı gerekir."
+      },
+      {
+        "title": "Cilt üzerine kanıt *zayıf*",
+        "body": "Duş filtresinin cildi iyileştirdiğini gösteren sağlam araştırma az. İnternetteki sonuçlar çoğunlukla *kişisel* izlenim."
+      },
+      {
+        "title": "Asıl işe yarayan",
+        "body": "Ilık su, kısa duş, nazik bir temizleyici ve birkaç dakika içinde *nemli cilde* nemlendirici."
+      },
+      {
+        "title": "Alet almadan önce tara. *Işılda* cildine skor verir; bir değişikliğin cildine *yansıyıp yansımadığını* görürsün."
+      }
+    ]
+  }
+}

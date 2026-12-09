@@ -1,0 +1,91 @@
+{
+  "id": "2026-12-10-2-pilling-if",
+  "title": "Why your skincare pills",
+  "date": "2026-12-10",
+  "slot": 2,
+  "style": "photo",
+  "hook_formula": "F4",
+  "mentions_app": true,
+  "caption": "Those little rolls that show up when you apply sunscreen or makeup are called pilling, and they usually come from how products are layered, not from the products being bad. A few small changes in amount, timing and technique fix most of it. Which product pills on you the most? #skincarepilling #sunscreen #skincareroutine #skincaretips #skincare",
+  "slides": [
+    {
+      "type": "hook",
+      "text": "Your skincare keeps *pilling* because…",
+      "sub": "most people do #2",
+      "photo": "woman applying sunscreen face"
+    },
+    {
+      "type": "point",
+      "num": 1,
+      "title": "You're using *too much*",
+      "body": "Extra product has nowhere to go, so it sits on top and rolls up. A *pea-sized* amount covers most of the face.",
+      "photo": "cream on finger"
+    },
+    {
+      "type": "point",
+      "num": 2,
+      "title": "You're not *waiting*",
+      "body": "Layering before the step below settles is a classic cause. Give each layer *a minute or two*.",
+      "photo": "woman looking mirror"
+    },
+    {
+      "type": "point",
+      "num": 3,
+      "title": "Your bases *clash*",
+      "body": "Water-based and silicone-heavy formulas don't always mix. If two products pill together, try *swapping one*.",
+      "photo": "skincare products shelf"
+    },
+    {
+      "type": "point",
+      "num": 4,
+      "title": "You're *rubbing*, not patting",
+      "body": "Rubbing over a half-dry layer lifts it into little balls. *Press* or pat the last steps in.",
+      "photo": "hands face cream"
+    },
+    {
+      "type": "point",
+      "num": 5,
+      "title": "Too many *layers*",
+      "body": "Toner, essence, two serums, cream, SPF. Fewer steps means less to *roll up*.",
+      "photo": "serum bottles"
+    },
+    {
+      "type": "app",
+      "title": "Fewer layers, less pilling. *Glowtrack* scans your skin and keeps only the *steps it needs*.",
+      "screenshot": 0
+    }
+  ],
+  "tr": {
+    "title": "Ürünler neden topaklanır",
+    "caption": "Güneş kremi ya da makyaj sürerken çıkan o minik topaklara pilling deniyor ve sebebi çoğu zaman ürünlerin kötü olması değil, nasıl üst üste sürüldükleri. Miktarda, beklemede ve sürme tekniğinde küçük değişiklikler çoğunu çözüyor. Sende en çok hangi ürün topaklanıyor? #ciltbakımı #ciltbakimi #güneşkremi #ciltbakımrutini #skincare",
+    "slides": [
+      {
+        "text": "Ürünlerin cildinde *topaklanıyorsa* sebebi şu…",
+        "sub": "çoğu kişi 2. maddeyi yapıyor"
+      },
+      {
+        "title": "*Fazla* sürüyorsun",
+        "body": "Fazla ürün gidecek yer bulamaz, üstte kalıp topaklanır. Yüzün çoğu için *nohut kadarı* yeter."
+      },
+      {
+        "title": "*Beklemiyorsun*",
+        "body": "Alttaki katman oturmadan yenisini sürmek en klasik sebep. Her katmana *bir iki dakika* ver."
+      },
+      {
+        "title": "Formüller *anlaşamıyor*",
+        "body": "Su bazlı ve yoğun silikonlu formüller her zaman uyuşmaz. İki ürün birlikte topaklanıyorsa *birini değiştir*."
+      },
+      {
+        "title": "*Ovuyorsun*, tampon yapmıyorsun",
+        "body": "Yarı kurumuş katmanı ovmak onu minik toplara çevirir. Son adımları *bastırarak* ya da tampon yaparak sür."
+      },
+      {
+        "title": "Çok fazla *katman*",
+        "body": "Tonik, esans, iki serum, krem, SPF. Adım azaldıkça *topaklanacak* şey de azalır."
+      },
+      {
+        "title": "Daha az katman, daha az topaklanma. *Işılda* cildini tarar, sadece *ihtiyacı olan adımlarla* rutin kurar."
+      }
+    ]
+  }
+}
