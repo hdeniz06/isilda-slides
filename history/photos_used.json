@@ -6487,5 +6487,23 @@
   "url": "https://pixabay.com/photos/girl-portrait-woman-model-pose-9849745/",
   "photographer": "Shimabdinzade",
   "provider": "pixabay"
+ },
+ "px-10390475": {
+  "slideshow": "2026-12-12-2-silicones-not-villain",
+  "slide": 3,
+  "query": "face cream",
+  "src": "https://pixabay.com/get/gd81b81585bce1ae569936e9b2ce32c29d6caaefa5f746590ced87a7166ef0a1aff721ee30817cb6012727a1e99fd1be455d3225f60f3d0a23a97c59704f0a2f9_1280.jpg",
+  "url": "https://pixabay.com/photos/lion-white-mammal-big-cat-10390475/",
+  "photographer": "Carla_Manneh",
+  "provider": "pixabay"
+ },
+ "px-1344644": {
+  "slideshow": "2026-12-12-2-silicones-not-villain",
+  "slide": 4,
+  "query": "cosmetics",
+  "src": "https://pixabay.com/get/g6dca95fd3f00a1dbf47b087908ff366f3bbe3df7c6fb9d262a49bcc5c22be0a65d4fe5a380ebdb13d8799a43e69d3669605b9717c5da5ab2483b5816189ce115_1280.jpg",
+  "url": "https://pixabay.com/photos/mystical-portrait-of-a-girl-eyes-1344644/",
+  "photographer": "xusenru",
+  "provider": "pixabay"
  }
 }
