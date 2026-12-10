@@ -1,35 +1,18 @@
-slide 2: reused pixabay photo
-slide 3: reused pixabay photo
-slide 4: reused pixabay photo
-slide 5: reused pixabay photo
-slide 6: reused pixabay photo
+slide 1: pixabay px-767590 (gua sha stone)
+slide 2: pixabay px-2169099 (woman face massage)
+slide 3: pixabay px-5382004 (jade facial roller)
+slide 4: pixabay px-2759778 (face oil dropper)
+slide 5: pixabay px-10309858 (woman relaxing skincare)
+slide 6: pixabay px-10498971 (rose quartz stone)
 slide 7: app screenshot 0
 slide 7: app screenshot 0 (tr)
-rendered 2026-12-09-2-squalane-oil-shy en+tr
-slide 1: reused pixabay photo
-slide 2: reused pixabay photo
-slide 3: reused pixabay photo
-slide 4: reused pixabay photo
-slide 6: app screenshot 0
-slide 6: app screenshot 0 (tr)
-rendered 2026-12-10-1-shower-filter-myth en+tr
-slide 3: reused pixabay photo
-slide 6: reused pixabay photo
+rendered 2026-12-12-1-gua-sha-reality en+tr
+slide 1: pixabay px-5062097 (moisturizer cream texture)
+slide 2: pixabay px-3932596 (cream swatch)
+slide 3: no photo for 'woman applying face cream', rendering without
+slide 4: no photo for 'skincare products shelf', rendering without
+slide 5: pixabay px-2590500 (hand cream)
+slide 6: pixabay px-9849745 (woman looking in mirror)
 slide 7: app screenshot 0
 slide 7: app screenshot 0 (tr)
-rendered 2026-12-10-2-pilling-if en+tr
-slide 1: reused pixabay photo
-slide 2: reused pixabay photo
-slide 3: reused pixabay photo
-slide 5: reused pixabay photo
-slide 6: reused pixabay photo
-slide 7: app screenshot 0
-slide 7: app screenshot 0 (tr)
-rendered 2026-12-11-1-actives-not-same-night en+tr
-slide 1: reused pixabay photo
-slide 2: reused pixabay photo
-slide 3: reused pixabay photo
-slide 4: reused pixabay photo
-slide 7: app screenshot 0
-slide 7: app screenshot 0 (tr)
-rendered 2026-12-11-2-tranexamic-acid en+tr
+rendered 2026-12-12-2-silicones-not-villain en+tr
