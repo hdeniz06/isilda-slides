@@ -1,0 +1,98 @@
+{
+  "id": "2026-12-12-2-silicones-not-villain",
+  "title": "Silicones in moisturizer",
+  "date": "2026-12-12",
+  "slot": 2,
+  "style": "photo",
+  "hook_formula": "F3",
+  "mentions_app": true,
+  "caption": "Silicones like dimethicone get called pore-cloggers that suffocate skin, but they actually form a thin, breathable film and help creams glide on. Dimethicone is even an FDA-listed skin protectant. The real downside is pilling when you layer too much too fast. Team silicone or team silicone-free, and why? #silicones #dimethicone #skincaremyths #moisturizer #skincare",
+  "slides": [
+    {
+      "type": "hook",
+      "text": "Stop *fearing* the silicones in your moisturizer",
+      "sub": "#3 explains your pilling",
+      "photo": "moisturizer cream texture"
+    },
+    {
+      "type": "point",
+      "num": 1,
+      "title": "What they *are*",
+      "body": "Ingredients like *dimethicone* give creams that smooth, silky slip and help everything else spread evenly.",
+      "photo": "cream swatch"
+    },
+    {
+      "type": "point",
+      "num": 2,
+      "title": "They don't *suffocate* skin",
+      "body": "Silicones form a thin, *breathable* film that helps hold in moisture. Think light veil, not plastic wrap.",
+      "photo": "woman applying face cream"
+    },
+    {
+      "type": "point",
+      "num": 3,
+      "title": "But they *can* pill",
+      "body": "Layer several silicone-heavy products fast and they may roll into flakes. Use *less* and give each layer a minute.",
+      "photo": "skincare products shelf"
+    },
+    {
+      "type": "point",
+      "num": 4,
+      "title": "A real skin *protectant*",
+      "body": "Dimethicone is on the FDA's list of skin protectant ingredients, which is why it shows up in *barrier* creams.",
+      "photo": "hand cream"
+    },
+    {
+      "type": "list",
+      "title": "When to *skip* them",
+      "items": [
+        "You don't like the silky feel",
+        "Layers keep pilling, even with less product",
+        "One product seems to clog *your* pores"
+      ],
+      "photo": "woman looking in mirror"
+    },
+    {
+      "type": "app",
+      "title": "Silicone or not, your skin decides. *Glowtrack* scans it and builds a *routine* that suits it.",
+      "screenshot": 0
+    }
+  ],
+  "tr": {
+    "title": "Kremdeki silikonlar",
+    "caption": "Dimetikon gibi silikonlar cildi boğan, gözenek tıkayan içerikler diye anılıyor ama aslında nem geçiren ince bir film oluşturup kremin kolay yayılmasını sağlıyorlar. Dimetikon ABD'de FDA'nın cilt koruyucu içerik listesinde bile var. Asıl dert, fazla ve hızlı katman yapınca topaklanma. Sen silikonlu mu kullanıyorsun, silikonsuz mu? Neden? #ciltbakımı #ciltbakimi #silikon #nemlendirici #skincare",
+    "slides": [
+      {
+        "text": "Kremindeki *silikondan* korkmayı bırak",
+        "sub": "3. madde topaklanmayı açıklıyor"
+      },
+      {
+        "title": "Silikon *nedir*?",
+        "body": "*Dimetikon* gibi içerikler kreme o pürüzsüz, ipeksi dokuyu verir ve diğer içeriklerin eşit yayılmasına yardım eder."
+      },
+      {
+        "title": "Cildi *boğmaz*",
+        "body": "Silikonlar nemi tutmaya yardım eden ince, *nefes alan* bir film oluşturur. Streç film değil, hafif bir tül gibi."
+      },
+      {
+        "title": "Ama *topaklanabilir*",
+        "body": "Silikonlu ürünleri hızlı hızlı üst üste sürersen topaklanıp dökülebilir. *Daha az* sür, her katmana bir dakika ver."
+      },
+      {
+        "title": "Gerçek bir *koruyucu*",
+        "body": "Dimetikon, FDA'nın cilt koruyucu içerikler listesinde yer alıyor; *bariyer* kremlerinde bu yüzden sık görülür."
+      },
+      {
+        "title": "Ne zaman *uzak dur*?",
+        "items": [
+          "İpeksi dokuyu sevmiyorsan",
+          "Az sürmene rağmen hâlâ topaklanıyorsa",
+          "Belli bir ürün *senin* gözeneklerini tıkıyor gibiyse"
+        ]
+      },
+      {
+        "title": "Silikon olsun olmasın, kararı cildin verir. *Işılda* cildini tarar ve ona *uyan* rutini kurar."
+      }
+    ]
+  }
+}

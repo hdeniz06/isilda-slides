@@ -1,0 +1,100 @@
+{
+  "id": "2026-12-12-1-gua-sha-reality",
+  "title": "Gua sha reality check",
+  "date": "2026-12-12",
+  "slot": 1,
+  "style": "photo",
+  "hook_formula": "F5",
+  "mentions_app": true,
+  "caption": "Gua sha videos promise a snatched jawline, but a stone tool can't move bone or melt fat. What it can do is make your face look less puffy for a while and give you a calm few minutes, as long as you use it gently on well-oiled skin. Do you gua sha for the glow or for the ritual? #guasha #facialmassage #skincaremyths #skincareroutine #skincare",
+  "slides": [
+    {
+      "type": "hook",
+      "text": "Your gua sha isn't *reshaping* your face",
+      "sub": "#4 is the mistake that leaves marks",
+      "photo": "gua sha stone"
+    },
+    {
+      "type": "point",
+      "num": 1,
+      "title": "It can't move *bone* or fat",
+      "body": "No amount of scraping changes your bone structure or melts fat. That *snatched* jaw after a session is short-lived.",
+      "photo": "woman face massage"
+    },
+    {
+      "type": "point",
+      "num": 2,
+      "title": "What it *does* do",
+      "body": "Gentle strokes can make your face look less *puffy* and a bit brighter for a while. Plus, it's a relaxing ritual.",
+      "photo": "jade facial roller"
+    },
+    {
+      "type": "point",
+      "num": 3,
+      "title": "Slip comes *first*",
+      "body": "Use it on clean skin with a face oil or rich serum, so the stone *glides* instead of tugging.",
+      "photo": "face oil dropper"
+    },
+    {
+      "type": "point",
+      "num": 4,
+      "title": "Light pressure, *flat* angle",
+      "body": "Hold the tool almost flat and stroke outward. Pressing hard can leave *redness* or marks, the opposite of a glow.",
+      "photo": "woman relaxing skincare"
+    },
+    {
+      "type": "list",
+      "title": "Before you *scrape*",
+      "items": [
+        "Clean the tool after every use",
+        "Skip irritated or broken-out spots",
+        "A few strokes per area is enough",
+        "Stop if redness *lingers*"
+      ],
+      "photo": "rose quartz stone"
+    },
+    {
+      "type": "app",
+      "title": "Gua sha fan? I built *Glowtrack* to scan your skin and show what *lasts* over weeks.",
+      "screenshot": 0
+    }
+  ],
+  "tr": {
+    "title": "Gua sha gerçekleri",
+    "caption": "Gua sha videoları keskin bir çene hattı vaat ediyor ama taş bir alet kemiği oynatamaz, yağı eritemez. Yapabildiği şey yüzünü bir süreliğine daha az şiş göstermek ve sana sakin birkaç dakika kazandırmak; yeter ki yağlanmış ciltte nazikçe kullan. Sen gua sha'yı ışıltı için mi yapıyorsun, keyif için mi? #ciltbakımı #ciltbakimi #guasha #yüzmasajı #skincare",
+    "slides": [
+      {
+        "text": "Gua sha yüz hatlarını *değiştirmez*",
+        "sub": "4. madde iz bırakan hata"
+      },
+      {
+        "title": "*Kemiği* de yağı da oynatmaz",
+        "body": "Ne kadar kazırsan kazı, kemik yapın değişmez, yağ erimez. Seanstan sonraki o *keskin* çene hattı kısa sürer."
+      },
+      {
+        "title": "Asıl *yaptığı* şey",
+        "body": "Nazik hareketler yüzünü bir süreliğine daha az *şiş* ve daha canlı gösterebilir. Üstelik keyifli bir ritüel."
+      },
+      {
+        "title": "Önce *kayganlık*",
+        "body": "Temiz cilde, yüz yağı ya da yoğun bir serumla kullan; taş cildi çekiştirmeden *kaysın*."
+      },
+      {
+        "title": "Hafif baskı, *yatık* açı",
+        "body": "Aleti neredeyse cilde yatır ve dışa doğru çek. Sert bastırmak *kızarıklık* ve iz bırakabilir, ışıltının tam tersi."
+      },
+      {
+        "title": "Başlamadan *önce*",
+        "items": [
+          "Her kullanımdan sonra aleti temizle",
+          "Tahriş ya da sivilce olan yerleri atla",
+          "Her bölgeye birkaç hareket yeter",
+          "Kızarıklık *geçmiyorsa* bırak"
+        ]
+      },
+      {
+        "title": "Gua sha seviyor musun? *Işılda*'yı geliştirdim: cildini tarar, haftalar içinde neyin *kalıcı* olduğunu gösterir."
+      }
+    ]
+  }
+}
