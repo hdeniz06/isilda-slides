@@ -1,18 +1,9 @@
-slide 1: pixabay px-6091849 (peel off face mask)
-slide 2: pixabay px-5951784 (black face mask)
-slide 3: pixabay px-2114411 (face skin closeup)
-slide 4: pixabay px-5852008 (woman touching face)
-slide 5: pixabay px-4314165 (woman applying face mask)
-slide 6: pixabay px-642517 (skincare products bathroom)
-slide 7: app screenshot 0
-slide 7: app screenshot 0 (tr)
-rendered 2026-12-13-1-peel-off-mask-truth en+tr
-slide 1: no photo for 'skincare serum bottle', rendering without
-slide 2: no photo for 'skincare bottle dropper', rendering without
-slide 3: pixabay px-1544443 (serum dropper)
-slide 4: pixabay px-3334199 (cosmetic glass vials)
-slide 5: pixabay px-2498669 (woman skincare routine)
-slide 6: no photo for 'skincare products shelf', rendering without
+slide 1: pixabay px-789754 (cosmetic bottle)
+slide 2: pixabay px-4724302 (dropper bottle)
+slide 3: reused pixabay photo
+slide 4: reused pixabay photo
+slide 5: reused pixabay photo
+slide 6: pixabay px-3096701 (cosmetics)
 slide 7: app screenshot 0
 slide 7: app screenshot 0 (tr)
 rendered 2026-12-13-2-essence-serum-ampoule en+tr
