@@ -1,5 +1,5 @@
 {
-  "id": "2026-12-13-2-essence-serum-ampoule",
+  "id": "2026-12-13-2-essence-serum-layers",
   "title": "Essence vs serum vs ampoule",
   "date": "2026-12-13",
   "slot": 2,
@@ -12,35 +12,35 @@
       "type": "hook",
       "text": "Essence, serum, ampoule: do you need *all three*?",
       "sub": "#4 saves you money",
-      "photo": "cosmetic bottle"
+      "photo": "skincare serum woman"
     },
     {
       "type": "point",
       "num": 1,
       "title": "Essence: the *watery* one",
       "body": "Thin and lightweight, usually focused on *hydration*. It goes on right after cleansing or toner, before thicker layers.",
-      "photo": "dropper bottle"
+      "photo": "face serum"
     },
     {
       "type": "point",
       "num": 2,
       "title": "Serum: the *targeted* one",
       "body": "A bit thicker and more concentrated, built around one goal like *hydration*, dullness or uneven tone.",
-      "photo": "serum dropper"
+      "photo": "skin care cosmetics"
     },
     {
       "type": "point",
       "num": 3,
       "title": "Ampoule: a *stronger* serum",
       "body": "Usually a more concentrated serum sold in small doses. The name is *marketing*, not a regulated category.",
-      "photo": "cosmetic glass vials"
+      "photo": "cosmetic cream"
     },
     {
       "type": "point",
       "num": 4,
       "title": "You rarely need *all three*",
       "body": "If two bottles do the same job, you're *paying twice*. One well-chosen serum covers most routines.",
-      "photo": "woman skincare routine"
+      "photo": "woman applying cream"
     },
     {
       "type": "list",
@@ -51,7 +51,7 @@
         "Moisturizer last at night",
         "*SPF* last in the morning"
       ],
-      "photo": "cosmetics"
+      "photo": "skincare flatlay"
     },
     {
       "type": "app",

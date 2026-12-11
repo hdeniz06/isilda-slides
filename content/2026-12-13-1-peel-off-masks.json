@@ -1,5 +1,5 @@
 {
-  "id": "2026-12-13-1-peel-off-mask-truth",
+  "id": "2026-12-13-1-peel-off-masks",
   "title": "Peel-off mask truth",
   "date": "2026-12-13",
   "slot": 1,
@@ -12,28 +12,28 @@
       "type": "hook",
       "text": "You're probably peeling off more than *gunk*",
       "sub": "slide 2 shows what's really on it",
-      "photo": "peel off face mask"
+      "photo": "beauty mask face"
     },
     {
       "type": "point",
       "num": 1,
       "title": "What's *actually* on the mask",
       "body": "Mostly dead skin cells, surface oil and tiny *peach fuzz* hairs. The deeper stuff in your pores usually stays put.",
-      "photo": "black face mask"
+      "photo": "spa facial"
     },
     {
       "type": "point",
       "num": 2,
       "title": "Those dots *come back*",
       "body": "The gray dots on your nose are often sebaceous filaments. They *refill* within weeks, so the results fade fast.",
-      "photo": "face skin closeup"
+      "photo": "woman face skin"
     },
     {
       "type": "point",
       "num": 3,
       "title": "Ripping it off can *irritate*",
       "body": "Pulling a dried film off tugs at your skin. Winter-dry or *sensitive* skin can end up red and flaky.",
-      "photo": "woman touching face"
+      "photo": "woman touching face skin"
     },
     {
       "type": "list",
@@ -45,14 +45,14 @@
         "Moisturize right after",
         "Once a week, *at most*"
       ],
-      "photo": "woman applying face mask"
+      "photo": "facial treatment"
     },
     {
       "type": "point",
       "num": 4,
       "title": "What helps *every day*",
       "body": "Gentle cleansing, a *salicylic acid* product a few nights a week and a non-comedogenic moisturizer.",
-      "photo": "skincare products bathroom"
+      "photo": "skincare products"
     },
     {
       "type": "app",
