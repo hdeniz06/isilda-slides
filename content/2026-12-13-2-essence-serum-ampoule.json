@@ -1,0 +1,100 @@
+{
+  "id": "2026-12-13-2-essence-serum-ampoule",
+  "title": "Essence vs serum vs ampoule",
+  "date": "2026-12-13",
+  "slot": 2,
+  "style": "photo",
+  "hook_formula": "F7",
+  "mentions_app": true,
+  "caption": "Essence, serum and ampoule all come in tiny bottles and promise a glow, so it's easy to end up buying all three. Essences are thin hydrating layers, serums focus on one goal, and ampoules are usually just more concentrated serums. If two of them do the same job, one is plenty. How many bottles are in your routine right now? #essence #serum #skincareroutine #kbeauty #skincaretips",
+  "slides": [
+    {
+      "type": "hook",
+      "text": "Essence, serum, ampoule: do you need *all three*?",
+      "sub": "#4 saves you money",
+      "photo": "skincare serum bottle"
+    },
+    {
+      "type": "point",
+      "num": 1,
+      "title": "Essence: the *watery* one",
+      "body": "Thin and lightweight, usually focused on *hydration*. It goes on right after cleansing or toner, before thicker layers.",
+      "photo": "skincare bottle dropper"
+    },
+    {
+      "type": "point",
+      "num": 2,
+      "title": "Serum: the *targeted* one",
+      "body": "A bit thicker and more concentrated, built around one goal like *hydration*, dullness or uneven tone.",
+      "photo": "serum dropper"
+    },
+    {
+      "type": "point",
+      "num": 3,
+      "title": "Ampoule: a *stronger* serum",
+      "body": "Usually a more concentrated serum sold in small doses. The name is *marketing*, not a regulated category.",
+      "photo": "cosmetic glass vials"
+    },
+    {
+      "type": "point",
+      "num": 4,
+      "title": "You rarely need *all three*",
+      "body": "If two bottles do the same job, you're *paying twice*. One well-chosen serum covers most routines.",
+      "photo": "woman skincare routine"
+    },
+    {
+      "type": "list",
+      "title": "If you do *layer* them",
+      "items": [
+        "Thinnest to thickest",
+        "Essence, then serum or ampoule",
+        "Moisturizer last at night",
+        "*SPF* last in the morning"
+      ],
+      "photo": "skincare products shelf"
+    },
+    {
+      "type": "app",
+      "title": "Which bottle do you need? I built *Glowtrack* to scan your skin and plan your *layers*.",
+      "screenshot": 0
+    }
+  ],
+  "tr": {
+    "title": "Esans, serum, ampul",
+    "caption": "Esans, serum ve ampul hepsi küçük şişelerde geliyor ve ışıltı vaat ediyor, o yüzden üçünü birden almak çok kolay. Esans ince, nem veren bir katman; serum tek bir hedefe odaklanır; ampul ise çoğu zaman daha konsantre bir serum. İkisi aynı işi yapıyorsa biri yeter. Şu an rutininde kaç şişe var? #ciltbakımı #ciltbakimi #serum #ciltbakımrutini #kbeauty",
+    "slides": [
+      {
+        "text": "Esans, serum, ampul: *üçü de* şart mı?",
+        "sub": "4. madde paranı cebinde tutar"
+      },
+      {
+        "title": "Esans: *sulu* olan",
+        "body": "İnce ve hafif dokulu, genelde *nem* odaklı. Temizlik ya da tonikten hemen sonra, kalın katmanlardan önce sürülür."
+      },
+      {
+        "title": "Serum: *hedefli* olan",
+        "body": "Biraz daha yoğun ve konsantre; *nem*, donukluk ya da ton eşitsizliği gibi tek bir hedefe odaklanır."
+      },
+      {
+        "title": "Ampul: *güçlendirilmiş* serum",
+        "body": "Genelde küçük dozlarda satılan daha konsantre bir serum. Adı resmi bir kategori değil, *pazarlama*."
+      },
+      {
+        "title": "Üçüne birden *nadiren* gerek var",
+        "body": "İki şişe aynı işi yapıyorsa *iki kez para* ödüyorsun. İyi seçilmiş tek bir serum çoğu rutine yeter."
+      },
+      {
+        "title": "Katman yapacaksan",
+        "items": [
+          "İnceden kalına doğru",
+          "Önce esans, sonra serum ya da ampul",
+          "Akşam en son nemlendirici",
+          "Sabah en son *güneş kremi*"
+        ]
+      },
+      {
+        "title": "Hangi şişeye ihtiyacın var? *Işılda* cildini tarar ve katmanlarını *doğru sırayla* planlar."
+      }
+    ]
+  }
+}

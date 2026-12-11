@@ -1,0 +1,102 @@
+{
+  "id": "2026-12-13-1-peel-off-mask-truth",
+  "title": "Peel-off mask truth",
+  "date": "2026-12-13",
+  "slot": 1,
+  "style": "photo",
+  "hook_formula": "F1",
+  "mentions_app": true,
+  "caption": "Peel-off masks look so satisfying on camera, but most of what comes off is dead skin, surface oil and peach fuzz, not the stuff deep in your pores. Those nose dots usually refill within weeks, and ripping a dried film off can leave winter skin red and flaky. Are you still team peel-off, or did you quit? #peeloffmask #skincaremyths #blackheads #skincaretips #skintok",
+  "slides": [
+    {
+      "type": "hook",
+      "text": "You're probably peeling off more than *gunk*",
+      "sub": "slide 2 shows what's really on it",
+      "photo": "peel off face mask"
+    },
+    {
+      "type": "point",
+      "num": 1,
+      "title": "What's *actually* on the mask",
+      "body": "Mostly dead skin cells, surface oil and tiny *peach fuzz* hairs. The deeper stuff in your pores usually stays put.",
+      "photo": "black face mask"
+    },
+    {
+      "type": "point",
+      "num": 2,
+      "title": "Those dots *come back*",
+      "body": "The gray dots on your nose are often sebaceous filaments. They *refill* within weeks, so the results fade fast.",
+      "photo": "face skin closeup"
+    },
+    {
+      "type": "point",
+      "num": 3,
+      "title": "Ripping it off can *irritate*",
+      "body": "Pulling a dried film off tugs at your skin. Winter-dry or *sensitive* skin can end up red and flaky.",
+      "photo": "woman touching face"
+    },
+    {
+      "type": "list",
+      "title": "If you still love it",
+      "items": [
+        "Thin layer on the *T-zone* only",
+        "Keep it off brows, hairline and eyes",
+        "Peel slowly from the edges",
+        "Moisturize right after",
+        "Once a week, *at most*"
+      ],
+      "photo": "woman applying face mask"
+    },
+    {
+      "type": "point",
+      "num": 4,
+      "title": "What helps *every day*",
+      "body": "Gentle cleansing, a *salicylic acid* product a few nights a week and a non-comedogenic moisturizer.",
+      "photo": "skincare products bathroom"
+    },
+    {
+      "type": "app",
+      "title": "Mask night is once a week. *Glowtrack* scans your skin and plans the *other six*.",
+      "screenshot": 0
+    }
+  ],
+  "tr": {
+    "title": "Soyulabilir maske gerçeği",
+    "caption": "Soyulabilir maskeler videoda çok tatmin edici görünüyor ama çıkanların çoğu ölü deri, yüzeydeki yağ ve ayva tüyü; gözeneğin derinindekiler değil. Burundaki noktalar birkaç haftada yeniden doluyor, kurumuş maskeyi çekip koparmak da kışın kuruyan cildi kızartabiliyor. Sen hâlâ soyulabilir maske kullanıyor musun, yoksa bıraktın mı? #ciltbakımı #ciltbakimi #siyahnokta #yüzmaskesi #skincare",
+    "slides": [
+      {
+        "text": "Soyulabilir maskeyle sadece *kir* çıkmıyor",
+        "sub": "Maskede gerçekte ne var? 2. slayta bak"
+      },
+      {
+        "title": "Maskede *aslında* ne var?",
+        "body": "Çoğunlukla ölü deri, yüzeydeki yağ ve ince *ayva tüyleri*. Gözeneğin derinindekiler genelde yerinde kalır."
+      },
+      {
+        "title": "O noktalar *geri gelir*",
+        "body": "Burnundaki gri noktalar çoğu zaman yağ filamentleri. Birkaç haftada *yeniden dolarlar*, sonuç çabucak kaybolur."
+      },
+      {
+        "title": "Çekip koparmak *tahriş eder*",
+        "body": "Kurumuş filmi çekmek cildi zorlar. Kışın kuruyan ya da *hassas* cilt kızarıp pul pul dökülebilir."
+      },
+      {
+        "title": "Yine de vazgeçemiyorsan",
+        "items": [
+          "Sadece *T bölgesine* ince bir kat",
+          "Kaşlardan, saç diplerinden ve gözlerden uzak tut",
+          "Kenarlardan yavaşça soy",
+          "Hemen ardından nemlendir",
+          "Haftada bir, *en fazla*"
+        ]
+      },
+      {
+        "title": "Her gün *işe yarayan*",
+        "body": "Nazik temizlik, haftada birkaç akşam *salisilik asitli* bir ürün ve gözenek tıkamayan bir nemlendirici."
+      },
+      {
+        "title": "Maske gecesi haftada bir. Geri kalan *altı gün* için *Işılda* cildini tarar ve rutinini kurar."
+      }
+    ]
+  }
+}
