@@ -12,14 +12,14 @@
       "type": "hook",
       "text": "Essence, serum, ampoule: do you need *all three*?",
       "sub": "#4 saves you money",
-      "photo": "skincare serum bottle"
+      "photo": "cosmetic bottle"
     },
     {
       "type": "point",
       "num": 1,
       "title": "Essence: the *watery* one",
       "body": "Thin and lightweight, usually focused on *hydration*. It goes on right after cleansing or toner, before thicker layers.",
-      "photo": "skincare bottle dropper"
+      "photo": "dropper bottle"
     },
     {
       "type": "point",
@@ -51,7 +51,7 @@
         "Moisturizer last at night",
         "*SPF* last in the morning"
       ],
-      "photo": "skincare products shelf"
+      "photo": "cosmetics"
     },
     {
       "type": "app",
