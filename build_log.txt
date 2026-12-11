@@ -1,9 +1,18 @@
-slide 1: pixabay px-789754 (cosmetic bottle)
-slide 2: pixabay px-4724302 (dropper bottle)
-slide 3: reused pixabay photo
-slide 4: reused pixabay photo
-slide 5: reused pixabay photo
-slide 6: pixabay px-3096701 (cosmetics)
+slide 1: pixabay px-3795217 (beauty mask face)
+slide 2: pixabay px-5382033 (spa facial)
+slide 3: pixabay px-10201079 (woman face skin)
+slide 4: pixabay px-3191152 (woman touching face skin)
+slide 5: pixabay px-10084507 (facial treatment)
+slide 6: pixabay px-8094493 (skincare products)
 slide 7: app screenshot 0
 slide 7: app screenshot 0 (tr)
-rendered 2026-12-13-2-essence-serum-ampoule en+tr
+rendered 2026-12-13-1-peel-off-masks en+tr
+slide 1: pixabay px-2661299 (skincare serum woman)
+slide 2: pixabay px-1843477 (face serum)
+slide 3: pixabay px-5972640 (skin care cosmetics)
+slide 4: openverse/stocksnap ov-b1c2c9ce-6959-4575-899b-bb5c8cd89ec5 (cosmetic cream)
+slide 5: pixabay px-8917623 (woman applying cream)
+slide 6: pixabay px-8227624 (skincare flatlay)
+slide 7: app screenshot 0
+slide 7: app screenshot 0 (tr)
+rendered 2026-12-13-2-essence-serum-layers en+tr
