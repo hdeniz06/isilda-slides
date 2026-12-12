@@ -1,0 +1,100 @@
+{
+  "id": "2026-12-14-2-winter-sleeping-mask",
+  "title": "Sleeping masks for winter nights",
+  "date": "2026-12-14",
+  "slot": 2,
+  "style": "photo",
+  "hook_formula": "F12",
+  "mentions_app": true,
+  "caption": "Heated rooms keep winter air dry, so your skin keeps losing water all night. That's when a sleeping mask earns its spot: a thicker last layer that helps seal in everything under it, then rinses off in the morning. It doesn't need to be every night. Do you wake up with tight skin in winter? #sleepingmask #winterskincare #nightroutine #dryskin #skintok",
+  "slides": [
+    {
+      "type": "hook",
+      "text": "Winter nights dry your skin *while you sleep*",
+      "sub": "slide 4 shows where the mask goes",
+      "photo": "woman sleeping bed"
+    },
+    {
+      "type": "point",
+      "num": 1,
+      "title": "Heated air *pulls* water out",
+      "body": "Indoor heating keeps the air dry, so water leaves your skin *faster* overnight. Hello, tight skin at 7am.",
+      "photo": "cozy winter bedroom"
+    },
+    {
+      "type": "point",
+      "num": 2,
+      "title": "What a sleeping mask *is*",
+      "body": "A leave-on night layer, usually richer than lotion, that helps *seal in* the hydrating steps under it.",
+      "photo": "face cream jar"
+    },
+    {
+      "type": "list",
+      "title": "Where it goes",
+      "items": [
+        "Cleanse with *lukewarm* water",
+        "Serum, if you use one",
+        "Moisturizer, or skip it on light nights",
+        "*Sleeping mask* last"
+      ],
+      "photo": "night skincare routine"
+    },
+    {
+      "type": "point",
+      "num": 3,
+      "title": "How often is *enough*",
+      "body": "Two or three nights a week works for many people. Still waking up *tight*? Every night is fine.",
+      "photo": "woman applying face cream"
+    },
+    {
+      "type": "point",
+      "num": 4,
+      "title": "Oily skin? Go *lighter*",
+      "body": "Pick a gel texture, focus on dry areas and swap your *pillowcase* often if you're breakout-prone.",
+      "photo": "white pillow bed"
+    },
+    {
+      "type": "app",
+      "title": "Waking up tight? *Glowtrack* scans your skin and builds a *winter night* routine.",
+      "screenshot": 0
+    }
+  ],
+  "tr": {
+    "title": "Kış geceleri için uyku maskesi",
+    "caption": "Kaloriferli odalarda hava kuru kalıyor, cildin de bütün gece nem kaybediyor. Uyku maskesi tam burada işe yarıyor: altındaki her şeyin nemini mühürlemeye yardım eden yoğun bir son katman, sabah da yıkanıp gidiyor. Her gece sürmen de gerekmiyor. Kışın sabahları cildin gergin mi uyanıyor? #ciltbakımı #ciltbakimi #uykumaskesi #kışbakımı #skincare",
+    "slides": [
+      {
+        "text": "Kış geceleri cildin *uyurken* kuruyor",
+        "sub": "Maske nereye sürülür? 4. slayt"
+      },
+      {
+        "title": "Kalorifer cildin *nemini* çeker",
+        "body": "Isıtılan odada hava kuru kalır, cildindeki su gece boyunca *daha hızlı* uçar. Sabahki gerginlik buradan geliyor."
+      },
+      {
+        "title": "Uyku maskesi *nedir*?",
+        "body": "Gece boyunca cildinde kalan, losyondan genelde daha yoğun bir katman. Altındaki nemlendirici adımları *mühürlemeye* yardım eder."
+      },
+      {
+        "title": "Sıralama böyle",
+        "items": [
+          "*Ilık* suyla temizle",
+          "Kullanıyorsan serum",
+          "Nemlendirici (hafif gecelerde atlayabilirsin)",
+          "En son *uyku maskesi*"
+        ]
+      },
+      {
+        "title": "Ne sıklıkla *yeter*?",
+        "body": "Çoğu kişiye haftada iki üç gece yeter. Sabahları hâlâ *gergin* uyanıyorsan her gece de olur."
+      },
+      {
+        "title": "Yağlı cilt mi? *Hafif* tut",
+        "body": "Jel doku seç, kuru bölgelere odaklan. Sivilceye yatkınsan *yastık kılıfını* sık değiştir."
+      },
+      {
+        "title": "Sabahları cildin gergin mi? *Işılda* cildini tarar, cilt skorunu verir ve *kışa uygun* bir gece rutini kurar."
+      }
+    ]
+  }
+}

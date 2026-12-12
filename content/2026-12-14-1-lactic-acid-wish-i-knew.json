@@ -1,0 +1,100 @@
+{
+  "id": "2026-12-14-1-lactic-acid-wish-i-knew",
+  "title": "Lactic acid: what I wish I knew",
+  "date": "2026-12-14",
+  "slot": 1,
+  "style": "photo",
+  "hook_formula": "F10",
+  "mentions_app": true,
+  "caption": "Lactic acid gets called the gentle acid, and for flaky winter skin it can be a nice first exfoliant. But gentle doesn't mean you can use it every night, skip sunscreen or stack it with retinol. Start slow and let your skin set the pace. Have you tried an acid yet, or are you still nervous about it? #lacticacid #aha #exfoliation #skincaretips #skintok",
+  "slides": [
+    {
+      "type": "hook",
+      "text": "Lactic acid: what I wish I knew *first*",
+      "sub": "#4 is the one people skip",
+      "photo": "skincare serum dropper"
+    },
+    {
+      "type": "point",
+      "num": 1,
+      "title": "It's the *gentle* AHA",
+      "body": "Lactic acid has a bigger molecule than glycolic acid, so it usually feels *gentler* on dry or sensitive skin.",
+      "photo": "woman applying serum"
+    },
+    {
+      "type": "point",
+      "num": 2,
+      "title": "It exfoliates *and* hydrates",
+      "body": "It loosens dead skin on the surface and also helps skin *hold water*. Nice for flaky winter patches.",
+      "photo": "face cream texture"
+    },
+    {
+      "type": "point",
+      "num": 3,
+      "title": "Start *low and slow*",
+      "body": "Begin with a low-strength product two or three nights a week. Add nights only if your skin stays *calm*.",
+      "photo": "skincare bottles"
+    },
+    {
+      "type": "point",
+      "num": 4,
+      "title": "Your SPF matters *more* now",
+      "body": "AHAs can make skin more *sensitive to the sun*. Wear sunscreen every morning, even on gray winter days.",
+      "photo": "sunscreen face"
+    },
+    {
+      "type": "list",
+      "title": "Don't pair it the same night",
+      "items": [
+        "*Retinol*",
+        "Other acids like glycolic or salicylic",
+        "Face scrubs and cleansing brushes",
+        "Freshly shaved or *irritated* skin"
+      ],
+      "photo": "skincare products flatlay"
+    },
+    {
+      "type": "app",
+      "title": "Adding an acid? *Glowtrack* scans your skin first and builds your routine *around* it.",
+      "screenshot": 0
+    }
+  ],
+  "tr": {
+    "title": "Laktik asit: keşke baştan bilseydim",
+    "caption": "Laktik asit \"nazik asit\" diye biliniyor ve kışın pul pul olan cilt için ilk asit olarak iyi bir seçenek olabilir. Ama nazik olması her akşam kullanılabileceği, güneş kreminin atlanabileceği ya da retinolle üst üste sürülebileceği anlamına gelmiyor. Yavaş başla, temposunu cildin belirlesin. Sen hiç asit denedin mi, yoksa hâlâ çekiniyor musun? #ciltbakımı #ciltbakimi #laktikasit #aha #skincare",
+    "slides": [
+      {
+        "text": "Laktik asit: keşke *baştan* bilseydim",
+        "sub": "4. madde en çok atlanan"
+      },
+      {
+        "title": "*Nazik* olan AHA bu",
+        "body": "Laktik asidin molekülü glikolik asitten büyük. Bu yüzden kuru ya da hassas ciltte genelde daha *nazik* hissettirir."
+      },
+      {
+        "title": "Hem arındırır *hem* nemlendirir",
+        "body": "Yüzeydeki ölü deriyi gevşetir, bir yandan da cildin *nemi tutmasına* yardım eder. Kışın pul pul olan bölgeler için ideal."
+      },
+      {
+        "title": "*Az ve yavaş* başla",
+        "body": "Düşük oranlı bir ürünle haftada iki üç akşam başla. Cildin *sakin* kalırsa günleri artır."
+      },
+      {
+        "title": "Güneş kremi artık *daha önemli*",
+        "body": "AHA'lar cildi güneşe karşı daha *hassas* yapabilir. Kapalı kış günlerinde bile her sabah güneş kremi sür."
+      },
+      {
+        "title": "Aynı akşam bunlarla kullanma",
+        "items": [
+          "*Retinol*",
+          "Glikolik ya da salisilik gibi diğer asitler",
+          "Peeling ve temizleme fırçaları",
+          "Yeni tıraş olmuş ya da *tahriş* olmuş cilt"
+        ]
+      },
+      {
+        "title": "Rutine asit mi ekliyorsun? *Işılda* önce cildini tarar, rutinini de ona göre *kurar*."
+      }
+    ]
+  }
+}
