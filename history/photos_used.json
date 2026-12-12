@@ -6811,5 +6811,23 @@
   "url": "https://pixabay.com/photos/woman-portrait-face-curly-hair-10578682/",
   "photographer": "innamykytas",
   "provider": "pixabay"
+ },
+ "px-6575840": {
+  "slideshow": "2026-12-14-1-lactic-acid-wish-i-knew",
+  "slide": 6,
+  "query": "cosmetics",
+  "src": "https://pixabay.com/get/g4076e64ca4834a12903dd62f702ad2fbad01302a4158e7995a1a025ad4fb0541c7466f88497b221181c621eb064edf3cae71dc92204a84ab5c8cf9c75d823f7e_1280.jpg",
+  "url": "https://pixabay.com/photos/eyeshadow-palette-makeup-cosmetics-6575840/",
+  "photographer": "Quaintgraphics",
+  "provider": "pixabay"
+ },
+ "px-7777093": {
+  "slideshow": "2026-12-14-2-winter-sleeping-mask",
+  "slide": 5,
+  "query": "face cream",
+  "src": "https://pixabay.com/get/gd8c01c0f0b08dcd38675ab3ff3e818f1f032fe057733704b09678663658ac664bbb05ef36bc67545c7d247bdd4e195a90f5fdd4e135baa42884d9ca58128856b_1280.jpg",
+  "url": "https://pixabay.com/photos/cat-feline-face-eyes-curious-7777093/",
+  "photographer": "niki_emmert",
+  "provider": "pixabay"
  }
 }

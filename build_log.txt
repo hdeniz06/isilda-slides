@@ -1,18 +1,18 @@
-slide 1: pixabay px-2863269 (skincare serum dropper)
-slide 2: pixabay px-10453367 (woman applying serum)
-slide 3: pixabay px-952506 (face cream texture)
-slide 4: pixabay px-1690888 (skincare bottles)
-slide 5: pixabay px-657869 (sunscreen face)
-slide 6: no photo for 'skincare products flatlay', rendering without
+slide 1: reused pixabay photo
+slide 2: reused pixabay photo
+slide 3: reused pixabay photo
+slide 4: reused pixabay photo
+slide 5: reused pixabay photo
+slide 6: pixabay px-6575840 (cosmetics)
 slide 7: app screenshot 0
 slide 7: app screenshot 0 (tr)
 rendered 2026-12-14-1-lactic-acid-wish-i-knew en+tr
-slide 1: pixabay px-10578683 (woman sleeping bed)
-slide 2: pixabay px-1047608 (cozy winter bedroom)
-slide 3: pixabay px-10328465 (face cream jar)
-slide 4: pixabay px-10427641 (night skincare routine)
-slide 5: no photo for 'woman applying face cream', rendering without
-slide 6: pixabay px-10578682 (white pillow bed)
+slide 1: reused pixabay photo
+slide 2: reused pixabay photo
+slide 3: reused pixabay photo
+slide 4: reused pixabay photo
+slide 5: pixabay px-7777093 (face cream)
+slide 6: reused pixabay photo
 slide 7: app screenshot 0
 slide 7: app screenshot 0 (tr)
 rendered 2026-12-14-2-winter-sleeping-mask en+tr
