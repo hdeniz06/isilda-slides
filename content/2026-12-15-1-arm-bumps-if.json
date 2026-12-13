@@ -1,0 +1,100 @@
+{
+  "id": "2026-12-15-1-arm-bumps-if",
+  "title": "Arm bumps aren't pimples",
+  "date": "2026-12-15",
+  "slot": 1,
+  "style": "photo",
+  "hook_formula": "F4",
+  "mentions_app": true,
+  "caption": "Those rough little bumps on the backs of your arms are often keratosis pilaris, a very common skin thing that tends to show more when skin gets dry in winter. Scrubbing harder usually backfires; gentle exfoliating lotions and a thick cream on damp skin are the classic routine. Do you get them on your arms or legs too? #keratosispilaris #bodycare #winterskin #skincaretips #skintok",
+  "slides": [
+    {
+      "type": "hook",
+      "text": "Those arm bumps *aren't pimples* if…",
+      "sub": "#3 is where most people go wrong",
+      "photo": "woman arms skin"
+    },
+    {
+      "type": "list",
+      "title": "The *signs*",
+      "items": [
+        "Tiny rough bumps on your *upper arms*",
+        "Skin feels like *sandpaper*",
+        "Can show up on thighs or cheeks too",
+        "Looks *worse* when skin is dry"
+      ],
+      "photo": "arm skin closeup"
+    },
+    {
+      "type": "point",
+      "num": 1,
+      "title": "It's called *keratosis pilaris*",
+      "body": "Extra keratin builds up around hair follicles and forms little plugs. It's very common and often more noticeable in *dry* winter months.",
+      "photo": "woman touching arm"
+    },
+    {
+      "type": "point",
+      "num": 2,
+      "title": "Scrubbing *harder* backfires",
+      "body": "Harsh scrubs irritate the bumps and can make them look worse. Use a soft washcloth and keep showers *warm*, not hot.",
+      "photo": "washcloth shower"
+    },
+    {
+      "type": "point",
+      "num": 3,
+      "title": "Look for *urea* or *lactic acid*",
+      "body": "Body lotions with these gently loosen the buildup. Use as directed, and take a break if skin feels dry or *irritated*.",
+      "photo": "body lotion bottle"
+    },
+    {
+      "type": "point",
+      "num": 4,
+      "title": "Moisturize while skin is *damp*",
+      "body": "Smooth on a thick cream within a few minutes of showering. It's an ongoing *routine*, not a one-time fix.",
+      "photo": "applying body cream"
+    },
+    {
+      "type": "app",
+      "title": "Bumpy arms, dry cheeks? *Glowtrack* scans your face and builds a *winter routine*.",
+      "screenshot": 0
+    }
+  ],
+  "tr": {
+    "title": "Koldaki pürüzler sivilce değil",
+    "caption": "Kolların arkasındaki o pürüzlü küçük kabarcıklar çoğu zaman keratozis pilaris, halk arasında \"tavuk derisi\". Çok yaygın ve cilt kuruyunca, yani kışın daha belirgin oluyor. Sertçe ovmak genelde işi kötüleştiriyor; nazik arındırıcı losyon ve nemli cilde kalın krem en bilinen rutin. Sende de kollarında ya da bacaklarında oluyor mu? #ciltbakımı #ciltbakimi #tavukderisi #vücutbakımı #skincare",
+    "slides": [
+      {
+        "text": "Koldaki o pürüzler *sivilce değil*, eğer…",
+        "sub": "Çoğu kişi 3. maddede yanılıyor"
+      },
+      {
+        "title": "*İşaretler* şunlar",
+        "items": [
+          "Kolun üst kısmında *minik pürüzler*",
+          "Dokununca *zımpara* gibi",
+          "Bacakta ya da yanakta da çıkabilir",
+          "Cilt kuruyunca *daha belirgin*"
+        ]
+      },
+      {
+        "title": "Adı *keratozis pilaris*",
+        "body": "Kıl köklerinin çevresinde fazla keratin birikip küçük tıkaçlar oluşturuyor. Çok yaygın ve kuru kış aylarında genelde *daha belirgin*."
+      },
+      {
+        "title": "*Sert ovmak* ters tepiyor",
+        "body": "Sert peelingler bölgeyi tahriş eder, görünümü kötüleştirebilir. Yumuşak bir bez kullan, duşu *ılık* al, sıcak değil."
+      },
+      {
+        "title": "*Üre* ya da *laktik asit* ara",
+        "body": "Bu içerikli vücut losyonları birikintiyi nazikçe gevşetir. Talimata göre kullan, cilt kurur ya da *tahriş* olursa ara ver."
+      },
+      {
+        "title": "Cildin *nemliyken* nemlendir",
+        "body": "Duştan çıkınca birkaç dakika içinde kalın bir krem sür. Bu tek seferlik çözüm değil, *düzenli* bir rutin."
+      },
+      {
+        "title": "Kolunda pürüz, yanağında kuruluk mu? *Işılda* yüzünü tarar, sana bir *kış rutini* kurar."
+      }
+    ]
+  }
+}

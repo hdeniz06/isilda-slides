@@ -1,0 +1,100 @@
+{
+  "id": "2026-12-15-2-mineral-oil-myth",
+  "title": "Mineral oil isn't the villain",
+  "date": "2026-12-15",
+  "slot": 2,
+  "style": "photo",
+  "hook_formula": "F5",
+  "mentions_app": true,
+  "caption": "Mineral oil gets called pore-clogging and cheap filler, but the version in skincare is highly refined and is one of the most common ingredients for sealing in moisture on dry winter skin. It isn't for everyone though: it adds no water on its own and can feel greasy. Team mineral oil or team skip? #mineraloil #skincaremyths #dryskin #skincaretips #skintok",
+  "slides": [
+    {
+      "type": "hook",
+      "text": "Mineral oil isn't the *pore-clogging* villain",
+      "sub": "slide 5 is the honest catch",
+      "photo": "face cream jar"
+    },
+    {
+      "type": "point",
+      "num": 1,
+      "title": "It's *not* engine oil",
+      "body": "Skincare uses highly refined, *cosmetic-grade* mineral oil. It's purified, not the same stuff that goes in your car.",
+      "photo": "skincare oil bottle"
+    },
+    {
+      "type": "point",
+      "num": 2,
+      "title": "It *seals in* moisture",
+      "body": "It sits on top as a thin layer that slows water loss. It works best over *damp* skin or a hydrating step.",
+      "photo": "woman applying moisturizer"
+    },
+    {
+      "type": "point",
+      "num": 3,
+      "title": "It's rarely the *irritating* one",
+      "body": "Refined mineral oil is considered non-comedogenic and rarely causes allergies. That's why it shows up in many *sensitive-skin* creams.",
+      "photo": "moisturizer texture"
+    },
+    {
+      "type": "point",
+      "num": 4,
+      "title": "The honest *catch*",
+      "body": "It adds no water by itself and can feel *greasy*. If you break out easily, try it on a small area first.",
+      "photo": "woman looking mirror"
+    },
+    {
+      "type": "list",
+      "title": "Its other names on labels",
+      "items": [
+        "*Paraffinum liquidum*",
+        "Liquid paraffin",
+        "White mineral oil",
+        "Baby oil is *mostly* mineral oil"
+      ],
+      "photo": "reading product label"
+    },
+    {
+      "type": "app",
+      "title": "Greasy or just right? I built *Glowtrack* to scan your skin and plan your *night routine*.",
+      "screenshot": 0
+    }
+  ],
+  "tr": {
+    "title": "Mineral yağ kötü adam değil",
+    "caption": "Mineral yağa hep \"gözenek tıkar, ucuz dolgu\" deniyor. Oysa cilt bakımında kullanılan hali yüksek derecede rafine ve kışın kuruyan ciltte nemi hapsetmek için en yaygın içeriklerden biri. Yine de herkese göre değil: kendi başına nem katmıyor ve yağlı hissettirebiliyor. Sen mineral yağ kullanıyor musun, yoksa uzak mı duruyorsun? #ciltbakımı #ciltbakimi #mineralyağ #kurucilt #skincare",
+    "slides": [
+      {
+        "text": "Mineral yağ *gözenek tıkayan* kötü adam değil",
+        "sub": "Asıl gerçek 5. slaytta"
+      },
+      {
+        "title": "Motor yağı *değil*",
+        "body": "Cilt bakımında yüksek derecede rafine, *kozmetik kalite* mineral yağ kullanılır. Saflaştırılmış; arabana koyduğun yağla aynı şey değil."
+      },
+      {
+        "title": "Nemi *içeride tutar*",
+        "body": "Cildin üstünde ince bir katman oluşturup su kaybını yavaşlatır. En iyi *nemli* cilde ya da nemlendirici adımın üstüne sürülünce çalışır."
+      },
+      {
+        "title": "Nadiren *tahriş eden* o olur",
+        "body": "Rafine mineral yağ komedojenik kabul edilmez ve nadiren alerji yapar. Bu yüzden birçok *hassas cilt* kreminde yer alır."
+      },
+      {
+        "title": "İşin *dürüst* tarafı",
+        "body": "Tek başına nem katmaz ve *yağlı* hissettirebilir. Kolay sivilcelenen bir cildin varsa önce küçük bir bölgede dene."
+      },
+      {
+        "title": "Etikette başka adları",
+        "items": [
+          "*Paraffinum liquidum*",
+          "Sıvı parafin",
+          "Beyaz mineral yağ",
+          "Bebek yağı *çoğunlukla* mineral yağdır"
+        ]
+      },
+      {
+        "title": "Ağır mı geliyor, tam kıvamında mı? *Işılda*'yı cildini tarayıp *gece rutinini* planlaman için geliştirdim."
+      }
+    ]
+  }
+}
