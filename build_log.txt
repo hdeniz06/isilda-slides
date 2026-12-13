@@ -1,18 +1,18 @@
-slide 1: reused pixabay photo
-slide 2: reused pixabay photo
-slide 3: reused pixabay photo
-slide 4: reused pixabay photo
-slide 5: reused pixabay photo
-slide 6: pixabay px-6575840 (cosmetics)
+slide 1: pixabay px-6875318 (woman arms skin)
+slide 2: pixabay px-1598181 (arm skin closeup)
+slide 3: pixabay px-4257904 (woman touching arm)
+slide 4: pixabay px-1412012 (washcloth shower)
+slide 5: pixabay px-3027077 (body lotion bottle)
+slide 6: pixabay px-2150882 (applying body cream)
 slide 7: app screenshot 0
 slide 7: app screenshot 0 (tr)
-rendered 2026-12-14-1-lactic-acid-wish-i-knew en+tr
-slide 1: reused pixabay photo
-slide 2: reused pixabay photo
-slide 3: reused pixabay photo
-slide 4: reused pixabay photo
-slide 5: pixabay px-7777093 (face cream)
-slide 6: reused pixabay photo
+rendered 2026-12-15-1-arm-bumps-if en+tr
+slide 1: no photo for 'face cream jar', rendering without
+slide 2: pixabay px-2759777 (skincare oil bottle)
+slide 3: pixabay px-10590893 (woman applying moisturizer)
+slide 4: pixabay px-10589902 (moisturizer texture)
+slide 5: pixabay px-1548865 (woman looking mirror)
+slide 6: pixabay px-7029035 (reading product label)
 slide 7: app screenshot 0
 slide 7: app screenshot 0 (tr)
-rendered 2026-12-14-2-winter-sleeping-mask en+tr
+rendered 2026-12-15-2-mineral-oil-myth en+tr
