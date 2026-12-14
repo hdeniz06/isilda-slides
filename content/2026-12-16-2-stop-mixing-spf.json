@@ -1,0 +1,100 @@
+{
+  "id": "2026-12-16-2-stop-mixing-spf",
+  "title": "Stop mixing SPF into moisturizer",
+  "date": "2026-12-16",
+  "slot": 2,
+  "style": "photo",
+  "hook_formula": "F3",
+  "mentions_app": true,
+  "caption": "Mixing sunscreen into your moisturizer feels like a winter time-saver, but the SPF on the label is tested as one generous layer on its own. Blending it thins that layer out and can spread it unevenly. Layering takes one extra minute. Do you mix or layer in the morning? #sunscreen #spf #winterskincare #skincaretips #skintok",
+  "slides": [
+    {
+      "type": "hook",
+      "text": "Stop mixing your *sunscreen* into moisturizer",
+      "sub": "the fix is on slide 4",
+      "photo": "sunscreen bottle"
+    },
+    {
+      "type": "point",
+      "num": 1,
+      "title": "SPF is tested *on its own*",
+      "body": "The number on the label comes from a generous layer of sunscreen alone, not one *blended* with something else.",
+      "photo": "skincare cream"
+    },
+    {
+      "type": "point",
+      "num": 2,
+      "title": "Mixing *thins* it out",
+      "body": "Half the dot becomes moisturizer. The same amount now covers your face with *less sunscreen* in each spot.",
+      "photo": "cream texture"
+    },
+    {
+      "type": "point",
+      "num": 3,
+      "title": "It can spread *unevenly*",
+      "body": "Sunscreen works as an even film. Stirring in another formula can leave *patchy* coverage you can't see.",
+      "photo": "woman applying face cream"
+    },
+    {
+      "type": "point",
+      "num": 4,
+      "title": "Layer it *instead*",
+      "body": "Moisturizer first, give it *a minute*, then sunscreen as your last skincare step before makeup.",
+      "photo": "woman morning bathroom"
+    },
+    {
+      "type": "list",
+      "title": "Same rule for",
+      "items": [
+        "Foundation",
+        "Primer",
+        "A few drops of *face oil*",
+        "Too dry? Pick a *moisturizing* sunscreen"
+      ],
+      "photo": "makeup products"
+    },
+    {
+      "type": "app",
+      "title": "Moisturizer, then SPF. *Glowtrack* scans your skin and puts every *morning step* in order.",
+      "screenshot": 0
+    }
+  ],
+  "tr": {
+    "title": "Güneş kremini nemlendiriciye katma",
+    "caption": "Kışın güneş kremini nemlendiriciyle karıştırmak zaman kazandırıyor gibi gelir ama etiketteki SPF değeri, güneş kreminin tek başına bol bir katman halinde sürülmesiyle ölçülür. Karıştırınca bu katman incelir ve eşit dağılmayabilir. Katman katman sürmek sadece bir dakika alır. Sen sabahları karıştırıyor musun, ayrı mı sürüyorsun? #ciltbakımı #ciltbakimi #güneşkremi #spf #skincare",
+    "slides": [
+      {
+        "text": "Güneş kremini nemlendiriciye *katmayı* bırak",
+        "sub": "Çözümü 4. slaytta"
+      },
+      {
+        "title": "SPF *tek başına* test edilir",
+        "body": "Etiketteki değer, güneş kreminin tek başına bol bir katmanından gelir; başka bir ürünle *karıştırılmış* halinden değil."
+      },
+      {
+        "title": "Karıştırınca *incelir*",
+        "body": "Avucundakinin yarısı nemlendirici olur. Aynı miktar yüzünü kaplar ama her noktada *daha az güneş kremi* kalır."
+      },
+      {
+        "title": "*Eşit* dağılmayabilir",
+        "body": "Güneş kremi düzgün bir film gibi çalışır. Araya başka bir formül girince göremeyeceğin *boşluklar* kalabilir."
+      },
+      {
+        "title": "Bunun yerine *katman* yap",
+        "body": "Önce nemlendirici, *bir dakika* bekle, sonra güneş kremi. Makyajdan önceki son bakım adımın o olsun."
+      },
+      {
+        "title": "Aynı kural bunlar için de geçerli",
+        "items": [
+          "Fondöten",
+          "Makyaj bazı",
+          "Birkaç damla *yüz yağı*",
+          "Çok mu kuru? *Nemlendirici etkili* bir güneş kremi seç"
+        ]
+      },
+      {
+        "title": "Önce nemlendirici, sonra SPF. *Işılda* cildini tarar ve tüm *sabah adımlarını* sıraya koyar."
+      }
+    ]
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "id": "2026-12-16-1-bpo-vs-salicylic",
+  "title": "Benzoyl peroxide vs salicylic acid",
+  "date": "2026-12-16",
+  "slot": 1,
+  "style": "photo",
+  "hook_formula": "F7",
+  "mentions_app": true,
+  "caption": "Benzoyl peroxide and salicylic acid both show up on acne-aisle labels, but they do different jobs: one works inside clogged pores, the other targets the bacteria behind red bumps. Both can be drying, especially in winter, so start slow. Which one is in your routine right now? #acnetips #salicylicacid #benzoylperoxide #skincaretips #skintok",
+  "slides": [
+    {
+      "type": "hook",
+      "text": "Benzoyl peroxide vs salicylic acid: which one *fits*?",
+      "sub": "slide 4 saves your towels",
+      "photo": "skincare serum bottle"
+    },
+    {
+      "type": "point",
+      "num": 1,
+      "title": "Salicylic acid: the *pore* one",
+      "body": "An oil-soluble BHA that gets into pores and loosens buildup. Often picked for blackheads and *clogged* pores.",
+      "photo": "woman looking mirror"
+    },
+    {
+      "type": "point",
+      "num": 2,
+      "title": "Benzoyl peroxide: the *red bump* one",
+      "body": "It targets acne-causing bacteria. Often picked for red, inflamed pimples. Lower strengths like 2.5% can feel *gentler*.",
+      "photo": "applying face cream"
+    },
+    {
+      "type": "point",
+      "num": 3,
+      "title": "Both can *dry* you out",
+      "body": "Winter makes it worse. Start a few times a week and keep a *plain moisturizer* in your routine.",
+      "photo": "woman applying moisturizer"
+    },
+    {
+      "type": "point",
+      "num": 4,
+      "title": "Benzoyl peroxide *bleaches* fabric",
+      "body": "Towels, pillowcases, your favorite hoodie. Use *white towels* and let it dry fully before it touches fabric.",
+      "photo": "white towels bathroom"
+    },
+    {
+      "type": "list",
+      "title": "Want to use both?",
+      "items": [
+        "Start with *one* first",
+        "One in the morning, one at night",
+        "Or use benzoyl peroxide as a *wash*",
+        "Stinging won't stop? Pause"
+      ],
+      "photo": "washing face sink"
+    },
+    {
+      "type": "app",
+      "title": "Blackheads or red bumps? I built *Glowtrack* to scan your skin and shape your *routine*.",
+      "screenshot": 0
+    }
+  ],
+  "tr": {
+    "title": "Benzoil peroksit mi salisilik asit mi?",
+    "caption": "Benzoil peroksit ve salisilik asit sivilce ürünlerinin etiketinde hep yan yana görünür ama aynı işi yapmazlar: biri tıkalı gözeneğin içinde çalışır, diğeri kızarık sivilcelerin arkasındaki bakterileri hedefler. İkisi de kurutabilir, kışın özellikle, o yüzden yavaş başla. Şu an rutininde hangisi var? #ciltbakımı #ciltbakimi #sivilce #salisilikasit #skincare",
+    "slides": [
+      {
+        "text": "Benzoil peroksit mi, salisilik asit mi: hangisi *sana göre*?",
+        "sub": "4. slayt havlularını kurtarır"
+      },
+      {
+        "title": "Salisilik asit: *gözenek* işi",
+        "body": "Yağda çözünen bir BHA; gözeneğin içine girip birikintiyi gevşetir. Genelde siyah nokta ve *tıkalı* gözenekler için tercih edilir."
+      },
+      {
+        "title": "Benzoil peroksit: *kızarık sivilce* işi",
+        "body": "Sivilceye yol açan bakterileri hedef alır. Genelde kızarık, iltihaplı sivilceler için seçilir. %2,5 gibi düşük oranlar daha *nazik* olabilir."
+      },
+      {
+        "title": "İkisi de *kurutabilir*",
+        "body": "Kışın daha da çok. Haftada birkaç kezle başla ve rutininde *sade bir nemlendirici* mutlaka olsun."
+      },
+      {
+        "title": "Benzoil peroksit kumaşı *ağartır*",
+        "body": "Havlu, yastık kılıfı, en sevdiğin sweatshirt... *Beyaz havlu* kullan, ürün kumaşa değmeden önce iyice kurusun."
+      },
+      {
+        "title": "İkisini birden mi kullanacaksın?",
+        "items": [
+          "Önce *birini* dene",
+          "Biri sabah, biri akşam",
+          "Ya da benzoil peroksiti *yüz yıkama* ürünü olarak kullan",
+          "Batma geçmiyorsa ara ver"
+        ]
+      },
+      {
+        "title": "Siyah nokta mı, kızarık sivilce mi? *Işılda*'yı cildini tarayıp *rutinini* ona göre kurman için geliştirdim."
+      }
+    ]
+  }
+}
