@@ -7027,5 +7027,23 @@
   "url": "https://pixabay.com/photos/clamy-blusher-clamy-cosmetics-4517880/",
   "photographer": "ClamyCosmetics",
   "provider": "pixabay"
+ },
+ "px-4704649": {
+  "slideshow": "2026-12-16-1-bpo-vs-salicylic",
+  "slide": 1,
+  "query": "skincare products",
+  "src": "https://pixabay.com/get/g74e86a62e7f0198e05e792243da0d830d9e0d8558c5214094c0d99a93c5e384c26fb3080a99ee353f87d611d6ba3bd9caf4a3d3b86cd8bf09557d85433597228_1280.jpg",
+  "url": "https://pixabay.com/photos/perfume-male-the-smell-of-bottle-4704649/",
+  "photographer": "mkupiec7",
+  "provider": "pixabay"
+ },
+ "px-220485": {
+  "slideshow": "2026-12-16-2-stop-mixing-spf",
+  "slide": 4,
+  "query": "face cream",
+  "src": "https://pixabay.com/get/ge04c62afc2830380998d08416b05aa7f9d94554128eb123af18d3589913ee37edca690078a666be1421bfda59a3c533e92cd6561185e51ed2236f1ef5bbb7203_1280.jpg",
+  "url": "https://pixabay.com/photos/dog-puppy-golden-retriever-220485/",
+  "photographer": "No-longer-here",
+  "provider": "pixabay"
  }
 }

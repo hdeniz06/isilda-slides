@@ -1,18 +1,18 @@
-slide 1: no photo for 'skincare serum bottle', rendering without
-slide 2: pixabay px-3353711 (woman looking mirror)
-slide 3: pixabay px-10183477 (applying face cream)
-slide 4: pixabay px-8364265 (woman applying moisturizer)
-slide 5: pixabay px-3482284 (white towels bathroom)
-slide 6: pixabay px-7459036 (washing face sink)
+slide 1: pixabay px-4704649 (skincare products)
+slide 2: reused pixabay photo
+slide 3: reused pixabay photo
+slide 4: reused pixabay photo
+slide 5: reused pixabay photo
+slide 6: reused pixabay photo
 slide 7: app screenshot 0
 slide 7: app screenshot 0 (tr)
 rendered 2026-12-16-1-bpo-vs-salicylic en+tr
-slide 1: pixabay px-7679665 (sunscreen bottle)
-slide 2: openverse/stocksnap ov-f6668fba-864f-40c8-848c-16055dd711f7 (skincare cream)
-slide 3: pixabay px-8125505 (cream texture)
-slide 4: no photo for 'woman applying face cream', rendering without
-slide 5: pixabay px-6240873 (woman morning bathroom)
-slide 6: pixabay px-4517880 (makeup products)
+slide 1: reused pixabay photo
+slide 2: reused openverse/stocksnap photo
+slide 3: reused pixabay photo
+slide 4: pixabay px-220485 (face cream)
+slide 5: reused pixabay photo
+slide 6: reused pixabay photo
 slide 7: app screenshot 0
 slide 7: app screenshot 0 (tr)
 rendered 2026-12-16-2-stop-mixing-spf en+tr
