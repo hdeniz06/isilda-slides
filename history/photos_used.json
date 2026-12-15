@@ -7108,5 +7108,41 @@
   "url": "https://pixabay.com/photos/portrait-girl-model-outdoors-10258345/",
   "photographer": "MrH\u00e0",
   "provider": "pixabay"
+ },
+ "px-4713399": {
+  "slideshow": "2026-12-17-2-polyglutamic-acid-wish",
+  "slide": 1,
+  "query": "cosmetic bottle",
+  "src": "https://pixabay.com/get/g8ec3f8a353ebbccebc59cba75b675c8f97573b4a2519c53384bd89bf8025eae536a0854ab673f1252e2ef1e8a9843bb5d47d799cf54b0c173e97ce6be94adf1c_1280.jpg",
+  "url": "https://pixabay.com/photos/ck-perfume-bottle-the-smell-of-spa-4713399/",
+  "photographer": "mkupiec7",
+  "provider": "pixabay"
+ },
+ "px-1617473": {
+  "slideshow": "2026-12-17-2-polyglutamic-acid-wish",
+  "slide": 2,
+  "query": "skincare",
+  "src": "https://pixabay.com/get/g70962344ccb05cd54660122314acad117931ed77450379ca8392650f368dfa2891bf6bd748b0b7ce927a9240a590abce98d62e5ce8ec948b220ad025f5766517_1280.jpg",
+  "url": "https://pixabay.com/photos/soap-natural-cosmetics-to-wash-1617473/",
+  "photographer": "gefrorene_wand",
+  "provider": "pixabay"
+ },
+ "px-10415416": {
+  "slideshow": "2026-12-17-2-polyglutamic-acid-wish",
+  "slide": 5,
+  "query": "moisturizer",
+  "src": "https://pixabay.com/get/gacfb5e0ea1125acd73f84b8cb8845ce1b43cf3b950ac70308f2f532131eb6b7f9a3cd62342956b520e971e280e81099ef59e283d87ce8ba83a2aab96ce033d27_1280.jpg",
+  "url": "https://pixabay.com/photos/leaf-water-droplets-green-nature-10415416/",
+  "photographer": "Alexas_Fotos",
+  "provider": "pixabay"
+ },
+ "px-804068": {
+  "slideshow": "2026-12-17-2-polyglutamic-acid-wish",
+  "slide": 6,
+  "query": "cosmetics",
+  "src": "https://pixabay.com/get/gc06f9f83a07b0fd1476cd6c9493440ee5bbebc6ed34f28356ef2d2d6574a27f1e8a992bf243cf78b4d0755b86a47578ac3d552e4c1d59fe309cf9ce066db300d_1280.jpg",
+  "url": "https://pixabay.com/photos/woman-portrait-makeup-model-fruit-804068/",
+  "photographer": "1103997",
+  "provider": "pixabay"
  }
 }

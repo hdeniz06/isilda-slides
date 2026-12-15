@@ -1,17 +1,9 @@
-slide 1: pixabay px-5534757 (makeup remover wipe)
-slide 2: pixabay px-5805574 (woman removing makeup)
-slide 3: pixabay px-536412 (woman touching face mirror)
-slide 4: pixabay px-6026207 (makeup on cotton pad)
-slide 5: pixabay px-1138985 (washing face sink)
-slide 6: app screenshot 0
-slide 6: app screenshot 0 (tr)
-rendered 2026-12-17-1-makeup-wipe-habits en+tr
-slide 1: no photo for 'serum dropper bottle', rendering without
-slide 2: no photo for 'skincare serum bottle', rendering without
-slide 3: pixabay px-3571292 (dewy skin closeup)
-slide 4: pixabay px-10258345 (woman applying serum)
-slide 5: no photo for 'woman applying face cream', rendering without
-slide 6: no photo for 'skincare products shelf', rendering without
+slide 1: pixabay px-4713399 (cosmetic bottle)
+slide 2: pixabay px-1617473 (skincare)
+slide 3: reused pixabay photo
+slide 4: reused pixabay photo
+slide 5: pixabay px-10415416 (moisturizer)
+slide 6: pixabay px-804068 (cosmetics)
 slide 7: app screenshot 0
 slide 7: app screenshot 0 (tr)
 rendered 2026-12-17-2-polyglutamic-acid-wish en+tr
