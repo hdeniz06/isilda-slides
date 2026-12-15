@@ -1,0 +1,89 @@
+{
+  "id": "2026-12-17-1-makeup-wipe-habits",
+  "title": "3 makeup wipe habits to drop",
+  "date": "2026-12-17",
+  "slot": 1,
+  "style": "photo",
+  "hook_formula": "F2",
+  "mentions_app": true,
+  "caption": "Party season means more late nights and more makeup wipes. Wipes are handy in a pinch, but they can leave makeup and cleansing residue behind, and rubbing harder only adds friction. Think of them as step one, not the whole cleanse. Are you a wipe-and-sleep person or a full cleanse person? #makeupremoval #skincaretips #nightroutine #winterskincare #skintok",
+  "slides": [
+    {
+      "type": "hook",
+      "text": "3 makeup wipe habits *undoing* your night routine",
+      "sub": "#1 is the one almost everyone does",
+      "photo": "makeup remover wipe"
+    },
+    {
+      "type": "point",
+      "num": 1,
+      "title": "Wipe, then *straight to bed*",
+      "body": "Wipes can leave makeup and cleansing *residue* behind. Treat them as step one, then wash with a *gentle cleanser*.",
+      "photo": "woman removing makeup"
+    },
+    {
+      "type": "point",
+      "num": 2,
+      "title": "Scrubbing *harder* when it won't budge",
+      "body": "More rubbing means more *friction*, and winter skin feels it fast. Press the wipe on for a few seconds, then swipe *gently*.",
+      "photo": "woman touching face mirror"
+    },
+    {
+      "type": "point",
+      "num": 3,
+      "title": "One wipe for the *whole face*",
+      "body": "A used wipe mostly *moves makeup around*. Turn to a clean side for each area, and do your eyes *separately*.",
+      "photo": "makeup on cotton pad"
+    },
+    {
+      "type": "list",
+      "title": "Wipe-free swaps",
+      "items": [
+        "*Cleansing balm* or oil, then cleanser",
+        "Micellar water, then a *rinse*",
+        "Light makeup? A gentle cleanser alone",
+        "Keep wipes for *travel nights*"
+      ],
+      "photo": "washing face sink"
+    },
+    {
+      "type": "app",
+      "title": "Wipe off, then really cleanse. I built *Glowtrack* to scan your skin and plan your *night routine*.",
+      "screenshot": 0
+    }
+  ],
+  "tr": {
+    "title": "Bırakman gereken 3 mendil alışkanlığı",
+    "caption": "Yılbaşı yaklaşınca geç saatler de makyaj mendilleri de artıyor. Mendil acil durumda işe yarar ama yüzde makyaj ve temizleyici kalıntısı bırakabilir; daha sert silmek ise sadece sürtünmeyi artırır. Mendili temizliğin ilk adımı say, tamamı değil. Sen mendille silip yatanlardan mısın, yoksa yüzünü yıkamadan yatmayanlardan mı? #ciltbakımı #ciltbakimi #makyajtemizleme #gecerutini #skincare",
+    "slides": [
+      {
+        "text": "Gece rutinini *bozan* 3 mendil alışkanlığı",
+        "sub": "1. madde neredeyse herkesin yaptığı"
+      },
+      {
+        "title": "Silip *direkt yatmak*",
+        "body": "Mendil yüzünde makyaj ve temizleyici *kalıntısı* bırakabilir. Onu ilk adım say, sonra *nazik bir temizleyiciyle* yüzünü yıka."
+      },
+      {
+        "title": "Çıkmayınca *daha sert* silmek",
+        "body": "Ne kadar ovarsan o kadar *sürtünme* olur, kışın cilt bunu hemen hisseder. Mendili birkaç saniye bastır, sonra *nazikçe* sil."
+      },
+      {
+        "title": "Tek mendille *bütün yüz*",
+        "body": "Kullanılmış mendil makyajı çoğu zaman *sadece yayar*. Her bölge için temiz bir yüzünü kullan, gözlerini *ayrı* temizle."
+      },
+      {
+        "title": "Mendilsiz alternatifler",
+        "items": [
+          "*Temizleme balmı* ya da yağı, ardından temizleyici",
+          "Misel su, ardından *durulama*",
+          "Hafif makyajda sadece nazik temizleyici",
+          "Mendili *seyahat gecelerine* sakla"
+        ]
+      },
+      {
+        "title": "Mendil sadece ilk adım. *Işılda*'yı cildini tarayıp *gece rutinini* planlaması için geliştirdim."
+      }
+    ]
+  }
+}

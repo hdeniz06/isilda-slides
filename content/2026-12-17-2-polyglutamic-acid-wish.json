@@ -1,0 +1,100 @@
+{
+  "id": "2026-12-17-2-polyglutamic-acid-wish",
+  "title": "Polyglutamic acid: what I wish I knew",
+  "date": "2026-12-17",
+  "slot": 2,
+  "style": "photo",
+  "hook_formula": "F10",
+  "mentions_app": true,
+  "caption": "Polyglutamic acid keeps showing up as hyaluronic acid's cousin. Despite the name, it doesn't exfoliate: it's a water-holding humectant that sits on the top layer of your skin, and it works fine alongside HA. In dry winter air, it still needs a moisturizer on top. Have you tried PGA yet, or are you sticking with HA? #polyglutamicacid #hyaluronicacid #skincareingredients #winterskincare #skintok",
+  "slides": [
+    {
+      "type": "hook",
+      "text": "Things I wish I knew before *polyglutamic acid*",
+      "sub": "#4 changes your layering order",
+      "photo": "serum dropper bottle"
+    },
+    {
+      "type": "point",
+      "num": 1,
+      "title": "It's an acid that *doesn't exfoliate*",
+      "body": "No peeling, no tingle. It's a *humectant*, a water-holding ingredient in the same family of jobs as *hyaluronic acid*.",
+      "photo": "skincare serum bottle"
+    },
+    {
+      "type": "point",
+      "num": 2,
+      "title": "It works on the *surface*",
+      "body": "It's made from *fermented soybeans* and stays on the top layer of your skin, which is where that *dewy* look comes from.",
+      "photo": "dewy skin closeup"
+    },
+    {
+      "type": "point",
+      "num": 3,
+      "title": "You don't have to *pick* HA or PGA",
+      "body": "They can be used *together*, and many serums already combine them. One thin layer of each is plenty.",
+      "photo": "woman applying serum"
+    },
+    {
+      "type": "point",
+      "num": 4,
+      "title": "Moisturizer still goes *on top*",
+      "body": "Humectants hold water, but dry heated air pulls it out. Apply PGA on *damp skin*, then seal it with a *cream*.",
+      "photo": "woman applying face cream"
+    },
+    {
+      "type": "list",
+      "title": "Quick rules",
+      "items": [
+        "*2–3 drops* is enough",
+        "Let it sink in before the next step",
+        "Too much can feel *tacky* or pill",
+        "Oily skin? Start a few times a week"
+      ],
+      "photo": "skincare products shelf"
+    },
+    {
+      "type": "app",
+      "title": "Too many hydrating serums? *Glowtrack* scans your skin and builds a routine with each in *its place*.",
+      "screenshot": 0
+    }
+  ],
+  "tr": {
+    "title": "Polyglutamic asit: keşke önceden bilseydim",
+    "caption": "Polyglutamic asit son zamanlarda hyaluronik asidin kuzeni diye anlatılıyor. Adına bakma, peeling yapmaz: cildin üst katmanında kalan, nem tutan bir içerik ve hyaluronik asitle birlikte rahatça kullanılabiliyor. Kışın kuru havada üstüne yine de nemlendirici şart. Sen PGA'yı denedin mi, yoksa hyaluronik asitten şaşmıyor musun? #ciltbakımı #ciltbakimi #nemlendirme #kışcildi #skincare",
+    "slides": [
+      {
+        "text": "*Polyglutamic asit* öncesi bilmem gerekenler",
+        "sub": "4. madde sıralamanı değiştirir"
+      },
+      {
+        "title": "Adı asit ama *peeling yapmaz*",
+        "body": "Ne soyar ne karıncalandırır. Görevi *nem tutmak*, yani *hyaluronik asitle* aynı işi yapan içeriklerden."
+      },
+      {
+        "title": "Cildin *yüzeyinde* çalışır",
+        "body": "*Fermente soyadan* elde edilir ve cildin en üst katmanında kalır. O *ışıltılı* görünüm de buradan gelir."
+      },
+      {
+        "title": "HA ile PGA arasında *seçim yapma*",
+        "body": "İkisi *birlikte* kullanılabilir, birçok serumda zaten beraberler. Her birinden ince bir kat yeterli."
+      },
+      {
+        "title": "Nemlendirici yine *en üste*",
+        "body": "Nem tutucular suyu tutar ama kaloriferli kuru hava onu geri çeker. PGA'yı *nemli cilde* sür, üstünü *kremle* kapat."
+      },
+      {
+        "title": "Kısa kurallar",
+        "items": [
+          "*2–3 damla* yeterli",
+          "Sonraki adımdan önce emilmesini bekle",
+          "Fazlası *yapış yapış* yapabilir ya da topaklanır",
+          "Yağlı cilt mi? Haftada birkaç kez başla"
+        ]
+      },
+      {
+        "title": "Nemlendirici serumların çoğaldı mı? *Işılda* cildini tarar ve her birini rutinde *doğru yere* koyar."
+      }
+    ]
+  }
+}
