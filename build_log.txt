@@ -1,9 +1,9 @@
-slide 1: pixabay px-4713399 (cosmetic bottle)
-slide 2: pixabay px-1617473 (skincare)
-slide 3: reused pixabay photo
-slide 4: reused pixabay photo
-slide 5: pixabay px-10415416 (moisturizer)
-slide 6: pixabay px-804068 (cosmetics)
+slide 1: pixabay px-7791894 (skin serum)
+slide 2: openverse/stocksnap ov-10db4411-a4ed-4e93-9fef-5155c01198b1 (skincare)
+slide 3: pixabay px-9710890 (dewy skin)
+slide 4: pixabay px-10201703 (woman applying serum)
+slide 5: pixabay px-6318497 (moisturizer)
+slide 6: pixabay px-7014584 (cosmetics)
 slide 7: app screenshot 0
 slide 7: app screenshot 0 (tr)
-rendered 2026-12-17-2-polyglutamic-acid-wish en+tr
+rendered 2026-12-17-2-pga-wish en+tr

@@ -7144,5 +7144,59 @@
   "url": "https://pixabay.com/photos/woman-portrait-makeup-model-fruit-804068/",
   "photographer": "1103997",
   "provider": "pixabay"
+ },
+ "px-7791894": {
+  "slideshow": "2026-12-17-2-pga-wish",
+  "slide": 1,
+  "query": "skin serum",
+  "src": "https://pixabay.com/get/gb26f5e098195b9fcaf71c8e4641e61227cf25b43310b67b9552bcf66c9e3f9dfd692df84672004791213500442577f8c55387dd73fa20840a1dbd95509565a95_1280.jpg",
+  "url": "https://pixabay.com/photos/skin-cracks-drought-vitiligo-7791894/",
+  "photographer": "Sunriseforever",
+  "provider": "pixabay"
+ },
+ "ov-10db4411-a4ed-4e93-9fef-5155c01198b1": {
+  "slideshow": "2026-12-17-2-pga-wish",
+  "slide": 2,
+  "query": "skincare",
+  "src": "https://cdn.stocksnap.io/img-thumbs/960w/OWEFBCWPTH.jpg",
+  "url": "https://stocksnap.io/photo/beauty-skincare-OWEFBCWPTH",
+  "photographer": "Authentic Stock",
+  "provider": "openverse/stocksnap"
+ },
+ "px-9710890": {
+  "slideshow": "2026-12-17-2-pga-wish",
+  "slide": 3,
+  "query": "dewy skin",
+  "src": "https://pixabay.com/get/g4f8058f714c30ca60b9810d98225bcb3f791fcf37e641a99557e6cfafc904b30a82febba356eadfcce5f605bee8513458b547026a1345610c2efa09e190a96f7_1280.jpg",
+  "url": "https://pixabay.com/photos/men-beard-portrait-model-spa-9710890/",
+  "photographer": "photostockeditor",
+  "provider": "pixabay"
+ },
+ "px-10201703": {
+  "slideshow": "2026-12-17-2-pga-wish",
+  "slide": 4,
+  "query": "woman applying serum",
+  "src": "https://pixabay.com/get/g8c21fac830bad8d978fd6b2a9cd7967124fe5a9d6ee225fed814e324d3f17df34a18caec6dd46b350942307901a9feb85e989edf2159bc03e5e5ee1465b017f8_1280.jpg",
+  "url": "https://pixabay.com/photos/landscape-woman-nature-georgia-10201703/",
+  "photographer": "Moroznaya_Photo",
+  "provider": "pixabay"
+ },
+ "px-6318497": {
+  "slideshow": "2026-12-17-2-pga-wish",
+  "slide": 5,
+  "query": "moisturizer",
+  "src": "https://pixabay.com/get/g674556013d6f8b11953f44f604b191f9c06443cd5cd3f8a6ebe11df0478c33a5b092c33e6a0eef4e7329d70e134bc32b7beeade8a6ce405858bcbdfa6a1389bc_1280.jpg",
+  "url": "https://pixabay.com/photos/plant-leaves-foliage-drop-of-water-6318497/",
+  "photographer": "gamagapix",
+  "provider": "pixabay"
+ },
+ "px-7014584": {
+  "slideshow": "2026-12-17-2-pga-wish",
+  "slide": 6,
+  "query": "cosmetics",
+  "src": "https://pixabay.com/get/ga54a47313b596b60ce59f2e72c5c3b49ce429d688b38b1bcd634914857993cf2596b7f3824091f559b8f4a30527c0375d769a16acc39eb8c279e5ccc517ab7c5_1280.jpg",
+  "url": "https://pixabay.com/photos/cosmetics-makeup-makeup-brushes-7014584/",
+  "photographer": "MurrrPhoto",
+  "provider": "pixabay"
  }
 }
