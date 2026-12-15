@@ -1,18 +1,17 @@
-slide 1: pixabay px-4704649 (skincare products)
-slide 2: reused pixabay photo
-slide 3: reused pixabay photo
-slide 4: reused pixabay photo
-slide 5: reused pixabay photo
-slide 6: reused pixabay photo
+slide 1: pixabay px-5534757 (makeup remover wipe)
+slide 2: pixabay px-5805574 (woman removing makeup)
+slide 3: pixabay px-536412 (woman touching face mirror)
+slide 4: pixabay px-6026207 (makeup on cotton pad)
+slide 5: pixabay px-1138985 (washing face sink)
+slide 6: app screenshot 0
+slide 6: app screenshot 0 (tr)
+rendered 2026-12-17-1-makeup-wipe-habits en+tr
+slide 1: no photo for 'serum dropper bottle', rendering without
+slide 2: no photo for 'skincare serum bottle', rendering without
+slide 3: pixabay px-3571292 (dewy skin closeup)
+slide 4: pixabay px-10258345 (woman applying serum)
+slide 5: no photo for 'woman applying face cream', rendering without
+slide 6: no photo for 'skincare products shelf', rendering without
 slide 7: app screenshot 0
 slide 7: app screenshot 0 (tr)
-rendered 2026-12-16-1-bpo-vs-salicylic en+tr
-slide 1: reused pixabay photo
-slide 2: reused openverse/stocksnap photo
-slide 3: reused pixabay photo
-slide 4: pixabay px-220485 (face cream)
-slide 5: reused pixabay photo
-slide 6: reused pixabay photo
-slide 7: app screenshot 0
-slide 7: app screenshot 0 (tr)
-rendered 2026-12-16-2-stop-mixing-spf en+tr
+rendered 2026-12-17-2-polyglutamic-acid-wish en+tr
