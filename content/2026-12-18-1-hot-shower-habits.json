@@ -1,0 +1,89 @@
+{
+  "id": "2026-12-18-1-hot-shower-habits",
+  "title": "Hot showers and winter skin",
+  "date": "2026-12-18",
+  "slot": 1,
+  "style": "photo",
+  "hook_formula": "F1",
+  "mentions_app": true,
+  "caption": "Long, steamy showers feel amazing in December, but hot water pulls natural oils from your skin and leaves it tighter afterward. Dermatology groups suggest short, warm showers and moisturizer on still-damp skin right after. What's your shower temperature this winter, honestly? #winterskincare #dryskin #showerroutine #skincaretips #skintok",
+  "slides": [
+    {
+      "type": "hook",
+      "text": "You're probably showering *too hot* for winter skin",
+      "sub": "#3 takes less than 3 minutes",
+      "photo": "steamy shower"
+    },
+    {
+      "type": "point",
+      "num": 1,
+      "title": "Hot water *strips* your oils",
+      "body": "Heat melts away the natural oils that keep skin soft. The warmer the water, the *drier* your skin feels afterward.",
+      "photo": "shower water"
+    },
+    {
+      "type": "point",
+      "num": 2,
+      "title": "Keep it to *5–10 minutes*",
+      "body": "Long steamy showers feel great in winter. Short, *warm* (not hot) showers are kinder to your skin barrier.",
+      "photo": "bathroom shower"
+    },
+    {
+      "type": "point",
+      "num": 3,
+      "title": "Moisturize within *3 minutes*",
+      "body": "Pat dry, then apply moisturizer while skin is still *damp*, before the dry air pulls that water away.",
+      "photo": "woman applying body lotion"
+    },
+    {
+      "type": "list",
+      "title": "Small shower swaps",
+      "items": [
+        "*Close the door* to keep steam in",
+        "Pat, don't rub, with your towel",
+        "A gentle, *fragrance-free* cleanser",
+        "Wash your face with *lukewarm* water"
+      ],
+      "photo": "towel bathroom"
+    },
+    {
+      "type": "app",
+      "title": "Turned the water down? *Glowtrack* scans your skin weekly so you can *compare* the results.",
+      "screenshot": 0
+    }
+  ],
+  "tr": {
+    "title": "Sıcak duş ve kış cildi",
+    "caption": "Aralık soğuğunda uzun, buharlı bir duş çok iyi geliyor ama sıcak su cildin doğal yağlarını alıp götürüyor ve duştan sonra cilt daha da geriliyor. Dermatoloji kuruluşları kısa ve ılık duş, ardından hâlâ nemli cilde hemen nemlendirici öneriyor. Dürüst ol, bu kış duşun ne kadar sıcak? #ciltbakımı #ciltbakimi #kışcildi #kurucilt #skincare",
+    "slides": [
+      {
+        "text": "Kışın muhtemelen *fazla sıcak* duş alıyorsun",
+        "sub": "3. madde 3 dakikanı bile almaz"
+      },
+      {
+        "title": "Sıcak su cildinin yağını *alıp götürür*",
+        "body": "Sıcaklık, cildi yumuşak tutan doğal yağları eritir. Su ne kadar sıcaksa duştan sonra cilt o kadar *kuru* hisseder."
+      },
+      {
+        "title": "*5–10 dakikayı* geçme",
+        "body": "Kışın uzun, buharlı duş çok iyi gelir. Ama kısa ve *ılık* (sıcak değil) bir duş cilt bariyerine çok daha naziktir."
+      },
+      {
+        "title": "*3 dakika* içinde nemlendir",
+        "body": "Havluyla hafifçe kurula, cilt hâlâ *nemliyken* nemlendiriciyi sür. Kuru hava o suyu çekmeden yetiş."
+      },
+      {
+        "title": "Duşta küçük değişiklikler",
+        "items": [
+          "Buhar kaçmasın, *kapıyı kapat*",
+          "Havluyla ovma, hafifçe bastır",
+          "Nazik ve *parfümsüz* bir temizleyici",
+          "Yüzünü *ılık suyla* yıka"
+        ]
+      },
+      {
+        "title": "Suyun ısısını düşürdün mü? *Işılda* cildini her hafta tarar, sonuçları *yan yana* görürsün."
+      }
+    ]
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "id": "2026-12-18-2-colloidal-oatmeal",
+  "title": "Colloidal oatmeal, the winter cream ingredient",
+  "date": "2026-12-18",
+  "slot": 2,
+  "style": "photo",
+  "hook_formula": "F6",
+  "mentions_app": true,
+  "caption": "Colloidal oatmeal is in a lot of winter lotions and cleansers right now. It's oats milled into a super fine powder, and its starches help skin hold on to water, which is why it shows up in formulas for dry, tight skin. Your breakfast oats aren't the same thing, though. Have you spotted oat on any of your labels? #colloidaloatmeal #dryskin #winterskincare #skincareingredients #skintok",
+  "slides": [
+    {
+      "type": "hook",
+      "text": "The *breakfast* ingredient hiding in winter creams",
+      "sub": "#3 is why DIY oats aren't the same",
+      "photo": "oats bowl"
+    },
+    {
+      "type": "point",
+      "num": 1,
+      "title": "It's *colloidal oatmeal*",
+      "body": "Oats ground into a very *fine powder* that spreads evenly in water. On labels, look for *avena sativa kernel flour*.",
+      "photo": "oat flour"
+    },
+    {
+      "type": "point",
+      "num": 2,
+      "title": "It helps skin *hold moisture*",
+      "body": "Its starches and beta-glucans leave a light film that helps skin *keep water in*. That's why it's common in *winter* lotions.",
+      "photo": "hand cream"
+    },
+    {
+      "type": "point",
+      "num": 3,
+      "title": "Your *breakfast oats* aren't the same",
+      "body": "Colloidal oatmeal is milled far finer than kitchen oats. Store-bought formulas are also *cleaner* and more consistent than DIY.",
+      "photo": "oatmeal breakfast"
+    },
+    {
+      "type": "point",
+      "num": 4,
+      "title": "Oat allergy? *Skip it*",
+      "body": "Oats can cause allergic reactions in some people. Trying it for the first time? *Patch test* a small spot and wait *24–48 hours*.",
+      "photo": "woman applying cream arm"
+    },
+    {
+      "type": "list",
+      "title": "Where it fits",
+      "items": [
+        "*Body lotion* after a short shower",
+        "Gentle cleanser for dry, tight skin",
+        "*Fragrance-free* formulas when possible",
+        "SPF still goes on every morning"
+      ],
+      "photo": "body lotion bottle"
+    },
+    {
+      "type": "app",
+      "title": "Trying oat creams? I built *Glowtrack* to scan your skin and plan your *dry-day* routine.",
+      "screenshot": 0
+    }
+  ],
+  "tr": {
+    "title": "Kolloidal yulaf: kış kremlerinin sessiz içeriği",
+    "caption": "Kolloidal yulaf bu aralar birçok kış losyonunda ve temizleyicide karşımıza çıkıyor. Yulafın çok ince toz hâline getirilmiş hali; içindeki nişasta cildin suyu tutmasına yardım ediyor, kuru ve gergin ciltler için yapılan formüllerde bu yüzden sık görülüyor. Ama kahvaltıdaki yulafla aynı şey değil. Senin ürünlerinin etiketinde yulaf var mı? #ciltbakımı #ciltbakimi #kurucilt #kışcildi #skincare",
+    "slides": [
+      {
+        "text": "Kış kremlerinde saklanan *kahvaltılık* içerik",
+        "sub": "3. madde: evdeki yulaf neden aynı değil"
+      },
+      {
+        "title": "Adı *kolloidal yulaf*",
+        "body": "Yulafın suda eşit dağılacak kadar *ince toz* hâline getirilmiş hali. Etikette *avena sativa kernel flour* diye geçer."
+      },
+      {
+        "title": "Cildin *nemi tutmasına* yardım eder",
+        "body": "İçindeki nişasta ve beta-glukanlar ince bir film bırakır, cildin *suyu içeride tutmasına* yardım eder. Kış losyonlarında bu yüzden sık görülür."
+      },
+      {
+        "title": "Kahvaltıdaki yulafla *aynı şey değil*",
+        "body": "Kolloidal yulaf, mutfaktaki yulaftan çok daha ince öğütülür. Hazır ürünler de evde yapılandan daha *temiz* ve tutarlıdır."
+      },
+      {
+        "title": "Yulafa alerjin mi var? *Uzak dur*",
+        "body": "Yulaf bazı kişilerde alerjik reaksiyon yapabilir. İlk kez mi deneyeceksin? Küçük bir alana *yama testi* yap, *24–48 saat* bekle."
+      },
+      {
+        "title": "Nerede işe yarar?",
+        "items": [
+          "Kısa duştan sonra *vücut losyonunda*",
+          "Kuru, gergin cilt için nazik temizleyicide",
+          "Mümkünse *parfümsüz* formüllerde",
+          "Sabah güneş kremi yine şart"
+        ]
+      },
+      {
+        "title": "Yulaflı kremleri mi deneyeceksin? *Işılda* önce cildini tarar, sonra *kuru günlere* uygun bir rutin kurar."
+      }
+    ]
+  }
+}
