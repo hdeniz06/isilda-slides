@@ -1,9 +1,17 @@
-slide 1: pixabay px-7791894 (skin serum)
-slide 2: openverse/stocksnap ov-10db4411-a4ed-4e93-9fef-5155c01198b1 (skincare)
-slide 3: pixabay px-9710890 (dewy skin)
-slide 4: pixabay px-10201703 (woman applying serum)
-slide 5: pixabay px-6318497 (moisturizer)
-slide 6: pixabay px-7014584 (cosmetics)
+slide 1: pixabay px-9011233 (steamy shower)
+slide 2: pixabay px-717938 (shower water)
+slide 3: pixabay px-3683837 (bathroom shower)
+slide 4: pixabay px-8688082 (woman applying body lotion)
+slide 5: pixabay px-2197530 (towel bathroom)
+slide 6: app screenshot 0
+slide 6: app screenshot 0 (tr)
+rendered 2026-12-18-1-hot-shower-habits en+tr
+slide 1: pixabay px-6245426 (oats bowl)
+slide 2: pixabay px-431957 (oat flour)
+slide 3: pixabay px-4894270 (hand cream)
+slide 4: pixabay px-1914462 (oatmeal breakfast)
+slide 5: pixabay px-558378 (woman applying cream arm)
+slide 6: pixabay px-7436284 (body lotion bottle)
 slide 7: app screenshot 0
 slide 7: app screenshot 0 (tr)
-rendered 2026-12-17-2-pga-wish en+tr
+rendered 2026-12-18-2-colloidal-oatmeal en+tr
