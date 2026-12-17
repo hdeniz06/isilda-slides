@@ -1,0 +1,89 @@
+{
+  "id": "2026-12-19-2-acne-marks-red-brown",
+  "title": "Red vs brown marks after pimples",
+  "date": "2026-12-19",
+  "slot": 2,
+  "style": "photo",
+  "hook_formula": "F8",
+  "mentions_app": true,
+  "caption": "The mark a pimple leaves behind isn't always the same thing. Red or pink marks and brown marks have different causes, show up more on different skin tones, and both take time to fade on their own. Daily SPF helps keep them from looking darker. Are yours usually red or brown? #acnemarks #hyperpigmentation #skincaretips #spf #skintok",
+  "slides": [
+    {
+      "type": "hook",
+      "text": "If pimples leave *marks* on you, save this",
+      "sub": "red and brown aren't the same thing",
+      "photo": "woman looking mirror face"
+    },
+    {
+      "type": "point",
+      "num": 1,
+      "title": "Red or *pink* marks",
+      "body": "More common on lighter skin. It's *redness* left in the spot after a pimple, and it can take *months* to fade.",
+      "photo": "woman touching cheek"
+    },
+    {
+      "type": "point",
+      "num": 2,
+      "title": "Brown marks are *different*",
+      "body": "More common on deeper skin tones. That's extra *pigment*, and it often sticks around *longer* than red marks.",
+      "photo": "skin closeup"
+    },
+    {
+      "type": "point",
+      "num": 3,
+      "title": "*SPF* every day, even in winter",
+      "body": "Sun exposure can make marks look *darker* and last longer. Daily sunscreen is the easiest habit for *both* kinds.",
+      "photo": "applying sunscreen face"
+    },
+    {
+      "type": "list",
+      "title": "Often used for uneven tone",
+      "items": [
+        "*Niacinamide*",
+        "*Vitamin C* in the morning",
+        "Azelaic acid",
+        "Deep or raised marks? See a *dermatologist*"
+      ],
+      "photo": "serum dropper bottle"
+    },
+    {
+      "type": "app",
+      "title": "Marks take months. *Glowtrack* scans your skin and keeps your *score* on record each week.",
+      "screenshot": 0
+    }
+  ],
+  "tr": {
+    "title": "Sivilce izi: kırmızı mı kahverengi mi?",
+    "caption": "Sivilcenin arkasında bıraktığı iz her zaman aynı şey değil. Kırmızı-pembe izlerle kahverengi izlerin sebebi farklı, farklı ten renklerinde daha sık görülüyorlar ve ikisinin de kendiliğinden geçmesi zaman alıyor. Her gün güneş kremi, izlerin koyulaşmasını önlemeye yardım ediyor. Seninkiler genelde kırmızı mı kahverengi mi? #ciltbakımı #ciltbakimi #sivilceizi #lekebakımı #skincare",
+    "slides": [
+      {
+        "text": "Sivilcelerin *iz* bırakıyorsa bunu kaydet",
+        "sub": "kırmızı iz ile kahverengi iz aynı değil"
+      },
+      {
+        "title": "Kırmızı ya da *pembe* izler",
+        "body": "Açık tenlerde daha sık görülür. Sivilceden sonra o bölgede kalan *kızarıklıktır*, geçmesi *aylar* sürebilir."
+      },
+      {
+        "title": "Kahverengi izler *başka bir şey*",
+        "body": "Daha koyu tenlerde daha sık görülür. Bu fazladan *pigmenttir* ve çoğu zaman kırmızı izlerden *daha uzun* kalır."
+      },
+      {
+        "title": "Her gün *güneş kremi*, kışın da",
+        "body": "Güneş, izlerin *daha koyu* görünmesine ve daha uzun kalmasına yol açabilir. Her gün güneş kremi *iki tür* için de en kolay alışkanlık."
+      },
+      {
+        "title": "Eşitsiz ton için sık kullanılanlar",
+        "items": [
+          "*Niacinamide*",
+          "Sabahları *C vitamini*",
+          "Azelaik asit",
+          "Derin ya da kabarık iz mi? *Dermatoloğa* görün"
+        ]
+      },
+      {
+        "title": "İzler aylar alır. *Işılda* cildini tarar ve skorunu her hafta *kayıt altında* tutar."
+      }
+    ]
+  }
+}

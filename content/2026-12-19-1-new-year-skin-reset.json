@@ -1,0 +1,89 @@
+{
+  "id": "2026-12-19-1-new-year-skin-reset",
+  "title": "New year skin reset in 3 moves",
+  "date": "2026-12-19",
+  "slot": 1,
+  "style": "photo",
+  "hook_formula": "F11",
+  "mentions_app": true,
+  "caption": "Skin reset posts are everywhere before the new year, and most of them want you to buy more. A winter reset is really about doing less: fewer scrubs and strong acids, a richer night cream, and enough time for your skin to settle. What's the first thing you'd cut from your routine? #skinreset #winterskincare #skincareroutine #newyearskin #skintok",
+  "slides": [
+    {
+      "type": "hook",
+      "text": "Your new year skin reset needs *3 moves*",
+      "sub": "#3 is the one everyone skips",
+      "photo": "woman skincare mirror"
+    },
+    {
+      "type": "point",
+      "num": 1,
+      "title": "Ease off *scrubs* and strong acids",
+      "body": "Winter skin is already dry. Extra scrubbing and strong acids can leave it *redder* and more *sensitive*.",
+      "photo": "face scrub"
+    },
+    {
+      "type": "point",
+      "num": 2,
+      "title": "Go *richer* at night",
+      "body": "Switch to a thicker, more *occlusive* moisturizer before bed. It helps slow the water your skin loses *overnight*.",
+      "photo": "night cream jar"
+    },
+    {
+      "type": "point",
+      "num": 3,
+      "title": "Give it *weeks*, not days",
+      "body": "Skin needs time to settle. Keep the routine *steady*, hold off on new products, and judge it after a few weeks.",
+      "photo": "calendar planner"
+    },
+    {
+      "type": "list",
+      "title": "What stays in",
+      "items": [
+        "A *gentle* cleanser",
+        "A rich moisturizer",
+        "*SPF* every morning, even in winter",
+        "Retinol only if your skin's *used to it*"
+      ],
+      "photo": "skincare products shelf"
+    },
+    {
+      "type": "app",
+      "title": "Resetting for January? *Glowtrack* scans your skin today and gives you a *starting score* to compare.",
+      "screenshot": 0
+    }
+  ],
+  "tr": {
+    "title": "Yeni yıl cilt sıfırlaması: 3 hamle",
+    "caption": "Yılbaşı yaklaşınca \"cilt sıfırlama\" paylaşımları her yerde ve çoğu sana yeni ürün aldırmaya çalışıyor. Kışın asıl sıfırlama daha azını yapmak: daha az peeling ve güçlü asit, gece daha zengin bir krem ve cildine toparlanması için zaman. Senin rutininden ilk çıkaracağın şey ne olurdu? #ciltbakımı #ciltbakimi #kışcildi #ciltbakımrutini #skincare",
+    "slides": [
+      {
+        "text": "Yeni yıl cilt sıfırlaması için *3 hamle* yeter",
+        "sub": "3. maddeyi herkes atlıyor"
+      },
+      {
+        "title": "Peelingi ve güçlü asitleri *azalt*",
+        "body": "Kışın cilt zaten kuru. Fazladan peeling ve güçlü asitler onu daha *kızarık* ve daha *hassas* bırakabilir."
+      },
+      {
+        "title": "Gece *daha zengin* krem kullan",
+        "body": "Yatmadan önce daha yoğun, cildi *örten* bir nemlendiriciye geç. Cildin gece boyunca kaybettiği suyu *yavaşlatmaya* yardım eder."
+      },
+      {
+        "title": "Günlere değil *haftalara* bak",
+        "body": "Cildin toparlanması zaman alır. Rutini *sabit* tut, yeni ürün eklemeyi ertele, sonucu birkaç hafta sonra değerlendir."
+      },
+      {
+        "title": "Rutinde kalanlar",
+        "items": [
+          "*Nazik* bir temizleyici",
+          "Zengin bir nemlendirici",
+          "Her sabah *güneş kremi*, kışın da",
+          "Retinol, sadece cildin ona *alışkınsa*"
+        ]
+      },
+      {
+        "title": "Ocak'a temiz bir sayfayla mı giriyorsun? *Işılda* cildini bugün tarar ve sana karşılaştırabileceğin bir *başlangıç skoru* verir."
+      }
+    ]
+  }
+}
