@@ -1,16 +1,16 @@
-slide 1: pixabay px-10513609 (woman skincare mirror)
-slide 2: pixabay px-9609465 (face scrub)
-slide 3: no photo for 'night cream jar', rendering without
-slide 4: pixabay px-4969594 (calendar planner)
-slide 5: no photo for 'skincare products shelf', rendering without
+slide 1: reused pixabay photo
+slide 2: reused pixabay photo
+slide 3: pixabay px-835189 (face cream)
+slide 4: reused pixabay photo
+slide 5: pixabay px-659348 (cosmetics)
 slide 6: app screenshot 0
 slide 6: app screenshot 0 (tr)
 rendered 2026-12-19-1-new-year-skin-reset en+tr
-slide 1: pixabay px-1281650 (woman looking mirror face)
-slide 2: pixabay px-10217259 (woman touching cheek)
-slide 3: pixabay px-2349018 (skin closeup)
-slide 4: pixabay px-2372366 (applying sunscreen face)
-slide 5: no photo for 'serum dropper bottle', rendering without
+slide 1: reused pixabay photo
+slide 2: reused pixabay photo
+slide 3: reused pixabay photo
+slide 4: reused pixabay photo
+slide 5: no photo for 'serum', rendering without
 slide 6: app screenshot 0
 slide 6: app screenshot 0 (tr)
 rendered 2026-12-19-2-acne-marks-red-brown en+tr

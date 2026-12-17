@@ -7360,5 +7360,23 @@
   "url": "https://pixabay.com/photos/suncream-sun-milk-lotion-sun-beach-2372366/",
   "photographer": "markusmarcinek",
   "provider": "pixabay"
+ },
+ "px-835189": {
+  "slideshow": "2026-12-19-1-new-year-skin-reset",
+  "slide": 3,
+  "query": "face cream",
+  "src": "https://pixabay.com/get/g09fac770fc9cdc1f9af9972c49a5f98f645b9778c9bf080bc4824096b3573b7cf2fe607104e746254440bfd8caaf266bdee1dd0bcab82a29a40bfde52562b166_1280.jpg",
+  "url": "https://pixabay.com/photos/boy-ice-cream-dirty-chocolate-835189/",
+  "photographer": "AdinaVoicu",
+  "provider": "pixabay"
+ },
+ "px-659348": {
+  "slideshow": "2026-12-19-1-new-year-skin-reset",
+  "slide": 5,
+  "query": "cosmetics",
+  "src": "https://pixabay.com/get/g7047324760815c82bb373ccf17cfda63fe16e4b28f85edbdcf2dffdb64016cbf68077872ca5c5a77536b2ac8a1349f0000db5c6ab410a530c85cf840dc738632_1280.jpg",
+  "url": "https://pixabay.com/photos/woman-portrait-face-studio-beauty-659348/",
+  "photographer": "821764",
+  "provider": "pixabay"
  }
 }
