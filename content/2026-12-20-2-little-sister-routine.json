@@ -1,0 +1,89 @@
+{
+  "id": "2026-12-20-2-little-sister-routine",
+  "title": "When a kid's routine is too much",
+  "date": "2026-12-20",
+  "slot": 2,
+  "style": "photo",
+  "hook_formula": "F4",
+  "mentions_app": true,
+  "caption": "Skincare is on a lot of younger kids' wish lists this year, and the routines they copy online are often built for adult skin. A study of 100 TikTok routine videos found lots of fragrance, plenty of acids and very little sunscreen. Young skin usually needs far less. What was the first skincare product you ever owned? #skincaretips #skincareforteens #sunscreen #giftideas #skintok",
+  "slides": [
+    {
+      "type": "hook",
+      "text": "Your little sister's skincare is *too much* if…",
+      "sub": "sign #3 is the one most routines miss",
+      "photo": "girl washing face"
+    },
+    {
+      "type": "point",
+      "num": 1,
+      "title": "It's full of *acids*",
+      "body": "Exfoliating acids like AHAs were the *most common* irritant in a study of viral TikTok routines. Young skin rarely *needs* them.",
+      "photo": "skincare bottles shelf"
+    },
+    {
+      "type": "point",
+      "num": 2,
+      "title": "It smells like *dessert*",
+      "body": "More than *half* the products in those routines had fragrance. Fun to smell, but a common cause of *irritation*.",
+      "photo": "cosmetics flatlay"
+    },
+    {
+      "type": "point",
+      "num": 3,
+      "title": "There's *no sunscreen*",
+      "body": "Only *26%* of those 100 videos included sun protection. That's the one step young skin *actually* needs daily.",
+      "photo": "sunscreen bottle"
+    },
+    {
+      "type": "list",
+      "title": "What young skin *really* needs",
+      "items": [
+        "A *gentle* cleanser",
+        "A plain, *fragrance-free* moisturizer",
+        "*Sunscreen* every day",
+        "Breakouts? Ask a *doctor*, not TikTok"
+      ],
+      "photo": "teenage girl mirror"
+    },
+    {
+      "type": "app",
+      "title": "Her routine can stay simple. For yours, I built *Glowtrack* to scan your skin and build it *for you*.",
+      "screenshot": 0
+    }
+  ],
+  "tr": {
+    "title": "Küçük kardeşinin rutini fazla mı?",
+    "caption": "Bu yıl birçok çocuğun hediye listesinde cilt bakım ürünleri var ve internetten kopyaladıkları rutinler genelde yetişkin cildi için hazırlanmış. 100 TikTok rutin videosunu inceleyen bir çalışma bol parfüm, bol asit ve çok az güneş kremi buldu. Genç cildin ihtiyacı çok daha az. Senin ilk cilt bakım ürünün neydi? #ciltbakımı #ciltbakimi #güneşkremi #gençciltbakımı #skincare",
+    "slides": [
+      {
+        "text": "Kardeşinin cilt rutini *fazla kaçıyor* eğer…",
+        "sub": "3. işaret çoğu rutinde yok"
+      },
+      {
+        "title": "İçinde bolca *asit* var",
+        "body": "Viral TikTok rutinleri üzerine yapılan bir çalışmada en sık *tahriş* eden içerik AHA gibi peeling asitleriydi. Genç cildin bunlara pek *ihtiyacı yok*."
+      },
+      {
+        "title": "Ürünler *tatlı gibi* kokuyor",
+        "body": "Bu rutinlerdeki ürünlerin *yarıdan fazlası* parfümlüydü. Kokusu güzel ama *tahrişin* sık sebeplerinden biri."
+      },
+      {
+        "title": "Rutinde *güneş kremi* yok",
+        "body": "O 100 videonun sadece *%26*'sında güneş koruması vardı. Oysa genç cildin her gün *gerçekten* ihtiyacı olan adım bu."
+      },
+      {
+        "title": "Genç cildin *asıl* ihtiyacı",
+        "items": [
+          "*Nazik* bir temizleyici",
+          "Sade, *parfümsüz* bir nemlendirici",
+          "Her gün *güneş kremi*",
+          "Sivilce mi var? TikTok'a değil *doktora* sor"
+        ]
+      },
+      {
+        "title": "Onun rutini sade kalabilir. Seninki için *Işılda*'yı geliştirdim: cildini tarar ve rutini *sana göre* kurar."
+      }
+    ]
+  }
+}

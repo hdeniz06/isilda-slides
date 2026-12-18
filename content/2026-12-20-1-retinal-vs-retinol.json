@@ -1,0 +1,89 @@
+{
+  "id": "2026-12-20-1-retinal-vs-retinol",
+  "title": "Retinal vs retinol",
+  "date": "2026-12-20",
+  "slot": 1,
+  "style": "photo",
+  "hook_formula": "F7",
+  "mentions_app": true,
+  "caption": "Retinal and retinol sound like a typo, but they're two different steps in the same retinoid family. Retinal sits one step closer to the form your skin actually uses, so it's usually the stronger pick, and that's exactly why it isn't always the right first one. Which one is in your routine right now? #retinol #retinal #skincaretips #nightroutine #skintok",
+  "slides": [
+    {
+      "type": "hook",
+      "text": "Retinal vs retinol: *one letter*, big difference",
+      "sub": "slide 4 tells you which one to pick",
+      "photo": "skincare serum dropper"
+    },
+    {
+      "type": "point",
+      "num": 1,
+      "title": "Same family, *different steps*",
+      "body": "Your skin turns retinol into retinal, then retinal into *retinoic acid*. Retinal is already *one step* closer.",
+      "photo": "serum bottle"
+    },
+    {
+      "type": "point",
+      "num": 2,
+      "title": "Retinal is usually *stronger*",
+      "body": "Skipping a step means a low % of retinal can do *more* than the same % of retinol. It can also *irritate* more.",
+      "photo": "woman applying face cream"
+    },
+    {
+      "type": "list",
+      "title": "Which one is *yours*?",
+      "items": [
+        "New to retinoids? Start with *retinol*",
+        "Months on retinol, no irritation? Try *retinal*",
+        "Very dry or sensitive? Go *low and slow*",
+        "Pregnant or planning? Ask your *doctor* first"
+      ],
+      "photo": "woman looking mirror"
+    },
+    {
+      "type": "point",
+      "num": 3,
+      "title": "Same rules for *both*",
+      "body": "Night only, start *2–3 nights* a week, moisturizer after, and *SPF* every single morning.",
+      "photo": "night skincare routine"
+    },
+    {
+      "type": "app",
+      "title": "Switching to retinal? I built *Glowtrack* to scan your skin and track how it *handles* the change.",
+      "screenshot": 0
+    }
+  ],
+  "tr": {
+    "title": "Retinal mi retinol mü?",
+    "caption": "Retinal ve retinol yazım hatası gibi duruyor ama aynı retinoid ailesinin iki farklı basamağı. Retinal, cildin asıl kullandığı forma bir adım daha yakın; bu yüzden genelde daha güçlü ve tam da bu yüzden her zaman ilk tercih olmamalı. Senin rutininde şu an hangisi var? #ciltbakımı #ciltbakimi #retinol #gecerutini #skincare",
+    "slides": [
+      {
+        "text": "Retinal mi retinol mü: *tek harf*, büyük fark",
+        "sub": "hangisini seçeceğin 4. slaytta"
+      },
+      {
+        "title": "Aynı aile, *farklı basamak*",
+        "body": "Cildin retinolü önce retinale, sonra *retinoik aside* çevirir. Retinal bu yolda zaten *bir adım* önde."
+      },
+      {
+        "title": "Retinal genelde *daha güçlü*",
+        "body": "Bir adımı atladığı için düşük oranlı retinal, aynı orandaki retinolden *daha fazlasını* yapabilir. Ama *tahriş* riski de daha yüksek."
+      },
+      {
+        "title": "Sana *hangisi* uygun?",
+        "items": [
+          "Retinoidlerde yeni misin? *Retinolle* başla",
+          "Aylardır retinol, sorun yok mu? *Retinali* dene",
+          "Çok kuru ya da hassas mı? *Az az ve yavaş*",
+          "Hamilelik ya da planı varsa önce *doktoruna* sor"
+        ]
+      },
+      {
+        "title": "Kurallar *ikisinde de* aynı",
+        "body": "Sadece akşam, haftada *2–3 geceyle* başla, üstüne nemlendirici, her sabah mutlaka *güneş kremi*."
+      },
+      {
+        "title": "Retinale mi geçiyorsun? *Işılda*'yı cildini tarayıp bu değişime nasıl *uyum sağladığını* takip etmen için geliştirdim."
+      }
+    ]
+  }
+}
