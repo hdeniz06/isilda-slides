@@ -1,16 +1,16 @@
-slide 1: reused pixabay photo
-slide 2: reused pixabay photo
-slide 3: pixabay px-835189 (face cream)
-slide 4: reused pixabay photo
-slide 5: pixabay px-659348 (cosmetics)
+slide 1: pixabay px-2494304 (skincare serum dropper)
+slide 2: pixabay px-2536384 (serum bottle)
+slide 3: pixabay px-3033718 (woman applying face cream)
+slide 4: pixabay px-1464840 (woman looking mirror)
+slide 5: pixabay px-2099474 (night skincare routine)
 slide 6: app screenshot 0
 slide 6: app screenshot 0 (tr)
-rendered 2026-12-19-1-new-year-skin-reset en+tr
-slide 1: reused pixabay photo
-slide 2: reused pixabay photo
-slide 3: reused pixabay photo
-slide 4: reused pixabay photo
-slide 5: no photo for 'serum', rendering without
+rendered 2026-12-20-1-retinal-vs-retinol en+tr
+slide 1: pixabay px-1102086 (girl washing face)
+slide 2: pixabay px-2535484 (skincare bottles shelf)
+slide 3: pixabay px-10116976 (cosmetics flatlay)
+slide 4: pixabay px-2569334 (sunscreen bottle)
+slide 5: pixabay px-2275132 (teenage girl mirror)
 slide 6: app screenshot 0
 slide 6: app screenshot 0 (tr)
-rendered 2026-12-19-2-acne-marks-red-brown en+tr
+rendered 2026-12-20-2-little-sister-routine en+tr
