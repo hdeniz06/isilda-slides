@@ -1,0 +1,89 @@
+{
+  "id": "2026-12-21-2-ectoin-3-things",
+  "title": "Ectoin, explained",
+  "date": "2026-12-21",
+  "slot": 2,
+  "style": "photo",
+  "hook_formula": "F2",
+  "mentions_app": true,
+  "caption": "Ectoin keeps popping up on 2026 ingredient lists and in winter creams. It's a water-binding ingredient made by salt-loving bacteria, and it works best as a supporting player next to the basics, not as a miracle step. Have you tried anything with ectoin yet? #skincareingredients #ectoin #winterskincare #skincaretips #skintok",
+  "slides": [
+    {
+      "type": "hook",
+      "text": "3 things to know before buying *ectoin*",
+      "sub": "#2 is why it's in winter creams",
+      "photo": "skincare serum bottle"
+    },
+    {
+      "type": "point",
+      "num": 1,
+      "title": "It comes from *salt lakes*",
+      "body": "Ectoin is made by *salt-loving bacteria* that survive harsh places like salt lakes. Skincare versions can also be made in a lab.",
+      "photo": "salt lake landscape"
+    },
+    {
+      "type": "point",
+      "num": 2,
+      "title": "Its job is *holding water*",
+      "body": "It binds water and helps slow *moisture loss* from your skin. Handy in dry winter air, with no peeling involved.",
+      "photo": "woman applying moisturizer"
+    },
+    {
+      "type": "point",
+      "num": 3,
+      "title": "It's a *team player*, not a star",
+      "body": "It pairs well with *hyaluronic acid* and niacinamide. Research is thinner than for niacinamide, so keep expectations *realistic*.",
+      "photo": "cosmetic bottles flatlay"
+    },
+    {
+      "type": "list",
+      "title": "Try it *if*",
+      "items": [
+        "Your skin feels *tight* in winter",
+        "Strong actives leave you *sensitive*",
+        "You want *simple* hydration",
+        "Patch test it *first*, like anything new"
+      ],
+      "photo": "woman winter skincare"
+    },
+    {
+      "type": "app",
+      "title": "Trying ectoin? *Glowtrack* scans your skin and tracks your *skin score* as you go.",
+      "screenshot": 0
+    }
+  ],
+  "tr": {
+    "title": "Ektoin nedir?",
+    "caption": "Ektoin 2026'nın içerik listelerinde ve kış kremlerinde sık sık karşımıza çıkıyor. Tuz seven bakterilerin ürettiği, suyu tutan bir içerik; mucize bir adım değil, temel rutinin yanında destek oyuncusu olarak en iyi işi çıkarıyor. Sen ektoinli bir ürün denedin mi? #ciltbakımı #ciltbakimi #kışciltbakımı #ektoin #skincare",
+    "slides": [
+      {
+        "text": "*Ektoin* almadan önce bilmen gereken 3 şey",
+        "sub": "2. madde kış kremlerinde olmasının sebebi"
+      },
+      {
+        "title": "*Tuz göllerinden* geliyor",
+        "body": "Ektoini, tuz gölleri gibi zorlu ortamlarda yaşayan *tuz seven bakteriler* üretir. Kozmetikteki ektoin laboratuvarda da üretilebiliyor."
+      },
+      {
+        "title": "Görevi *suyu tutmak*",
+        "body": "Suyu bağlar ve cildin *nem kaybını* yavaşlatmaya yardım eder. Kuru kış havasında işe yarar, üstelik soyma yapmaz."
+      },
+      {
+        "title": "Yıldız değil, *takım oyuncusu*",
+        "body": "*Hyaluronik asit* ve niacinamide ile iyi anlaşır. Araştırmalar niacinamide kadar çok değil, beklentini *gerçekçi* tut."
+      },
+      {
+        "title": "Şu durumda *dene*",
+        "items": [
+          "Cildin kışın *gergin* hissediyorsa",
+          "Güçlü aktifler seni *hassaslaştırıyorsa*",
+          "*Sade* bir nem desteği istiyorsan",
+          "Her yeni ürün gibi önce *test et*"
+        ]
+      },
+      {
+        "title": "Ektoin mi deneyeceksin? *Işılda* cildini tarar ve bu süreçte *cilt skorunu* takip eder."
+      }
+    ]
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "id": "2026-12-21-1-tingle-myth",
+  "title": "Tingling isn't proof",
+  "date": "2026-12-21",
+  "slot": 1,
+  "style": "photo",
+  "hook_formula": "F5",
+  "mentions_app": true,
+  "caption": "A lot of us were taught that if a product tingles, it's working. A short tingle from a new acid can be normal, but cleansers, moisturizers and sunscreen shouldn't sting, and burning that lingers is your skin asking you to stop. What's the last product that made your face sting? #skincaremyths #skincaretips #sensitiveskin #skinbarrier #skintok",
+  "slides": [
+    {
+      "type": "hook",
+      "text": "That *tingle* doesn't mean it's working",
+      "sub": "myth #3 is hiding in a lot of toners",
+      "photo": "woman touching face mirror"
+    },
+    {
+      "type": "point",
+      "num": 1,
+      "title": "Myth: tingle means *results*",
+      "body": "Plenty of products that work feel like *nothing*. Sunscreen, ceramides and most moisturizers shouldn't tingle at all.",
+      "photo": "woman applying face cream"
+    },
+    {
+      "type": "point",
+      "num": 2,
+      "title": "Myth: burning means it's *strong*",
+      "body": "A brief tingle from a new acid can be normal. Burning that lasts *more than a minute or two* means stop.",
+      "photo": "skincare serum dropper"
+    },
+    {
+      "type": "point",
+      "num": 3,
+      "title": "Myth: cooling feels *fresh*",
+      "body": "That icy feel often comes from *menthol*, peppermint or alcohol. It adds a sensation, not results, and can irritate.",
+      "photo": "toner bottle cotton pad"
+    },
+    {
+      "type": "list",
+      "title": "If a product *burns*",
+      "items": [
+        "Gently *rinse* it off",
+        "Pause acids, retinoids and *scrubs*",
+        "Stick to cleanser, moisturizer, *SPF*",
+        "Still red or itchy? See a *dermatologist*"
+      ],
+      "photo": "washing face sink"
+    },
+    {
+      "type": "app",
+      "title": "Judge by results, not tingles. *Glowtrack* scans your skin and shows if your *skin score* moves.",
+      "screenshot": 0
+    }
+  ],
+  "tr": {
+    "title": "Sızlıyorsa işe yarıyor mu?",
+    "caption": "Çoğumuz bir ürün sızlatıyorsa işe yaradığını düşünerek büyüdük. Yeni bir asitle kısa bir karıncalanma normal olabilir ama temizleyici, nemlendirici ve güneş kremi asla yakmamalı; uzun süren yanma cildinin dur deme şekli. Yüzünü en son hangi ürün yaktı? #ciltbakımı #ciltbakimi #hassascilt #ciltbariyeri #skincaretips",
+    "slides": [
+      {
+        "text": "Sızlıyor diye *işe yarıyor* sanma",
+        "sub": "3. mit birçok tonikte saklı"
+      },
+      {
+        "title": "Mit: sızlıyorsa *sonuç* verir",
+        "body": "İşe yarayan birçok ürün hiçbir şey *hissettirmez*. Güneş kremi, seramid ve çoğu nemlendirici hiç sızlatmamalı."
+      },
+      {
+        "title": "Mit: yakıyorsa *güçlüdür*",
+        "body": "Yeni bir asitle kısa bir karıncalanma normal olabilir. Bir iki dakikadan *uzun süren* yanma, bırakman gerektiğini söyler."
+      },
+      {
+        "title": "Mit: serinlik *ferahlıktır*",
+        "body": "O buz gibi his çoğu zaman *mentol*, nane ya da alkolden gelir. Sonuç değil, sadece his katar ve tahriş edebilir."
+      },
+      {
+        "title": "Ürün *yakıyorsa*",
+        "items": [
+          "Hemen nazikçe *yıka*",
+          "Asit, retinoid ve *peelingi* beklet",
+          "Temizleyici, nemlendirici, *SPF* ile devam et",
+          "Kızarıklık, kaşıntı geçmiyorsa *dermatoloğa* git"
+        ]
+      },
+      {
+        "title": "His değil, sonuç önemli. *Işılda* cildini tarar ve *cilt skorunun* değişip değişmediğini gösterir."
+      }
+    ]
+  }
+}
