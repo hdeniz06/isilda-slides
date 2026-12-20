@@ -1,0 +1,89 @@
+{
+  "id": "2026-12-22-1-kojic-acid-soap",
+  "title": "Kojic acid, explained",
+  "date": "2026-12-22",
+  "slot": 1,
+  "style": "photo",
+  "hook_formula": "F6",
+  "mentions_app": true,
+  "caption": "Kojic acid soaps and serums are all over TikTok Shop right now. It's a dark spot ingredient made through fungal fermentation, and it works slowly, can irritate, and does very little if you skip sunscreen. Have you tried kojic acid yet, and how did your skin feel? #kojicacid #darkspots #skincareingredients #skincaretips #skintok",
+  "slides": [
+    {
+      "type": "hook",
+      "text": "Why everyone's suddenly buying *kojic acid* soap",
+      "sub": "#3 is what the videos skip",
+      "photo": "handmade soap bar"
+    },
+    {
+      "type": "point",
+      "num": 1,
+      "title": "It's made by *fungi*",
+      "body": "Kojic acid comes from *fermenting* fungi, like the koji used for sake and soy sauce. That's where the name comes from.",
+      "photo": "rice grains bowl"
+    },
+    {
+      "type": "point",
+      "num": 2,
+      "title": "It slows *pigment*, slowly",
+      "body": "It slows an enzyme your skin uses to make *melanin*. That's why it's in dark spot products. Think *months*, not days.",
+      "photo": "woman looking mirror closeup"
+    },
+    {
+      "type": "point",
+      "num": 3,
+      "title": "Without SPF, it's *pointless*",
+      "body": "Sun keeps darkening spots. Skip *sunscreen* and kojic acid can't keep up. Daily SPF is the real first step.",
+      "photo": "sunscreen bottle beach"
+    },
+    {
+      "type": "list",
+      "title": "Before you buy",
+      "items": [
+        "It can *irritate*, so patch test",
+        "Start a few times a *week*",
+        "Don't stack it with *strong acids*",
+        "Store it away from *light*"
+      ],
+      "photo": "skincare products shelf"
+    },
+    {
+      "type": "app",
+      "title": "Spots change slowly. I built *Glowtrack* to scan your skin and keep your *skin score* on record.",
+      "screenshot": 0
+    }
+  ],
+  "tr": {
+    "title": "Kojik asit nedir?",
+    "caption": "Kojik asitli sabunlar ve serumlar şu an TikTok'un her yerinde. Mantarların fermentasyonuyla elde edilen bir leke içeriği; yavaş çalışıyor, tahriş edebiliyor ve güneş kremi kullanmazsan neredeyse hiçbir şey yapmıyor. Sen kojik asit denedin mi, cildin nasıl tepki verdi? #ciltbakımı #ciltbakimi #lekebakımı #kojikasit #skincare",
+    "slides": [
+      {
+        "text": "Herkes neden *kojik asitli* sabun alıyor?",
+        "sub": "3. maddeyi videolar hiç söylemiyor"
+      },
+      {
+        "title": "Aslında *mantar* üretiyor",
+        "body": "Kojik asit, sake ve soya sosunda kullanılan koji gibi mantarların *fermentasyonundan* gelir. Adı da buradan."
+      },
+      {
+        "title": "Pigmenti yavaşlatır, ama *yavaş*",
+        "body": "Cildin *melanin* üretirken kullandığı bir enzimi yavaşlatır. Bu yüzden leke ürünlerinde var. Gün değil, *aylar* düşün."
+      },
+      {
+        "title": "Güneş kremi yoksa *boşuna*",
+        "body": "Güneş lekeleri koyulaştırmaya devam eder. *Güneş kremi* yoksa kojik asit yetişemez. Asıl ilk adım her gün SPF."
+      },
+      {
+        "title": "Almadan önce",
+        "items": [
+          "*Tahriş* edebilir, önce test et",
+          "Haftada birkaç kez *başla*",
+          "*Güçlü asitlerle* aynı akşam kullanma",
+          "*Işık* almayan yerde sakla"
+        ]
+      },
+      {
+        "title": "Lekeler yavaş değişir. *Işılda*'yı cildini tarayıp *cilt skorunu* kayıt altında tutmak için geliştirdim."
+      }
+    ]
+  }
+}

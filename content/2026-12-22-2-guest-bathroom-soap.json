@@ -1,0 +1,89 @@
+{
+  "id": "2026-12-22-2-guest-bathroom-soap",
+  "title": "Holiday guest bathroom",
+  "date": "2026-12-22",
+  "slot": 2,
+  "style": "photo",
+  "hook_formula": "F3",
+  "mentions_app": true,
+  "caption": "Heading home for the holidays? Guest bathrooms usually come with a bar of soap, hot water and a heated, dry house, and that combo can leave your face tight by day two. A few small things in your bag keep your routine steady. What's the one product you always pack when you travel? #holidayskincare #winterskincare #skincaretips #travelskincare #skintok",
+  "slides": [
+    {
+      "type": "hook",
+      "text": "Stop washing your face with the *guest soap*",
+      "sub": "holiday visit? pack #4",
+      "photo": "soap bar bathroom sink"
+    },
+    {
+      "type": "point",
+      "num": 1,
+      "title": "Bar soap can feel *stripping*",
+      "body": "Many classic bar soaps are harsher than a face cleanser. Bring a *gentle, fragrance-free* cleanser in a travel bottle.",
+      "photo": "travel toiletry bag"
+    },
+    {
+      "type": "point",
+      "num": 2,
+      "title": "Hot water won't *help*",
+      "body": "Hot water pulls oils from your skin. Wash with *lukewarm* water and pat dry, no hard rubbing with a towel.",
+      "photo": "washing face sink"
+    },
+    {
+      "type": "point",
+      "num": 3,
+      "title": "Heated houses are *dry*",
+      "body": "Radiators and fireplaces drop indoor humidity. Moisturize within a few minutes of washing, while skin is still *damp*.",
+      "photo": "cozy fireplace living room"
+    },
+    {
+      "type": "list",
+      "title": "Your holiday *mini kit*",
+      "items": [
+        "Gentle *cleanser*",
+        "A richer *moisturizer*",
+        "Your daily *SPF*",
+        "*Lip balm* for the cold walks"
+      ],
+      "photo": "skincare travel minis"
+    },
+    {
+      "type": "app",
+      "title": "Holiday trip? *Glowtrack* scans your skin before you go and after, so you can see how it *held up*.",
+      "screenshot": 0
+    }
+  ],
+  "tr": {
+    "title": "Misafirlikte cilt bakımı",
+    "caption": "Bayram ya da yılbaşı için aileye mi gidiyorsun? Misafir banyosunda genelde bir kalıp sabun, sıcak su ve kaloriferle kurumuş bir ev seni bekliyor; ikinci gün yüzün gerilmeye başlıyor. Çantaya atacağın birkaç küçük şey rutinini ayakta tutar. Sen yolculuğa çıkarken hangi ürünü asla unutmazsın? #ciltbakımı #ciltbakimi #kışciltbakımı #seyahat #skincare",
+    "slides": [
+      {
+        "text": "Misafir banyosundaki *sabunla* yüzünü yıkama",
+        "sub": "ziyarete mi gidiyorsun? 4. maddeyi al"
+      },
+      {
+        "title": "Kalıp sabun cildi *kurutabilir*",
+        "body": "Klasik kalıp sabunların çoğu yüz temizleyicisinden serttir. Küçük bir şişeye *nazik, parfümsüz* temizleyicini koy."
+      },
+      {
+        "title": "Sıcak su *yardım etmez*",
+        "body": "Sıcak su cildin yağını alır. Yüzünü *ılık* suyla yıka, havluyla ovma, hafifçe bastırarak kurula."
+      },
+      {
+        "title": "Kaloriferli evler *kuru* olur",
+        "body": "Kalorifer ve soba odadaki nemi düşürür. Yüzünü yıkadıktan sonraki birkaç dakika içinde, cildin hâlâ *nemliyken* nemlendir."
+      },
+      {
+        "title": "Misafirlik *mini çantan*",
+        "items": [
+          "Nazik bir *temizleyici*",
+          "Biraz daha zengin bir *nemlendirici*",
+          "Her günkü *güneş kremin*",
+          "Soğuk yürüyüşler için *dudak balmı*"
+        ]
+      },
+      {
+        "title": "Yolculuk mu var? *Işılda* gitmeden önce ve döndükten sonra cildini tarar, nasıl *dayandığını* görürsün."
+      }
+    ]
+  }
+}
