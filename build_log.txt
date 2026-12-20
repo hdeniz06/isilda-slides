@@ -1,16 +1,16 @@
-slide 1: pixabay px-10529756 (woman touching face mirror)
-slide 2: pixabay px-10546174 (woman applying face cream)
-slide 3: pixabay px-2535468 (skincare serum dropper)
-slide 4: pixabay px-2639442 (toner bottle cotton pad)
-slide 5: pixabay px-2740068 (washing face sink)
+slide 1: pixabay px-1725692 (handmade soap bar)
+slide 2: pixabay px-4907490 (rice grains bowl)
+slide 3: pixabay px-2178816 (woman looking mirror closeup)
+slide 4: pixabay px-100545 (sunscreen bottle beach)
+slide 5: pixabay px-5358405 (skincare products shelf)
 slide 6: app screenshot 0
 slide 6: app screenshot 0 (tr)
-rendered 2026-12-21-1-tingle-myth en+tr
-slide 1: pixabay px-2536439 (skincare serum bottle)
-slide 2: pixabay px-1757580 (salt lake landscape)
-slide 3: pixabay px-4726516 (woman applying moisturizer)
-slide 4: pixabay px-2387210 (cosmetic bottles flatlay)
-slide 5: pixabay px-1527959 (woman winter skincare)
+rendered 2026-12-22-1-kojic-acid-soap en+tr
+slide 1: pixabay px-8539137 (soap bar bathroom sink)
+slide 2: pixabay px-601562 (travel toiletry bag)
+slide 3: pixabay px-1330854 (washing face sink)
+slide 4: pixabay px-10557015 (cozy fireplace living room)
+slide 5: pixabay px-10593986 (skincare travel minis)
 slide 6: app screenshot 0
 slide 6: app screenshot 0 (tr)
-rendered 2026-12-21-2-ectoin-3-things en+tr
+rendered 2026-12-22-2-guest-bathroom-soap en+tr
