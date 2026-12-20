@@ -48,7 +48,7 @@
     },
     {
       "type": "app",
-      "title": "Holiday trip? *Glowtrack* scans your skin before you go and after, so you can see how it *held up*.",
+      "title": "Holiday trip? *Glowtrack* scans your skin before and after, so you see how it *held up*.",
       "screenshot": 0
     }
   ],
@@ -82,7 +82,7 @@
         ]
       },
       {
-        "title": "Yolculuk mu var? *Işılda* gitmeden önce ve döndükten sonra cildini tarar, nasıl *dayandığını* görürsün."
+        "title": "Yolculuk mu var? *Işılda* cildini gitmeden önce ve dönünce tarar, nasıl *dayandığını* görürsün."
       }
     ]
   }

@@ -48,7 +48,7 @@
     },
     {
       "type": "app",
-      "title": "Spots change slowly. I built *Glowtrack* to scan your skin and keep your *skin score* on record.",
+      "title": "Spots change slowly. I built *Glowtrack* to scan your skin and track your *skin score*.",
       "screenshot": 0
     }
   ],
@@ -82,7 +82,7 @@
         ]
       },
       {
-        "title": "Lekeler yavaş değişir. *Işılda*'yı cildini tarayıp *cilt skorunu* kayıt altında tutmak için geliştirdim."
+        "title": "Lekeler yavaş değişir. *Işılda*'yı cildini tarayıp *cilt skorunu* takip etmek için geliştirdim."
       }
     ]
   }
