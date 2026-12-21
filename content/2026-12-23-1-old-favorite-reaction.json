@@ -1,5 +1,5 @@
 {
-  "id": "2026-12-23-1-old-favorite-allergy",
+  "id": "2026-12-23-1-old-favorite-reaction",
   "title": "Old favorite, new reaction",
   "date": "2026-12-23",
   "slot": 1,
@@ -12,14 +12,14 @@
       "type": "hook",
       "text": "Your *old favorite* might be irritating you if…",
       "sub": "yes, even after years. see #3",
-      "photo": "woman touching face mirror"
+      "photo": "woman mirror bathroom"
     },
     {
       "type": "point",
       "num": 1,
       "title": "It *stings* where you apply it",
       "body": "A product that always felt fine now burns or itches on contact, and only in the spots where you put it.",
-      "photo": "applying face cream"
+      "photo": "woman applying face cream"
     },
     {
       "type": "point",
@@ -33,14 +33,14 @@
       "num": 3,
       "title": "Years of use *don't* rule it out",
       "body": "Skin allergies can develop through *repeated* exposure. Something you've used for years can start causing a reaction.",
-      "photo": "moisturizer jar bathroom"
+      "photo": "cream jar white"
     },
     {
       "type": "point",
       "num": 4,
       "title": "It settles when you *pause* it",
       "body": "If your skin calms down after you stop that product for a while, that's a clue worth writing down.",
-      "photo": "skincare bottles shelf"
+      "photo": "skincare products bathroom"
     },
     {
       "type": "list",
@@ -51,7 +51,7 @@
         "Patch test before you restart",
         "Lasting or spreading? Ask a *dermatologist* about patch testing"
       ],
-      "photo": "reading product label"
+      "photo": "cosmetic bottles minimal"
     },
     {
       "type": "app",

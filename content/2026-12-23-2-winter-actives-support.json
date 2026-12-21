@@ -1,5 +1,5 @@
 {
-  "id": "2026-12-23-2-winter-actives-backup",
+  "id": "2026-12-23-2-winter-actives-support",
   "title": "Winter actives need backup",
   "date": "2026-12-23",
   "slot": 2,
@@ -12,28 +12,28 @@
       "type": "hook",
       "text": "Winter is when your actives need *backup*",
       "sub": "the pairing guide is on slide 5",
-      "photo": "snowy window winter"
+      "photo": "woman snow winter portrait"
     },
     {
       "type": "point",
       "num": 1,
       "title": "Actives feel *harsher* in winter",
       "body": "Retinol and exfoliating acids can leave skin drier, and cold air plus indoor heat add to it. Winter makes it *easier* to overdo.",
-      "photo": "woman cold winter scarf"
+      "photo": "woman winter scarf face"
     },
     {
       "type": "point",
       "num": 2,
       "title": "Support steps keep skin *comfortable*",
       "body": "Moisturizers with *ceramides*, glycerin or panthenol help hold water in, so skin feels comfortable while you keep your actives.",
-      "photo": "face cream texture"
+      "photo": "face cream jar"
     },
     {
       "type": "point",
       "num": 3,
       "title": "Moisturize *after* your active",
       "body": "Apply retinol or acid first, then moisturizer on top. Still harsh? Moisturize before and after, the *sandwich* method.",
-      "photo": "serum dropper face"
+      "photo": "woman applying serum face"
     },
     {
       "type": "list",
@@ -44,7 +44,7 @@
         "Benzoyl peroxide: a gentle moisturizer",
         "Every morning: *SPF*"
       ],
-      "photo": "skincare products flat lay"
+      "photo": "skincare bottles white"
     },
     {
       "type": "app",
