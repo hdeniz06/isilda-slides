@@ -1,17 +1,17 @@
-slide 1: pixabay px-4998969 (woman mirror bathroom)
-slide 2: no photo for 'woman applying face cream', rendering without
-slide 3: pixabay px-3239803 (woman face closeup skin)
-slide 4: pixabay px-6668365 (cream jar white)
-slide 5: pixabay px-3713383 (skincare products bathroom)
-slide 6: pixabay px-1042712 (cosmetic bottles minimal)
+slide 1: reused pixabay photo
+slide 2: pixabay px-2489979 (face cream)
+slide 3: reused pixabay photo
+slide 4: reused pixabay photo
+slide 5: reused pixabay photo
+slide 6: reused pixabay photo
 slide 7: app screenshot 0
 slide 7: app screenshot 0 (tr)
 rendered 2026-12-23-1-old-favorite-reaction en+tr
-slide 1: pixabay px-2191502 (woman snow winter portrait)
-slide 2: pixabay px-2150880 (woman winter scarf face)
-slide 3: pixabay px-3025556 (face cream jar)
-slide 4: no photo for 'woman applying serum face', rendering without
-slide 5: pixabay px-7436285 (skincare bottles white)
+slide 1: reused pixabay photo
+slide 2: reused pixabay photo
+slide 3: reused pixabay photo
+slide 4: pixabay px-614644 (serum bottle)
+slide 5: reused pixabay photo
 slide 6: app screenshot 0
 slide 6: app screenshot 0 (tr)
 rendered 2026-12-23-2-winter-actives-support en+tr
