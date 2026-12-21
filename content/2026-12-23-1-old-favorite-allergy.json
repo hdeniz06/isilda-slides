@@ -1,0 +1,100 @@
+{
+  "id": "2026-12-23-1-old-favorite-allergy",
+  "title": "Old favorite, new reaction",
+  "date": "2026-12-23",
+  "slot": 1,
+  "style": "photo",
+  "hook_formula": "F4",
+  "mentions_app": true,
+  "caption": "Used the same moisturizer for years and suddenly it stings? Skin allergies can build up through repeated exposure, so a long track record doesn't make a product safe for you forever. Here's what to watch for and what to do next. Has an old favorite ever turned on you? #skincaretips #sensitiveskin #skincareroutine #skintok",
+  "slides": [
+    {
+      "type": "hook",
+      "text": "Your *old favorite* might be irritating you if…",
+      "sub": "yes, even after years. see #3",
+      "photo": "woman touching face mirror"
+    },
+    {
+      "type": "point",
+      "num": 1,
+      "title": "It *stings* where you apply it",
+      "body": "A product that always felt fine now burns or itches on contact, and only in the spots where you put it.",
+      "photo": "applying face cream"
+    },
+    {
+      "type": "point",
+      "num": 2,
+      "title": "Red, *itchy* patches show up",
+      "body": "Redness, itching or flaky patches around your eyes, jawline or hairline, the places you apply it most.",
+      "photo": "woman face closeup skin"
+    },
+    {
+      "type": "point",
+      "num": 3,
+      "title": "Years of use *don't* rule it out",
+      "body": "Skin allergies can develop through *repeated* exposure. Something you've used for years can start causing a reaction.",
+      "photo": "moisturizer jar bathroom"
+    },
+    {
+      "type": "point",
+      "num": 4,
+      "title": "It settles when you *pause* it",
+      "body": "If your skin calms down after you stop that product for a while, that's a clue worth writing down.",
+      "photo": "skincare bottles shelf"
+    },
+    {
+      "type": "list",
+      "title": "What to do *next*",
+      "items": [
+        "Pause products *one at a time*",
+        "Check labels for *fragrance* and preservatives",
+        "Patch test before you restart",
+        "Lasting or spreading? Ask a *dermatologist* about patch testing"
+      ],
+      "photo": "reading product label"
+    },
+    {
+      "type": "app",
+      "title": "Pausing an old favorite? *Glowtrack* scans your skin weekly, so you can see how it *changes*.",
+      "screenshot": 0
+    }
+  ],
+  "tr": {
+    "title": "Eski favori, yeni reaksiyon",
+    "caption": "Yıllardır kullandığın nemlendirici birden yakmaya mı başladı? Cilt alerjisi tekrar tekrar temasla gelişebilir; yani bir ürünü uzun süredir sorunsuz kullanman, sonsuza kadar sana uygun olacağı anlamına gelmiyor. Nelere dikkat etmen ve sonra ne yapman gerektiği burada. Senin de eski bir favorin sana hiç ters tepti mi? #ciltbakımı #ciltbakimi #hassascilt #skincare #skintok",
+    "slides": [
+      {
+        "text": "Eski *favori* ürünün seni tahriş ediyor olabilir, eğer…",
+        "sub": "evet, yıllar sonra bile. 3. maddeye bak"
+      },
+      {
+        "title": "Sürdüğün yer *yanıyor*",
+        "body": "Hep sorunsuz olan ürün şimdi sürünce yakıyor ya da kaşındırıyor, hem de sadece sürdüğün yerlerde."
+      },
+      {
+        "title": "Kızarık, *kaşıntılı* bölgeler çıkıyor",
+        "body": "Göz çevresinde, çene hattında ya da saç diplerinde kızarıklık, kaşıntı veya pullanma; yani ürünü en çok sürdüğün yerler."
+      },
+      {
+        "title": "Yıllardır kullanman *garanti* değil",
+        "body": "Cilt alerjisi *tekrar tekrar* temasla gelişebilir. Yıllardır kullandığın bir ürün bir gün reaksiyon yapmaya başlayabilir."
+      },
+      {
+        "title": "Ara verince *sakinleşiyor*",
+        "body": "O ürünü bir süre bırakınca cildin sakinleşiyorsa, bu not almaya değer bir ipucu."
+      },
+      {
+        "title": "Şimdi *ne* yapmalı?",
+        "items": [
+          "Ürünlere *tek tek* ara ver",
+          "Etikette *parfüm* ve koruyuculara bak",
+          "Tekrar başlamadan önce yama testi yap",
+          "Geçmiyor ya da yayılıyorsa *dermatoloğa* yama testini sor"
+        ]
+      },
+      {
+        "title": "Eski favorine ara mı verdin? *Işılda* cildini her hafta tarar, nasıl *değiştiğini* görürsün."
+      }
+    ]
+  }
+}

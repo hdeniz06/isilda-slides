@@ -1,0 +1,89 @@
+{
+  "id": "2026-12-23-2-winter-actives-backup",
+  "title": "Winter actives need backup",
+  "date": "2026-12-23",
+  "slot": 2,
+  "style": "photo",
+  "hook_formula": "F12",
+  "mentions_app": true,
+  "caption": "Retinol and exfoliating acids can feel a lot harsher once the cold air and indoor heat kick in. You don't have to quit them for winter, they just need a support step next to them. Here's how to pair them. Which active are you using this winter? #winterskincare #retinol #skincaretips #skincareroutine #skintok",
+  "slides": [
+    {
+      "type": "hook",
+      "text": "Winter is when your actives need *backup*",
+      "sub": "the pairing guide is on slide 5",
+      "photo": "snowy window winter"
+    },
+    {
+      "type": "point",
+      "num": 1,
+      "title": "Actives feel *harsher* in winter",
+      "body": "Retinol and exfoliating acids can leave skin drier, and cold air plus indoor heat add to it. Winter makes it *easier* to overdo.",
+      "photo": "woman cold winter scarf"
+    },
+    {
+      "type": "point",
+      "num": 2,
+      "title": "Support steps keep skin *comfortable*",
+      "body": "Moisturizers with *ceramides*, glycerin or panthenol help hold water in, so skin feels comfortable while you keep your actives.",
+      "photo": "face cream texture"
+    },
+    {
+      "type": "point",
+      "num": 3,
+      "title": "Moisturize *after* your active",
+      "body": "Apply retinol or acid first, then moisturizer on top. Still harsh? Moisturize before and after, the *sandwich* method.",
+      "photo": "serum dropper face"
+    },
+    {
+      "type": "list",
+      "title": "Pair it *right*",
+      "items": [
+        "Retinol: a richer cream on top",
+        "Acids: *fewer* nights a week",
+        "Benzoyl peroxide: a gentle moisturizer",
+        "Every morning: *SPF*"
+      ],
+      "photo": "skincare products flat lay"
+    },
+    {
+      "type": "app",
+      "title": "Actives this winter? *Glowtrack* scans your skin and builds a routine with *support steps* included.",
+      "screenshot": 0
+    }
+  ],
+  "tr": {
+    "title": "Kışın aktiflere destek",
+    "caption": "Soğuk hava ve kalorifer devreye girince retinol ve peeling asitleri çok daha sert gelebilir. Kış boyunca onları bırakmak zorunda değilsin, sadece yanlarına bir destek adımı eklemen gerekiyor. Nasıl eşleştireceğin burada. Bu kış hangi aktif içeriği kullanıyorsun? #ciltbakımı #ciltbakimi #kışciltbakımı #retinol #skincare",
+    "slides": [
+      {
+        "text": "Kış geldi, aktiflerin *destek* istiyor",
+        "sub": "eşleştirme rehberi 5. slaytta"
+      },
+      {
+        "title": "Aktifler kışın daha *sert* gelir",
+        "body": "Retinol ve peeling asitleri cildi kurutabilir; soğuk hava ve kalorifer de üstüne ekleniyor. Kışın *abartmak* çok daha kolay."
+      },
+      {
+        "title": "Destek adımları cildi *rahat* tutar",
+        "body": "*Seramid*, gliserin ya da panthenol içeren nemlendiriciler nemi tutar; aktifini bırakmadan cildin rahat hisseder."
+      },
+      {
+        "title": "Nemlendirici aktiften *sonra*",
+        "body": "Önce retinol ya da asit, üstüne nemlendirici. Hâlâ sert mi? Hem önce hem sonra nemlendir: *sandviç* yöntemi."
+      },
+      {
+        "title": "*Doğru* eşleştir",
+        "items": [
+          "Retinol: üstüne daha zengin bir krem",
+          "Asitler: haftada *daha az* gece",
+          "Benzoil peroksit: nazik bir nemlendirici",
+          "Her sabah: *güneş kremi*"
+        ]
+      },
+      {
+        "title": "Bu kış aktif mi kullanıyorsun? *Işılda* cildini tarar, *destek adımları* dahil rutinini oluşturur."
+      }
+    ]
+  }
+}
