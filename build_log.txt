@@ -1,17 +1,17 @@
-slide 1: pixabay px-5053635 (woman touching face mirror)
-slide 2: pixabay px-2668260 (applying face cream)
-slide 3: pixabay px-3055843 (woman face closeup skin)
-slide 4: pixabay px-444170 (moisturizer jar bathroom)
-slide 5: pixabay px-8429699 (skincare bottles shelf)
-slide 6: pixabay px-2250175 (reading product label)
+slide 1: pixabay px-4998969 (woman mirror bathroom)
+slide 2: no photo for 'woman applying face cream', rendering without
+slide 3: pixabay px-3239803 (woman face closeup skin)
+slide 4: pixabay px-6668365 (cream jar white)
+slide 5: pixabay px-3713383 (skincare products bathroom)
+slide 6: pixabay px-1042712 (cosmetic bottles minimal)
 slide 7: app screenshot 0
 slide 7: app screenshot 0 (tr)
-rendered 2026-12-23-1-old-favorite-allergy en+tr
-slide 1: pixabay px-589504 (snowy window winter)
-slide 2: pixabay px-1919150 (woman cold winter scarf)
-slide 3: pixabay px-844212 (face cream texture)
-slide 4: pixabay px-4981308 (serum dropper face)
-slide 5: pixabay px-1589012 (skincare products flat lay)
+rendered 2026-12-23-1-old-favorite-reaction en+tr
+slide 1: pixabay px-2191502 (woman snow winter portrait)
+slide 2: pixabay px-2150880 (woman winter scarf face)
+slide 3: pixabay px-3025556 (face cream jar)
+slide 4: no photo for 'woman applying serum face', rendering without
+slide 5: pixabay px-7436285 (skincare bottles white)
 slide 6: app screenshot 0
 slide 6: app screenshot 0 (tr)
-rendered 2026-12-23-2-winter-actives-backup en+tr
+rendered 2026-12-23-2-winter-actives-support en+tr
