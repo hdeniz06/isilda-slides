@@ -7936,5 +7936,23 @@
   "url": "https://pixabay.com/photos/fabric-washcloths-towels-wash-rags-7272252/",
   "photographer": "eggnukes",
   "provider": "pixabay"
+ },
+ "px-10327175": {
+  "slideshow": "2026-12-24-1-cookie-breakout-myth",
+  "slide": 6,
+  "query": "face washing",
+  "src": "https://pixabay.com/get/gd9d7178547ee12bc28f1cfd841ab2373aa13b7324ede0b2c73ef95af1fa2b439c92351f148516d25fa87104470631ef8b3054f66e48bdcc46afc1679c98cece2_1280.jpg",
+  "url": "https://pixabay.com/photos/tiger-water-predator-nature-animal-10327175/",
+  "photographer": "Carla_Manneh",
+  "provider": "pixabay"
+ },
+ "px-10398307": {
+  "slideshow": "2026-12-24-2-week-off-restart",
+  "slide": 4,
+  "query": "moisturizer cream",
+  "src": "https://pixabay.com/get/gca5bb4403d0200710e9d6b3d4996a8437f257b35f15537c8cc6e265d4ad2e39afc08847bc28270f1a2d6fd68902fe82d689dc383cc0f7ab833c8f96bba607c05_1280.jpg",
+  "url": "https://pixabay.com/photos/rose-flower-pink-creamy-petals-10398307/",
+  "photographer": "RuslanSikunov",
+  "provider": "pixabay"
  }
 }
