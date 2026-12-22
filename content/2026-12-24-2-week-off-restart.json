@@ -1,0 +1,100 @@
+{
+  "id": "2026-12-24-2-week-off-restart",
+  "title": "A week off your skincare",
+  "date": "2026-12-24",
+  "slot": 2,
+  "style": "photo",
+  "hook_formula": "F9",
+  "mentions_app": true,
+  "caption": "Holiday trips and late nights mean a lot of routines quietly pause this week. The good news: a few days off won't erase weeks of care. What matters is keeping SPF and moisturizer in the bag and easing back into actives after. Is your routine coming on holiday with you? #skincareroutine #holidayskincare #retinol #skincaretips #skintok",
+  "slides": [
+    {
+      "type": "hook",
+      "text": "What *a week off* skincare actually does",
+      "sub": "slide 4: how to restart",
+      "photo": "woman relaxing christmas sweater"
+    },
+    {
+      "type": "point",
+      "num": 1,
+      "title": "Your progress doesn't *vanish*",
+      "body": "A few days of a bare-bones routine won't erase weeks of steady care. Skin changes *slowly*.",
+      "photo": "woman looking in mirror"
+    },
+    {
+      "type": "point",
+      "num": 2,
+      "title": "Skipped SPF is the *real* cost",
+      "body": "UV reaches skin on cloudy winter days too, and sun exposure adds up. *SPF* is the step worth packing.",
+      "photo": "sunscreen bottle winter"
+    },
+    {
+      "type": "point",
+      "num": 3,
+      "title": "Dry air shows up *fast*",
+      "body": "Skip moisturizer in heated rooms and cold wind, and skin can feel tight and flaky within days.",
+      "photo": "woman applying face cream"
+    },
+    {
+      "type": "point",
+      "num": 4,
+      "title": "Ease back into *actives*",
+      "body": "Paused retinol or acids? Start with two or three nights a week, then build up as skin feels *comfortable*.",
+      "photo": "serum dropper bottle"
+    },
+    {
+      "type": "list",
+      "title": "Your *restart* plan",
+      "items": [
+        "Day 1: cleanser, moisturizer, *SPF*",
+        "Week 1: actives 2–3 nights",
+        "Week 2: your *usual* routine",
+        "New gifts: one at a time"
+      ],
+      "photo": "skincare products bathroom shelf"
+    },
+    {
+      "type": "app",
+      "title": "Holiday break over? I built *Glowtrack* to scan your skin and rebuild your *routine*.",
+      "screenshot": 0
+    }
+  ],
+  "tr": {
+    "title": "Cilt bakımına bir hafta ara",
+    "caption": "Tatil yolculukları ve geç geceler yüzünden bu hafta pek çok rutin sessizce rafa kalkıyor. İyi haber şu: birkaç günlük ara, haftalardır yaptığın bakımı silmez. Önemli olan güneş kremini ve nemlendiriciyi çantada tutmak, sonra aktiflere yavaş yavaş dönmek. Senin rutinin tatile seninle geliyor mu? #ciltbakımı #ciltbakimi #ciltbakımrutini #retinol #skincare",
+    "slides": [
+      {
+        "text": "Cilt bakımına *bir hafta ara* verince ne olur?",
+        "sub": "4. slaytta yeniden başlama planı"
+      },
+      {
+        "title": "Emeklerin *boşa* gitmez",
+        "body": "Birkaç günlük kısa rutin, haftalardır yaptığın düzenli bakımı silmez. Cilt *yavaş* değişir."
+      },
+      {
+        "title": "Asıl kayıp: atlanan *güneş kremi*",
+        "body": "UV ışınları bulutlu kış günlerinde de cilde ulaşır ve güneşin etkisi birikir. Bavula girmesi gereken adım *bu*."
+      },
+      {
+        "title": "Kuru hava *hemen* belli eder",
+        "body": "Kaloriferli odada ve soğuk rüzgârda nemlendiriciyi atlarsan, cildin birkaç günde gerilip pul pul olabilir."
+      },
+      {
+        "title": "Aktiflere *yavaş yavaş* dön",
+        "body": "Retinole ya da asitlere ara mı verdin? Haftada iki üç geceyle başla, cildin *rahat* hissettikçe artır."
+      },
+      {
+        "title": "*Yeniden başlama* planın",
+        "items": [
+          "1. gün: temizleyici, nemlendirici, *güneş kremi*",
+          "1. hafta: aktifler 2–3 gece",
+          "2. hafta: *her zamanki* rutinin",
+          "Yeni hediyeler: tek tek dene"
+        ]
+      },
+      {
+        "title": "Tatil bitti mi? *Işılda*'yı cildini tarayıp rutinini *adım adım* yeniden kursun diye geliştirdim."
+      }
+    ]
+  }
+}

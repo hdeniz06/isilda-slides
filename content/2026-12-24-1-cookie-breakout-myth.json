@@ -1,0 +1,100 @@
+{
+  "id": "2026-12-24-1-cookie-breakout-myth",
+  "title": "Holiday cookies and breakouts",
+  "date": "2026-12-24",
+  "slot": 1,
+  "style": "photo",
+  "hook_formula": "F5",
+  "mentions_app": true,
+  "caption": "Holiday treats get blamed for every new pimple, but dermatologists say no single food, chocolate included, is the culprit. Research on diet and breakouts is still mixed, and things like sleeping in makeup or heavy creams play a part too. Have you ever noticed a food that seems to affect your skin? #skincaremyths #acnetips #holidayskin #skincaretips #skintok",
+  "slides": [
+    {
+      "type": "hook",
+      "text": "One cookie won't *wreck* your skin",
+      "sub": "but slide 3 might surprise you",
+      "photo": "christmas cookies plate"
+    },
+    {
+      "type": "point",
+      "num": 1,
+      "title": "No single treat is the *culprit*",
+      "body": "Dermatologists say one food, chocolate included, can't be blamed for a pimple. Skin reacts to patterns, not one dessert.",
+      "photo": "woman eating chocolate"
+    },
+    {
+      "type": "point",
+      "num": 2,
+      "title": "Patterns *may* matter more",
+      "body": "Some small studies link lots of sugary, refined-carb foods to more breakouts. Other studies find no link. Research is still *mixed*.",
+      "photo": "holiday dessert table"
+    },
+    {
+      "type": "point",
+      "num": 3,
+      "title": "The *milk* question",
+      "body": "Cow's milk, skim included, has been linked to acne in some studies. Yogurt and cheese haven't shown the same link.",
+      "photo": "glass of milk"
+    },
+    {
+      "type": "point",
+      "num": 4,
+      "title": "Holiday skin has *other* suspects",
+      "body": "Sleeping in makeup, heavy creams, touching your face and stress can all play a part. Diet is only *one piece*.",
+      "photo": "woman removing makeup"
+    },
+    {
+      "type": "list",
+      "title": "Enjoy the cookies, *keep* these",
+      "items": [
+        "Remove makeup every night",
+        "Stick to your *usual* routine",
+        "Hands off new spots",
+        "Watch *your own* skin for weeks"
+      ],
+      "photo": "woman washing face"
+    },
+    {
+      "type": "app",
+      "title": "Cookies or not? *Glowtrack* scans your skin and tracks its score, so *your* patterns show.",
+      "screenshot": 0
+    }
+  ],
+  "tr": {
+    "title": "Yılbaşı kurabiyeleri ve sivilce",
+    "caption": "Yılbaşında çıkan her sivilcenin suçu tatlılara atılır, ama dermatologlara göre çikolata dahil tek bir yiyecek sorumlu tutulamaz. Beslenme ve sivilce üzerine araştırmalar hâlâ karışık; makyajla uyumak ya da ağır kremler de işin içinde. Senin cildini etkilediğini fark ettiğin bir yiyecek var mı? #ciltbakımı #ciltbakimi #sivilce #yılbaşı #skincare",
+    "slides": [
+      {
+        "text": "Tek bir kurabiye cildini *mahvetmez*",
+        "sub": "ama 3. slayt şaşırtabilir"
+      },
+      {
+        "title": "Tek bir tatlı *suçlu* değil",
+        "body": "Dermatologlara göre çikolata dahil hiçbir yiyecek tek başına sivilceden sorumlu tutulamaz. Cilt tek bir tatlıya değil, alışkanlıklara tepki verir."
+      },
+      {
+        "title": "Asıl mesele *alışkanlıklar* olabilir",
+        "body": "Bazı küçük çalışmalar bol şekerli, rafine karbonhidratlı beslenmeyi daha fazla sivilceyle ilişkilendiriyor. Bazıları ilişki bulmuyor. Sonuçlar hâlâ *karışık*."
+      },
+      {
+        "title": "Peki ya *süt*?",
+        "body": "Bazı çalışmalar inek sütünü, yağsız süt dahil, sivilceyle ilişkilendiriyor. Yoğurt ve peynirde aynı bağlantı görülmemiş."
+      },
+      {
+        "title": "Yılbaşı cildinin *başka* şüphelileri var",
+        "body": "Makyajla uyumak, ağır kremler, yüze dokunmak ve stres de rol oynayabilir. Beslenme yapbozun sadece *bir parçası*."
+      },
+      {
+        "title": "Kurabiyeni ye, bunları *bırakma*",
+        "items": [
+          "Her gece makyajını temizle",
+          "*Her zamanki* rutinine devam et",
+          "Yeni sivilceye dokunma",
+          "Cildini birkaç hafta *gözlemle*"
+        ]
+      },
+      {
+        "title": "Cildini ne etkiliyor, merak mı ediyorsun? *Işılda* cildini tarar, skorunu takip eder, *değişimi* görürsün."
+      }
+    ]
+  }
+}
