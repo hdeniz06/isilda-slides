@@ -1,17 +1,18 @@
-slide 1: reused pixabay photo
-slide 2: pixabay px-2489979 (face cream)
-slide 3: reused pixabay photo
-slide 4: reused pixabay photo
-slide 5: reused pixabay photo
-slide 6: reused pixabay photo
+slide 1: pixabay px-1047653 (christmas cookies plate)
+slide 2: pixabay px-7258708 (woman eating chocolate)
+slide 3: pixabay px-1931239 (holiday dessert table)
+slide 4: pixabay px-2868179 (glass of milk)
+slide 5: pixabay px-8158373 (woman removing makeup)
+slide 6: no photo for 'woman washing face', rendering without
 slide 7: app screenshot 0
 slide 7: app screenshot 0 (tr)
-rendered 2026-12-23-1-old-favorite-reaction en+tr
-slide 1: reused pixabay photo
-slide 2: reused pixabay photo
-slide 3: reused pixabay photo
-slide 4: pixabay px-614644 (serum bottle)
-slide 5: reused pixabay photo
-slide 6: app screenshot 0
-slide 6: app screenshot 0 (tr)
-rendered 2026-12-23-2-winter-actives-support en+tr
+rendered 2026-12-24-1-cookie-breakout-myth en+tr
+slide 1: pixabay px-7012723 (woman relaxing christmas sweater)
+slide 2: pixabay px-487090 (woman looking in mirror)
+slide 3: pixabay px-1902379 (sunscreen bottle winter)
+slide 4: no photo for 'woman applying face cream', rendering without
+slide 5: pixabay px-5358404 (serum dropper bottle)
+slide 6: pixabay px-7272252 (skincare products bathroom shelf)
+slide 7: app screenshot 0
+slide 7: app screenshot 0 (tr)
+rendered 2026-12-24-2-week-off-restart en+tr
