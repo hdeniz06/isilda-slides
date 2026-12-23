@@ -1,0 +1,89 @@
+{
+  "id": "2026-12-25-2-caveman-method-backfires",
+  "title": "Skipping your cleanser backfires",
+  "date": "2026-12-25",
+  "slot": 2,
+  "style": "photo",
+  "hook_formula": "F2",
+  "mentions_app": true,
+  "caption": "The caveman method, dropping every product including cleanser, keeps popping up as the ultimate simple routine. Dermatologists point out there's little science behind it, and skipping cleansing and SPF has real downsides. Simple is great, but simple isn't the same as nothing. Would you ever try a no-product routine? #cavemanmethod #skincaremyths #simpleskincare #skincaretips #skintok",
+  "slides": [
+    {
+      "type": "hook",
+      "text": "3 ways skipping your cleanser *backfires*",
+      "sub": "#3 is the one nobody mentions",
+      "photo": "woman washing face"
+    },
+    {
+      "type": "point",
+      "num": 1,
+      "title": "Build-up has *nowhere* to go",
+      "body": "Without cleansing, dead skin, oil and sunscreen sit on your face. That build-up can mean *clogged pores* and breakouts.",
+      "photo": "woman looking at skin mirror"
+    },
+    {
+      "type": "point",
+      "num": 2,
+      "title": "No-product usually means *no SPF*",
+      "body": "Dropping everything often drops sunscreen too. UV exposure adds up every day, *winter* included.",
+      "photo": "sunscreen bottle"
+    },
+    {
+      "type": "point",
+      "num": 3,
+      "title": "Dark, rough *patches* can build up",
+      "body": "Dermatologists describe skin that isn't cleansed collecting *dead cells* and dirt into darker, rough-looking patches.",
+      "photo": "face skin texture closeup"
+    },
+    {
+      "type": "list",
+      "title": "*Simple*, not nothing",
+      "items": [
+        "A *gentle* cleanser",
+        "A moisturizer for your skin",
+        "*SPF* every morning",
+        "Everything else: optional"
+      ],
+      "photo": "minimal skincare products"
+    },
+    {
+      "type": "app",
+      "title": "Want simple, not nothing? I built *Glowtrack* to scan your skin and build a *short* routine.",
+      "screenshot": 0
+    }
+  ],
+  "tr": {
+    "title": "Temizleyiciyi bırakmanın bedeli",
+    "caption": "Temizleyici dahil bütün ürünleri bırakmak demek olan \"caveman method\", en sade rutin diye yine karşımıza çıkıyor. Dermatologlar arkasında pek bilimsel dayanak olmadığını, temizlemeyi ve güneş kremini atlamanın da gerçek dezavantajları olduğunu söylüyor. Sade rutin harika ama sade, hiçbir şey yapmamak demek değil. Sen ürünsüz bir rutini dener miydin? #ciltbakımı #ciltbakimi #ciltbakımmitleri #sadeciltbakımı #skincare",
+    "slides": [
+      {
+        "text": "Temizleyiciyi bırakmanın *3 bedeli*",
+        "sub": "3. maddeden kimse bahsetmiyor"
+      },
+      {
+        "title": "Birikenler *bir yere* gitmiyor",
+        "body": "Temizlemezsen ölü deri, sebum ve güneş kremi yüzünde kalır. Bu birikim *gözenek tıkanıklığı* ve sivilce demek olabilir."
+      },
+      {
+        "title": "Ürünsüz rutin genelde *SPF'siz* rutin",
+        "body": "Her şeyi bırakınca çoğu zaman güneş kremi de gidiyor. UV etkisi her gün birikir, *kışın* da."
+      },
+      {
+        "title": "Koyu, pürüzlü *lekeler* oluşabilir",
+        "body": "Dermatologlar temizlenmeyen ciltte *ölü hücre* ve kirin birikip koyu, pürüzlü görünen alanlar oluşturabildiğini anlatıyor."
+      },
+      {
+        "title": "*Sade* ol, hiçliğe gitme",
+        "items": [
+          "*Nazik* bir temizleyici",
+          "Cildine uygun bir nemlendirici",
+          "Her sabah *güneş kremi*",
+          "Gerisi: isteğe bağlı"
+        ]
+      },
+      {
+        "title": "Sade ama eksik olmasın mı? *Işılda*'yı cildini tarayıp *kısa* bir rutin kursun diye geliştirdim."
+      }
+    ]
+  }
+}

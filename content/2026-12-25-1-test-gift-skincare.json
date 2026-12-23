@@ -1,0 +1,100 @@
+{
+  "id": "2026-12-25-1-test-gift-skincare",
+  "title": "Testing your skincare gifts",
+  "date": "2026-12-25",
+  "slot": 1,
+  "style": "photo",
+  "hook_formula": "F1",
+  "mentions_app": true,
+  "caption": "New serums and creams under the tree are exciting, but opening everything on the same night makes it impossible to tell what your skin actually likes. A simple 7 to 10 day patch test and one new product at a time keep the fun without the guesswork. What skincare did you unwrap this year? #skincaretips #patchtest #skincaregifts #sensitiveskin #skintok",
+  "slides": [
+    {
+      "type": "hook",
+      "text": "You're about to test your skincare gifts *wrong*",
+      "sub": "the 10-day test is on slide 3",
+      "photo": "christmas gift skincare"
+    },
+    {
+      "type": "point",
+      "num": 1,
+      "title": "Open them *one at a time*",
+      "body": "Start five products in one night and get redness? You won't know which one caused it. Add *one* new product at a time.",
+      "photo": "unwrapping christmas present"
+    },
+    {
+      "type": "point",
+      "num": 2,
+      "title": "Pick a *hidden* test spot",
+      "body": "A quarter-sized patch on the inside of your arm or the bend of your elbow, where it won't rub off.",
+      "photo": "applying cream to arm"
+    },
+    {
+      "type": "point",
+      "num": 3,
+      "title": "Twice a day, *7 to 10 days*",
+      "body": "Use your normal amount, twice daily. For cleansers, leave it on about *5 minutes*, then rinse.",
+      "photo": "calendar notebook pen"
+    },
+    {
+      "type": "point",
+      "num": 4,
+      "title": "Reacted? *Wash it off*",
+      "body": "Gently rinse it away and don't use it again. If the reaction is strong or doesn't settle, see a *dermatologist*.",
+      "photo": "washing hands sink"
+    },
+    {
+      "type": "list",
+      "title": "Your gift *order*",
+      "items": [
+        "Gentle basics first: *moisturizer*, cleanser",
+        "Acids and retinol *last*",
+        "New actives: 2–3 nights a week",
+        "Fragrance-free if you're *sensitive*"
+      ],
+      "photo": "skincare products shelf"
+    },
+    {
+      "type": "app",
+      "title": "New gifts? *Glowtrack* scans your skin weekly, so you can see which one *changed* it.",
+      "screenshot": 0
+    }
+  ],
+  "tr": {
+    "title": "Cilt bakımı hediyelerini test etmek",
+    "caption": "Yılbaşında gelen yeni serumlar ve kremler insanı heyecanlandırıyor ama hepsini aynı gece açarsan cildinin neyi sevdiğini anlayamazsın. 7–10 günlük basit bir yama testi ve her seferinde tek yeni ürün, keyfi kaçırmadan tahmin işini bitiriyor. Bu yıl hediye olarak hangi cilt bakım ürünü geldi? #ciltbakımı #ciltbakimi #yamatesti #hassascilt #skincare",
+    "slides": [
+      {
+        "text": "Cilt bakımı hediyelerini *yanlış* deneyeceksin",
+        "sub": "10 günlük test 3. slaytta"
+      },
+      {
+        "title": "Hepsini değil, *tek tek* aç",
+        "body": "Bir gecede beş ürüne başladın, cildin kızardı mı? Hangisi yaptı bilemezsin. Her seferinde *tek* yeni ürün ekle."
+      },
+      {
+        "title": "*Gizli* bir test alanı seç",
+        "body": "Kolunun iç kısmında ya da dirseğinin iç kıvrımında, silinmeyeceği bozuk para büyüklüğünde bir alan."
+      },
+      {
+        "title": "Günde iki kez, *7–10 gün*",
+        "body": "Normalde kullandığın kadar, günde iki kez sür. Temizleyicileri *5 dakika* kadar bekletip durula."
+      },
+      {
+        "title": "Tepki mi verdi? *Hemen yıka*",
+        "body": "Nazikçe durula ve bir daha kullanma. Tepki güçlüyse ya da geçmiyorsa bir *dermatoloğa* görün."
+      },
+      {
+        "title": "Hediyelerin *sırası*",
+        "items": [
+          "Önce temel ürünler: *nemlendirici*, temizleyici",
+          "Asitler ve retinol *en son*",
+          "Yeni aktifler: haftada 2–3 gece",
+          "Hassas ciltsen *parfümsüz* seç"
+        ]
+      },
+      {
+        "title": "Yeni hediyeler mi? *Işılda* cildini her hafta tarar, hangisinin *fark* yarattığını görürsün."
+      }
+    ]
+  }
+}
