@@ -8098,5 +8098,23 @@
   "url": "https://pixabay.com/photos/person-alone-single-man-male-1013546/",
   "photographer": "songjayjay",
   "provider": "pixabay"
+ },
+ "px-2306566": {
+  "slideshow": "2026-12-25-2-no-cleanser-backfires",
+  "slide": 4,
+  "query": "face skin texture closeup",
+  "src": "https://pixabay.com/get/gf270744f51f487ba44340aca7bc61fbaa32040056a3b087762427425778dfceb94a99eb6849f57f18b7eaeb0b50de2274204f754fc90f0e5f812d4d7e6712c62_1280.jpg",
+  "url": "https://pixabay.com/photos/portrait-human-male-face-view-2306566/",
+  "photographer": "Engin_Akyurt",
+  "provider": "pixabay"
+ },
+ "px-4378270": {
+  "slideshow": "2026-12-25-2-no-cleanser-backfires",
+  "slide": 5,
+  "query": "minimal skincare products",
+  "src": "https://pixabay.com/get/ge71addf935dfa27477088c647d1d8248fe42f4059edde22dca99063c64e7abc94b580aeb196af6c7ac3cc923be6401c67bf6791d12848d4ed592327a7233d1ae_1280.jpg",
+  "url": "https://pixabay.com/photos/attractive-alive-beautiful-beauty-4378270/",
+  "photographer": "beautyimagesdotcom",
+  "provider": "pixabay"
  }
 }
