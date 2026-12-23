@@ -1,18 +1,17 @@
-slide 1: reused pixabay photo
-slide 2: reused pixabay photo
-slide 3: reused pixabay photo
-slide 4: reused pixabay photo
-slide 5: reused pixabay photo
-slide 6: reused pixabay photo
+slide 1: pixabay px-1082511 (christmas gift skincare)
+slide 2: pixabay px-6855385 (unwrapping christmas present)
+slide 3: pixabay px-10099159 (applying cream to arm)
+slide 4: pixabay px-10578787 (calendar notebook pen)
+slide 5: pixabay px-3568602 (washing hands sink)
+slide 6: no photo for 'skincare products shelf', rendering without
 slide 7: app screenshot 0
 slide 7: app screenshot 0 (tr)
-rendered 2026-12-24-1-cookie-breakout-myth en+tr
-slide 1: reused pixabay photo
-slide 2: reused pixabay photo
-slide 3: reused pixabay photo
-slide 4: reused pixabay photo
-slide 5: reused pixabay photo
-slide 6: reused pixabay photo
-slide 7: app screenshot 0
-slide 7: app screenshot 0 (tr)
-rendered 2026-12-24-2-week-off-restart en+tr
+rendered 2026-12-25-1-test-gift-skincare en+tr
+slide 1: no photo for 'woman washing face', rendering without
+slide 2: pixabay px-7291526 (woman looking at skin mirror)
+slide 3: pixabay px-4954806 (sunscreen bottle)
+slide 4: pixabay px-687911 (face skin texture closeup)
+slide 5: pixabay px-2498666 (minimal skincare products)
+slide 6: app screenshot 0
+slide 6: app screenshot 0 (tr)
+rendered 2026-12-25-2-caveman-method-backfires en+tr
