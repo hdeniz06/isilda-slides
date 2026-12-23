@@ -1,8 +1,8 @@
-slide 1: download failed: HTTP Error 429: Too Many Requests
-slide 2: download failed: HTTP Error 429: Too Many Requests
-slide 3: no photo for 'sunscreen lotion skincare', rendering without
-slide 4: pixabay px-2306566 (face skin texture closeup)
-slide 5: pixabay px-4378270 (minimal skincare products)
+slide 1: pixabay px-5365495 (woman skincare routine)
+slide 2: pixabay px-5384878 (woman looking at skin mirror)
+slide 3: pixabay px-4851545 (sunscreen cream)
+slide 4: reused pixabay photo
+slide 5: reused pixabay photo
 slide 6: app screenshot 0
 slide 6: app screenshot 0 (tr)
 rendered 2026-12-25-2-no-cleanser-backfires en+tr
