@@ -8035,5 +8035,23 @@
   "url": "https://pixabay.com/photos/model-fashion-beauty-white-blue-2498666/",
   "photographer": "5882641",
   "provider": "pixabay"
+ },
+ "px-4573245": {
+  "slideshow": "2026-12-25-1-test-gift-skincare",
+  "slide": 6,
+  "query": "cosmetic products",
+  "src": "https://pixabay.com/get/g9b0d7f7d69a1253f875ab75d18269ca76e0b3c2a9df0543fa1fde2819410a9f27e601eae180a7ff62711edce1fde6867c8c59129e034a6b21123b763c624299b_1280.jpg",
+  "url": "https://pixabay.com/photos/brush-make-up-cosmetic-tools-sol-4573245/",
+  "photographer": "u_i5w01kqm",
+  "provider": "pixabay"
+ },
+ "px-10562193": {
+  "slideshow": "2026-12-25-2-caveman-method-backfires",
+  "slide": 1,
+  "query": "face washing",
+  "src": "https://pixabay.com/get/g955d8ed7b04ef6c89423b88987f3e7e4b527e6fd63daa63139a6ecdfb06f0b3ef68f93c3569f4ab73274098664b7b0cb1a38f7856d7fa31a9ed3fde0efb8f0d1_1280.jpg",
+  "url": "https://pixabay.com/photos/cow-curious-cow-horns-cattle-10562193/",
+  "photographer": "ahmetyuksek",
+  "provider": "pixabay"
  }
 }
