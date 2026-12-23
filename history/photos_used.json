@@ -8053,5 +8053,50 @@
   "url": "https://pixabay.com/photos/cow-curious-cow-horns-cattle-10562193/",
   "photographer": "ahmetyuksek",
   "provider": "pixabay"
+ },
+ "px-19621": {
+  "slideshow": "2026-12-25-2-skip-cleanser-backfires",
+  "slide": 1,
+  "query": "washing face sink",
+  "src": "https://pixabay.com/get/g3d84284035a99edb08cd5deb50d9c22b33258914c52d84c33fe809593970fb03de4948355e17e1252e7ec028980f4193_1280.jpg",
+  "url": "https://pixabay.com/photos/animal-leopard-wildlife-big-cat-19621/",
+  "photographer": "PublicDomainPictures",
+  "provider": "pixabay"
+ },
+ "px-2203100": {
+  "slideshow": "2026-12-25-2-skip-cleanser-backfires",
+  "slide": 2,
+  "query": "woman looking at skin mirror",
+  "src": "https://pixabay.com/get/geed6d0f3cef167ddcd4d4fdd1d92b955f0e7c615689ee8f79635869cb4207f89dd99c487f0f4dc4130f2a07ad254cb296040bb030b3f2dbda273760a90f752d1_1280.jpg",
+  "url": "https://pixabay.com/photos/woman-girl-beauty-charm-emotion-2203100/",
+  "photographer": "Claudio_Scott",
+  "provider": "pixabay"
+ },
+ "px-8949009": {
+  "slideshow": "2026-12-25-2-skip-cleanser-backfires",
+  "slide": 3,
+  "query": "sunscreen bottle",
+  "src": "https://pixabay.com/get/g1e737e2d8fb67b3b53d16c5c795cfacc8d915e7c898448d395dbf27de569b303043c435475729149de464a79c332b32dab1d2387c253a3dad937ca2064c55a58_1280.jpg",
+  "url": "https://pixabay.com/photos/wine-wedding-party-vinery-8949009/",
+  "photographer": "Max_Dormann",
+  "provider": "pixabay"
+ },
+ "px-2583949": {
+  "slideshow": "2026-12-25-2-skip-cleanser-backfires",
+  "slide": 4,
+  "query": "face skin texture closeup",
+  "src": "https://pixabay.com/get/g14a3f0f3b1b608e4baed1ccf95e2f110be20e65cd9220df572f374a65b04ec77baed3b7f73da806eb347fc39b40ed3c54f7885d3c60b731c0ee4fbd28fc436a4_1280.jpg",
+  "url": "https://pixabay.com/photos/black-and-white-people-girl-hair-2583949/",
+  "photographer": "StockSnap",
+  "provider": "pixabay"
+ },
+ "px-1013546": {
+  "slideshow": "2026-12-25-2-skip-cleanser-backfires",
+  "slide": 5,
+  "query": "minimal skincare products",
+  "src": "https://pixabay.com/get/g4b1d846d9a2a9d5dfa4ee5aa773b04d43f4a053357b9e1c2e8ee1cef20d313ea46105a43199192887875ceb940c8f5e921323d2943c8d3e496f7609cc3b135c2_1280.jpg",
+  "url": "https://pixabay.com/photos/person-alone-single-man-male-1013546/",
+  "photographer": "songjayjay",
+  "provider": "pixabay"
  }
 }
