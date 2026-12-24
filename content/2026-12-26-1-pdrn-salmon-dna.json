@@ -1,0 +1,100 @@
+{
+  "id": "2026-12-26-1-pdrn-salmon-dna",
+  "title": "PDRN, the salmon DNA trend",
+  "date": "2026-12-26",
+  "slot": 1,
+  "style": "photo",
+  "hook_formula": "F6",
+  "mentions_app": true,
+  "caption": "PDRN, the so-called salmon sperm ingredient, keeps showing up on 2027 trend lists. Most of the research behind it looks at injections in clinics, and beauty editors point out that creams have far less evidence behind them. Curious is fine, just keep your expectations real. Would you try a skincare product made from salmon DNA? #pdrn #skincaretrends #skincareingredients #skintok #skincaretips",
+  "slides": [
+    {
+      "type": "hook",
+      "text": "The *salmon* ingredient everyone's betting on for 2027",
+      "sub": "#3 is what labels skip",
+      "photo": "skincare serum dropper"
+    },
+    {
+      "type": "point",
+      "num": 1,
+      "title": "It's DNA fragments, *really*",
+      "body": "PDRN (polydeoxyribonucleotide) is made from DNA fragments, usually from *salmon or trout* sperm. Yes, that's the 'salmon sperm' trend.",
+      "photo": "fresh salmon fillet"
+    },
+    {
+      "type": "point",
+      "num": 2,
+      "title": "Most research is on *injections*",
+      "body": "Much of the PDRN research looks at injected treatments done in clinics. A cream sitting on top of skin is a *different* situation.",
+      "photo": "dermatology clinic treatment"
+    },
+    {
+      "type": "point",
+      "num": 3,
+      "title": "Topical evidence is *thinner*",
+      "body": "Beauty editors note topical PDRN has far less evidence behind it than injected PDRN. Treat big label promises with *caution*.",
+      "photo": "cosmetic cream jar"
+    },
+    {
+      "type": "point",
+      "num": 4,
+      "title": "Fish allergy? *Check first*",
+      "body": "It comes from fish, so if you have a fish allergy, read the label and *patch test* first, or skip it.",
+      "photo": "woman applying cream arm"
+    },
+    {
+      "type": "list",
+      "title": "Before you *buy* it",
+      "items": [
+        "Check the *source* on the label",
+        "Patch test for 7–10 days",
+        "Keep your *basics* first",
+        "Judge it in weeks, not days"
+      ],
+      "photo": "skincare products shelf"
+    },
+    {
+      "type": "app",
+      "title": "Curious about PDRN? *Glowtrack* scans your skin first, then tracks if anything *actually changes*.",
+      "screenshot": 0
+    }
+  ],
+  "tr": {
+    "title": "PDRN: somon DNA'sı akımı",
+    "caption": "\"Somon spermi\" diye bilinen PDRN, 2027 trend listelerinde yine üst sıralarda. Arkasındaki araştırmaların çoğu klinikte yapılan enjeksiyonlara bakıyor; güzellik editörleri de kremlerin çok daha az kanıta dayandığını hatırlatıyor. Merak etmek serbest, sadece beklentini gerçekçi tut. Somon DNA'sından yapılmış bir ürünü yüzüne sürer miydin? #ciltbakımı #ciltbakimi #ciltbakımtrendleri #pdrn #skincare",
+    "slides": [
+      {
+        "text": "2027'nin gözdesi: *somondan* gelen içerik",
+        "sub": "3. madde etiketlerde yazmıyor"
+      },
+      {
+        "title": "Gerçekten *DNA parçası*",
+        "body": "PDRN (polideoksiribonükleotid) DNA parçalarından yapılır, genelde *somon ya da alabalık* spermi kaynaklıdır. \"Somon spermi\" akımı bu."
+      },
+      {
+        "title": "Araştırmaların çoğu *enjeksiyon*",
+        "body": "PDRN araştırmalarının büyük kısmı klinikte yapılan enjeksiyonlara bakıyor. Cildin üstüne sürülen krem ise *bambaşka* bir durum."
+      },
+      {
+        "title": "Kremde kanıt *daha az*",
+        "body": "Güzellik editörleri, sürülen PDRN'nin enjekte edilene göre çok daha az kanıta dayandığını yazıyor. Büyük vaatlere *temkinli* yaklaş."
+      },
+      {
+        "title": "Balık alerjin mi var? *Dikkat*",
+        "body": "Balıktan elde edildiği için balık alerjin varsa etiketi oku, önce *yama testi* yap ya da hiç deneme."
+      },
+      {
+        "title": "*Almadan* önce",
+        "items": [
+          "Etikette *kaynağa* bak",
+          "7–10 gün yama testi yap",
+          "Önce *temel* rutinin otursun",
+          "Günlere değil haftalara bak"
+        ]
+      },
+      {
+        "title": "PDRN'yi merak mı ediyorsun? *Işılda* önce cildini tarar, sonra gerçekten bir şey *değişiyor mu* takip eder."
+      }
+    ]
+  }
+}

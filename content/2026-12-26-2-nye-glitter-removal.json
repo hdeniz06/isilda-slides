@@ -1,0 +1,100 @@
+{
+  "id": "2026-12-26-2-nye-glitter-removal",
+  "title": "Glitter makeup removal for NYE",
+  "date": "2026-12-26",
+  "slot": 2,
+  "style": "photo",
+  "hook_formula": "F8",
+  "mentions_app": true,
+  "caption": "New Year's Eve glitter looks amazing until 2 a.m., when you're tired and it won't come off. Scrubbing and wiping harder mostly just irritates your skin. Melting it off with an oil or balm first, then a gentle cleanse, is a lot kinder. Are you going full glitter this New Year's Eve? #newyearseve #glittermakeup #makeupremoval #skincaretips #skintok",
+  "slides": [
+    {
+      "type": "hook",
+      "text": "Wearing *glitter* on New Year's Eve? Save this",
+      "sub": "step 2 saves your skin",
+      "photo": "glitter makeup eyes"
+    },
+    {
+      "type": "point",
+      "num": 1,
+      "title": "Plan the *removal* first",
+      "body": "Glitter is the hardest thing to get off at 2 a.m. Set out an *oil cleanser* or balm before you leave.",
+      "photo": "party makeup woman"
+    },
+    {
+      "type": "point",
+      "num": 2,
+      "title": "Melt it, *don't scrub*",
+      "body": "Massage an oil or balm onto dry skin and give it time to *loosen* everything, instead of pressing harder.",
+      "photo": "woman massaging face"
+    },
+    {
+      "type": "point",
+      "num": 3,
+      "title": "Eyes need a *separate* step",
+      "body": "Hold a cotton pad soaked in eye makeup remover on your lids for a few seconds, then *wipe gently* outward.",
+      "photo": "cotton pad eye makeup"
+    },
+    {
+      "type": "point",
+      "num": 4,
+      "title": "Then a *gentle* second cleanse",
+      "body": "Follow with a mild cleanser to rinse off oil and leftover sparkle. Wipes alone tend to just *smear* it around.",
+      "photo": "woman washing face"
+    },
+    {
+      "type": "list",
+      "title": "Before *bed*",
+      "items": [
+        "Pat dry, *don't rub*",
+        "Moisturizer on slightly damp skin",
+        "Skip *acids and retinol* tonight",
+        "Leftover sparkle? Try again tomorrow"
+      ],
+      "photo": "woman applying moisturizer night"
+    },
+    {
+      "type": "app",
+      "title": "Party's over? *Glowtrack* scans your skin on January 1 and gives you a *fresh* skin score.",
+      "screenshot": 0
+    }
+  ],
+  "tr": {
+    "title": "Yılbaşı simli makyajı nasıl çıkar",
+    "caption": "Yılbaşı gecesi simli makyaj harika görünür, ta ki gece 2'de yorgunken bir türlü çıkmayana kadar. Daha sert ovmak ya da mendille tekrar tekrar silmek çoğu zaman cildi tahriş eder. Önce yağ ya da balmla eritip sonra nazikçe yıkamak çok daha yumuşak bir yol. Bu yılbaşı sen de simli makyaj yapacak mısın? #ciltbakımı #ciltbakimi #yılbaşımakyajı #makyajtemizleme #skincare",
+    "slides": [
+      {
+        "text": "Yılbaşında *simli* makyaj mı? Bunu kaydet",
+        "sub": "2. adım cildini kurtarır"
+      },
+      {
+        "title": "Önce *temizliği* planla",
+        "body": "Gece 2'de en zor çıkan şey simdir. Çıkmadan önce *temizleme yağını* ya da balmını lavabonun yanına koy."
+      },
+      {
+        "title": "Erit, *ovma*",
+        "body": "Yağı ya da balmı kuru cilde masajla yay, daha sert bastırmak yerine her şeyi *çözmesi* için zaman tanı."
+      },
+      {
+        "title": "Gözlere *ayrı* bir adım",
+        "body": "Göz makyajı temizleyicisine batırdığın pamuğu birkaç saniye göz kapağında beklet, sonra dışa doğru *nazikçe* sil."
+      },
+      {
+        "title": "Sonra *nazik* ikinci temizlik",
+        "body": "Yağı ve kalan simleri yumuşak bir temizleyiciyle durula. Tek başına mendil çoğu zaman simi sadece *etrafa yayar*."
+      },
+      {
+        "title": "Yatmadan *önce*",
+        "items": [
+          "*Ovmadan*, hafifçe bastırarak kurula",
+          "Hafif nemli cilde nemlendirici",
+          "Bu gece *asit ve retinol* yok",
+          "Sim kaldıysa yarın tekrar dene"
+        ]
+      },
+      {
+        "title": "Parti bitti mi? *Işılda* 1 Ocak'ta cildini tarar ve sana *yepyeni* bir cilt skoru verir."
+      }
+    ]
+  }
+}
