@@ -1,8 +1,18 @@
-slide 1: pixabay px-5365495 (woman skincare routine)
-slide 2: pixabay px-5384878 (woman looking at skin mirror)
-slide 3: pixabay px-4851545 (sunscreen cream)
-slide 4: reused pixabay photo
-slide 5: reused pixabay photo
-slide 6: app screenshot 0
-slide 6: app screenshot 0 (tr)
-rendered 2026-12-25-2-no-cleanser-backfires en+tr
+slide 1: pixabay px-5358401 (skincare serum dropper)
+slide 2: pixabay px-387592 (fresh salmon fillet)
+slide 3: pixabay px-5382026 (dermatology clinic treatment)
+slide 4: pixabay px-450963 (cosmetic cream jar)
+slide 5: pixabay px-7740680 (woman applying cream arm)
+slide 6: no photo for 'skincare products shelf', rendering without
+slide 7: app screenshot 0
+slide 7: app screenshot 0 (tr)
+rendered 2026-12-26-1-pdrn-salmon-dna en+tr
+slide 1: pixabay px-10566978 (glitter makeup eyes)
+slide 2: pixabay px-10318928 (party makeup woman)
+slide 3: no photo for 'woman massaging face', rendering without
+slide 4: pixabay px-9810057 (cotton pad eye makeup)
+slide 5: no photo for 'woman washing face', rendering without
+slide 6: pixabay px-6540891 (woman applying moisturizer night)
+slide 7: app screenshot 0
+slide 7: app screenshot 0 (tr)
+rendered 2026-12-26-2-nye-glitter-removal en+tr
