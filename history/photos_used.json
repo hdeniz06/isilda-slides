@@ -8224,5 +8224,32 @@
   "url": "https://pixabay.com/photos/woman-model-portrait-pose-style-6540891/",
   "photographer": "Long_Phung",
   "provider": "pixabay"
+ },
+ "px-3405742": {
+  "slideshow": "2026-12-26-1-pdrn-salmon-dna",
+  "slide": 6,
+  "query": "skincare products",
+  "src": "https://pixabay.com/get/gdb67f11ec0c0d6b8e9812ced647243a4ad8e61ece5c6cbfd8aab6f902c9adbd26e69331af54d4fa2a418394d4086cb4e46d1d8bf32d765fe5f272119cbc9944f_1280.jpg",
+  "url": "https://pixabay.com/photos/bronzing-brush-brush-bronze-brushed-3405742/",
+  "photographer": "monicore",
+  "provider": "pixabay"
+ },
+ "px-8990565": {
+  "slideshow": "2026-12-26-2-nye-glitter-removal",
+  "slide": 3,
+  "query": "woman face care",
+  "src": "https://pixabay.com/get/g8915ac515ded0b3d76d8650c131bcbe613ba69529933a2e825a4609042375513207c8e5a12684b39d532353afb64665f6afb7d1ff6bc74b2e97bf30970805884_1280.jpg",
+  "url": "https://pixabay.com/photos/model-vietnam-portrait-face-8990565/",
+  "photographer": "chaudoanphoto",
+  "provider": "pixabay"
+ },
+ "px-10610015": {
+  "slideshow": "2026-12-26-2-nye-glitter-removal",
+  "slide": 5,
+  "query": "face washing water",
+  "src": "https://pixabay.com/get/ge00008df5365193c51768bb5aa35fa291f0b8602b0fb02c72193329c4987d1e2ae109843a591106b1be7fe4838da3938aac9b3f48a9e47adc2c2ef371d2f3cfb_1280.png",
+  "url": "https://pixabay.com/photos/macaque-thermal-water-animal-nature-10610015/",
+  "photographer": "HeckiMG",
+  "provider": "pixabay"
  }
 }
