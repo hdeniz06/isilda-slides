@@ -1,18 +1,18 @@
-slide 1: reused pixabay photo
-slide 2: reused pixabay photo
-slide 3: reused pixabay photo
-slide 4: reused pixabay photo
-slide 5: reused pixabay photo
-slide 6: pixabay px-3405742 (skincare products)
+slide 1: pixabay px-5171510 (face cream jar)
+slide 2: no photo for 'woman applying face cream', rendering without
+slide 3: pixabay px-1445835 (moisturizer texture)
+slide 4: pixabay px-6197739 (reading product label)
+slide 5: pixabay px-7679160 (skincare bottles shelf)
+slide 6: pixabay px-3223320 (night skincare routine)
 slide 7: app screenshot 0
 slide 7: app screenshot 0 (tr)
-rendered 2026-12-26-1-pdrn-salmon-dna en+tr
-slide 1: reused pixabay photo
-slide 2: reused pixabay photo
-slide 3: pixabay px-8990565 (woman face care)
-slide 4: reused pixabay photo
-slide 5: pixabay px-10610015 (face washing water)
-slide 6: reused pixabay photo
+rendered 2026-12-27-1-collagen-cream-myth en+tr
+slide 1: pixabay px-593133 (woman scrolling phone)
+slide 2: pixabay px-5573666 (skincare product bottle)
+slide 3: pixabay px-5441200 (serum dropper)
+slide 4: pixabay px-2406963 (woman looking mirror)
+slide 5: pixabay px-3799223 (many cosmetics table)
+slide 6: pixabay px-4631194 (skincare shopping)
 slide 7: app screenshot 0
 slide 7: app screenshot 0 (tr)
-rendered 2026-12-26-2-nye-glitter-removal en+tr
+rendered 2026-12-27-2-stop-buying-viral en+tr
