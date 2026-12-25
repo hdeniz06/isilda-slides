@@ -1,0 +1,100 @@
+{
+  "id": "2026-12-27-1-collagen-cream-myth",
+  "title": "Collagen cream, myth check",
+  "date": "2026-12-27",
+  "slot": 1,
+  "style": "photo",
+  "hook_formula": "F5",
+  "mentions_app": true,
+  "caption": "Collagen creams sound like they put collagen back into your skin, but collagen molecules are too big to reach the deeper layers. They can still make skin feel soft and hydrated, which is nice, just not the same thing. Retinoids, vitamin C and daily SPF have stronger evidence. Did you buy a collagen cream thinking it rebuilt collagen? #collagen #skincaremyths #skincaretips #skintok #retinol",
+  "slides": [
+    {
+      "type": "hook",
+      "text": "Your collagen cream isn't adding *collagen*",
+      "sub": "slide 5 has what does",
+      "photo": "face cream jar"
+    },
+    {
+      "type": "point",
+      "num": 1,
+      "title": "Collagen is a *big* molecule",
+      "body": "Collagen molecules are too large to sink into the deeper layers of skin, so in a cream they mostly stay on the *surface*.",
+      "photo": "woman applying face cream"
+    },
+    {
+      "type": "point",
+      "num": 2,
+      "title": "It still *hydrates*",
+      "body": "On the surface, collagen holds water, so skin can feel softer and look plumper for a while. That's *moisture*, not new collagen.",
+      "photo": "moisturizer texture"
+    },
+    {
+      "type": "point",
+      "num": 3,
+      "title": "Labels can *blur* this",
+      "body": "\"Contains collagen\" and \"supports collagen\" aren't the same claim. Read what the product says it *does*, not just its name.",
+      "photo": "reading product label"
+    },
+    {
+      "type": "list",
+      "title": "What has *stronger* evidence",
+      "items": [
+        "*Retinoids* at night, slowly",
+        "*Vitamin C* in the morning",
+        "*SPF* daily, even in winter",
+        "Patience: months, not days"
+      ],
+      "photo": "skincare bottles shelf"
+    },
+    {
+      "type": "point",
+      "num": 4,
+      "title": "Start retinoids *slowly*",
+      "body": "Early dryness or flaking is common. Start two or three nights a week and build up as your skin *adjusts*.",
+      "photo": "night skincare routine"
+    },
+    {
+      "type": "app",
+      "title": "Collagen cream or retinoid? *Glowtrack* scans your skin and builds a routine around what it *needs*.",
+      "screenshot": 0
+    }
+  ],
+  "tr": {
+    "title": "Kolajen kremi: mit mi?",
+    "caption": "Kolajen kremleri cildine kolajen geri koyuyormuş gibi görünüyor, ama kolajen molekülleri cildin derin katmanlarına inemeyecek kadar büyük. Yine de cildi yumuşak ve nemli hissettirebilir; bu güzel ama aynı şey değil. Retinoid, C vitamini ve her gün SPF'nin kanıtı çok daha güçlü. Sen de kolajen kremi kolajen yapar diye mi aldın? #ciltbakımı #ciltbakimi #kolajen #ciltbakımmitleri #skincare",
+    "slides": [
+      {
+        "text": "Kolajen kremin cildine *kolajen* eklemiyor",
+        "sub": "İşe yarayanlar 5. slaytta"
+      },
+      {
+        "title": "Kolajen *iri* bir molekül",
+        "body": "Kolajen molekülleri cildin derin katmanlarına inemeyecek kadar büyük; kremin içinde çoğunlukla *yüzeyde* kalır."
+      },
+      {
+        "title": "Ama *nem* veriyor",
+        "body": "Yüzeyde su tutar, cilt bir süre daha yumuşak ve dolgun görünebilir. Bu *nem*, yeni kolajen değil."
+      },
+      {
+        "title": "Etiketlere *dikkat*",
+        "body": "\"Kolajen içerir\" ile \"kolajeni destekler\" aynı şey değil. Ürünün adına değil, ne yaptığını söylediğine *bak*."
+      },
+      {
+        "title": "Kanıtı *daha güçlü* olanlar",
+        "items": [
+          "Gece, yavaş yavaş *retinoid*",
+          "Sabah *C vitamini*",
+          "Her gün *SPF*, kışın bile",
+          "Sabır: günler değil aylar"
+        ]
+      },
+      {
+        "title": "Retinoide *yavaş* başla",
+        "body": "İlk haftalarda kuruluk ya da soyulma sık görülür. Haftada iki üç geceyle başla, cildin *alıştıkça* artır."
+      },
+      {
+        "title": "Kolajen kremi mi, retinoid mi? *Işılda* cildini tarar ve rutinini cildinin *ihtiyacına* göre kurar."
+      }
+    ]
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "id": "2026-12-27-2-stop-buying-viral",
+  "title": "Before you buy the viral one",
+  "date": "2026-12-27",
+  "slot": 2,
+  "style": "photo",
+  "hook_formula": "F3",
+  "mentions_app": true,
+  "caption": "New year, new viral products all over your feed. Going viral isn't the same as having evidence, and more products don't automatically mean better skin. Ask these four questions before you check out, and patch test anything new. What's the last viral skincare product you regret buying? #skincaretips #skintok #viralskincare #skincareroutine #newyearskincare",
+  "slides": [
+    {
+      "type": "hook",
+      "text": "Stop buying skincare just because it's *viral*",
+      "sub": "4 questions to ask first",
+      "photo": "woman scrolling phone"
+    },
+    {
+      "type": "point",
+      "num": 1,
+      "title": "What does it *claim*?",
+      "body": "Boil the hype down to one sentence: hydrates, exfoliates, protects? If you can't say what it does, you can't tell if it *works*.",
+      "photo": "skincare product bottle"
+    },
+    {
+      "type": "point",
+      "num": 2,
+      "title": "Is the ingredient *studied*?",
+      "body": "Going viral and having evidence aren't the same. Look for well-known ingredients, not just a *new name* and dramatic before-afters.",
+      "photo": "serum dropper"
+    },
+    {
+      "type": "point",
+      "num": 3,
+      "title": "Does it fit *your* skin?",
+      "body": "A product made for oily skin can feel harsh on dry skin. Check it matches your skin type, not the *creator's*.",
+      "photo": "woman looking mirror"
+    },
+    {
+      "type": "point",
+      "num": 4,
+      "title": "Does it *replace* something?",
+      "body": "If it only adds another layer, think twice. More products don't mean better results, and stacking actives can *irritate*.",
+      "photo": "many cosmetics table"
+    },
+    {
+      "type": "list",
+      "title": "If you still *buy* it",
+      "items": [
+        "Patch test for *7–10 days*",
+        "Add *one* new product at a time",
+        "Keep cleanser, moisturizer, *SPF*",
+        "Judge it after a few *weeks*"
+      ],
+      "photo": "skincare shopping"
+    },
+    {
+      "type": "app",
+      "title": "Fewer impulse buys? I built *Glowtrack* to scan your skin and build *your* routine.",
+      "screenshot": 0
+    }
+  ],
+  "tr": {
+    "title": "Viral ürünü almadan önce",
+    "caption": "Yeni yıl geldi, akış yine viral ürünlerle dolu. Viral olmak kanıtı olmak demek değil, daha çok ürün de otomatik olarak daha iyi cilt demek değil. Sepeti onaylamadan önce bu dört soruyu sor, yeni aldığın her şeye yama testi yap. En son hangi viral ürünü aldığına pişman oldun? #ciltbakımı #ciltbakimi #ciltbakımrutini #viralürünler #skincare",
+    "slides": [
+      {
+        "text": "Sırf *viral* oldu diye ürün almayı bırak",
+        "sub": "Önce şu 4 soruyu sor"
+      },
+      {
+        "title": "Ne *vaat* ediyor?",
+        "body": "Abartıyı at, tek cümleye indir: nemlendiriyor mu, arındırıyor mu, koruyor mu? Ne yaptığını bilmezsen işe *yarıyor mu* da bilemezsin."
+      },
+      {
+        "title": "İçeriği *araştırılmış* mı?",
+        "body": "Viral olmak ile kanıtı olmak aynı şey değil. Yeni bir isme ve şaşırtıcı önce-sonra videolarına değil, *bilinen* içeriklere bak."
+      },
+      {
+        "title": "*Senin* cildine uygun mu?",
+        "body": "Yağlı cilt için yapılmış bir ürün kuru cildi zorlayabilir. Videodakinin değil, *kendi* cilt tipinin ürünü mü, ona bak."
+      },
+      {
+        "title": "Bir şeyin *yerine* mi geçiyor?",
+        "body": "Sadece yeni bir katman ekliyorsa iki kez düşün. Daha çok ürün daha iyi sonuç demek değil, aktifleri üst üste koymak *tahriş* edebilir."
+      },
+      {
+        "title": "Yine de *alırsan*",
+        "items": [
+          "*7–10 gün* yama testi yap",
+          "Her seferinde *tek* yeni ürün",
+          "Temizleyici, nemlendirici, *SPF* kalsın",
+          "Birkaç *hafta* sonra karar ver"
+        ]
+      },
+      {
+        "title": "Bu yıl daha az boşa alışveriş? *Işılda*'yı cildini tarayıp *sana özel* rutin kursun diye geliştirdim."
+      }
+    ]
+  }
+}
