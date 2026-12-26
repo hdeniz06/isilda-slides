@@ -1,9 +1,18 @@
-slide 1: reused pixabay photo
-slide 2: pixabay px-3323529 (face cream)
-slide 3: reused pixabay photo
-slide 4: reused pixabay photo
-slide 5: reused pixabay photo
-slide 6: reused pixabay photo
+slide 1: no photo for 'skincare serum bottles', rendering without
+slide 2: no photo for 'woman applying lotion face', rendering without
+slide 3: pixabay px-4211341 (woman touching cheek)
+slide 4: pixabay px-717506 (dry skin texture)
+slide 5: pixabay px-788813 (woman face closeup)
+slide 6: pixabay px-4253032 (cosmetic bottles bathroom)
 slide 7: app screenshot 0
 slide 7: app screenshot 0 (tr)
-rendered 2026-12-27-1-collagen-cream-myth en+tr
+rendered 2026-12-28-1-too-many-actives-if en+tr
+slide 1: pixabay px-8539115 (washing face sink)
+slide 2: no photo for 'woman washing face water', rendering without
+slide 3: pixabay px-9918 (folded white towels)
+slide 4: pixabay px-2992610 (bathroom towel hanging)
+slide 5: pixabay px-2894865 (spa towel)
+slide 6: pixabay px-2597312 (water splash face)
+slide 7: app screenshot 0
+slide 7: app screenshot 0 (tr)
+rendered 2026-12-28-2-washcloth-vs-fingertips en+tr
