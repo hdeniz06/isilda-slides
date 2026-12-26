@@ -8440,5 +8440,32 @@
   "url": "https://pixabay.com/photos/water-person-plunge-face-model-2597312/",
   "photographer": "ArtTower",
   "provider": "pixabay"
+ },
+ "px-8551487": {
+  "slideshow": "2026-12-28-1-too-many-actives-if",
+  "slide": 1,
+  "query": "cosmetics",
+  "src": "https://pixabay.com/get/g0d8f82938fc6cf2067b72cbbfdc5b6eac08ee15659df4d6afeb270e362fa68fb18e6edf8ed9ffdb6b84dd9c59bb6210271590af0c3920def68e081c7fb5e0647_1280.jpg",
+  "url": "https://pixabay.com/photos/fashion-woman-pose-girl-female-8551487/",
+  "photographer": "Krazikofi",
+  "provider": "pixabay"
+ },
+ "px-3688219": {
+  "slideshow": "2026-12-28-1-too-many-actives-if",
+  "slide": 2,
+  "query": "woman skincare",
+  "src": "https://pixabay.com/get/gfefce8351ce6f6d469548c56cfbf6e37ada80eb099cbf5b676d06ed564b57755aa3e7a81b3edaf18ee2a460747402812c5d306159fd140032c5786f5d3503d74_1280.jpg",
+  "url": "https://pixabay.com/photos/woman-young-lying-paint-brush-3688219/",
+  "photographer": "guvo59",
+  "provider": "pixabay"
+ },
+ "px-2583943": {
+  "slideshow": "2026-12-28-2-washcloth-vs-fingertips",
+  "slide": 2,
+  "query": "face wash",
+  "src": "https://pixabay.com/get/gc600e8d9cf15f5d09d8dc709c674523f9a5d27ef36113ca2101458bd50f1bf8ab20703e8c3b87d1a9a87a28f43cf3ef9bc0b7748737ccb0dd0f44f512f254de4_1280.jpg",
+  "url": "https://pixabay.com/photos/love-romance-together-monochrome-2583943/",
+  "photographer": "StockSnap",
+  "provider": "pixabay"
  }
 }
