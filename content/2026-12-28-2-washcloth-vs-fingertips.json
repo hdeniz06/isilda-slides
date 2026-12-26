@@ -1,0 +1,100 @@
+{
+  "id": "2026-12-28-2-washcloth-vs-fingertips",
+  "title": "Washcloth vs fingertips",
+  "date": "2026-12-28",
+  "slot": 2,
+  "style": "photo",
+  "hook_formula": "F7",
+  "mentions_app": true,
+  "caption": "A washcloth feels like a deeper clean, but the American Academy of Dermatology suggests washing your face with your fingertips, since cloths and mesh sponges can irritate skin. In winter, that extra friction adds up fast. There's still one moment where a soft cloth helps. Are you team washcloth or team fingertips? #facewash #skincaretips #winterskincare #skintok #cleansing",
+  "slides": [
+    {
+      "type": "hook",
+      "text": "Washcloth or fingertips: which is *gentler*?",
+      "sub": "plus the one time a cloth helps",
+      "photo": "washing face sink"
+    },
+    {
+      "type": "point",
+      "num": 1,
+      "title": "Fingertips *win* for daily washing",
+      "body": "The American Academy of Dermatology suggests your fingertips. It says washcloths and mesh sponges can *irritate* your skin.",
+      "photo": "woman washing face water"
+    },
+    {
+      "type": "point",
+      "num": 2,
+      "title": "A cloth adds *friction*",
+      "body": "Rubbing with a textured cloth is a mini scrub. Do it every day on top of acids, and winter skin can feel *raw*.",
+      "photo": "folded white towels"
+    },
+    {
+      "type": "point",
+      "num": 3,
+      "title": "Wet cloths stay *damp*",
+      "body": "A washcloth left on a hook stays damp for hours. Reusing it means wiping old residue back onto a *clean* face.",
+      "photo": "bathroom towel hanging"
+    },
+    {
+      "type": "point",
+      "num": 4,
+      "title": "When a cloth *makes sense*",
+      "body": "After a cleansing balm, a soft, clean cloth can help lift it off. Press and hold, don't scrub, and use a *fresh* one.",
+      "photo": "spa towel"
+    },
+    {
+      "type": "list",
+      "title": "Fingertip wash, done *right*",
+      "items": [
+        "*Lukewarm* water, not hot",
+        "Massage gently, don't scrub",
+        "Rinse your hairline and jaw too",
+        "*Pat* dry with a soft towel"
+      ],
+      "photo": "water splash face"
+    },
+    {
+      "type": "app",
+      "title": "Fingertips, lukewarm water, done. *Glowtrack* scans your skin and builds the rest of your *routine*.",
+      "screenshot": 0
+    }
+  ],
+  "tr": {
+    "title": "Havlu bez mi parmak ucu mu?",
+    "caption": "Havlu bezle yıkamak daha derin temizlik gibi hissettirir, ama Amerikan Dermatoloji Akademisi yüzü parmak uçlarıyla yıkamayı öneriyor; bez ve file süngerler cildi tahriş edebilir. Kışın bu ekstra sürtünme çabuk birikir. Yine de yumuşak bir bezin işe yaradığı bir an var. Sen bezci misin, parmak ucu mu? #ciltbakımı #ciltbakimi #yüztemizliği #kışciltbakımı #skincare",
+    "slides": [
+      {
+        "text": "Havlu bez mi parmak ucu mu: hangisi *daha nazik*?",
+        "sub": "bir de bezin işe yaradığı o an"
+      },
+      {
+        "title": "Her gün için *parmak ucu*",
+        "body": "Amerikan Dermatoloji Akademisi parmak uçlarını öneriyor. Havlu bez ve file süngerin cildi *tahriş* edebileceğini söylüyor."
+      },
+      {
+        "title": "Bez *sürtünme* demek",
+        "body": "Dokulu bir bezle ovmak küçük bir peeling gibidir. Asitlerin üstüne her gün yaparsan kışın cildin *yara gibi* hissedebilir."
+      },
+      {
+        "title": "Islak bez *kurumuyor*",
+        "body": "Askıda bırakılan bez saatlerce nemli kalır. Tekrar kullanınca dünkü kalıntıyı *temiz* yüzüne geri sürmüş olursun."
+      },
+      {
+        "title": "Bez ne zaman *işe yarar*?",
+        "body": "Temizleme balmından sonra yumuşak, temiz bir bez onu almaya yardım eder. Bastır ve beklet, ovma; her seferinde *temiz* bez kullan."
+      },
+      {
+        "title": "Parmak ucuyla, *doğru* yıkama",
+        "items": [
+          "*Ilık* su, sıcak değil",
+          "Nazikçe masaj yap, ovma",
+          "Saç dibini ve çeneni de durula",
+          "Yumuşak havluyla *tamponla*"
+        ]
+      },
+      {
+        "title": "Parmak ucu, ılık su, bitti. *Işılda* cildini tarar ve rutininin *gerisini* kurar."
+      }
+    ]
+  }
+}

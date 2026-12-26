@@ -1,0 +1,100 @@
+{
+  "id": "2026-12-28-1-too-many-actives-if",
+  "title": "Too many actives? 4 signs",
+  "date": "2026-12-28",
+  "slot": 1,
+  "style": "photo",
+  "hook_formula": "F4",
+  "mentions_app": true,
+  "caption": "Copying a viral routine often means stacking acids, retinoids and vitamin C all at once. In one study presented at EADV 2026, 63% of people whose skin got worse after social media products were using more than three actives. Your skin usually tells you when it's too much. Which of these signs have you noticed? #skincaretips #skinbarrier #overexfoliation #skintok #skincareroutine",
+  "slides": [
+    {
+      "type": "hook",
+      "text": "Your routine has *too many actives* if…",
+      "sub": "#4 is the one people miss",
+      "photo": "skincare serum bottles"
+    },
+    {
+      "type": "point",
+      "num": 1,
+      "title": "Your moisturizer *stings* now",
+      "body": "If a plain moisturizer suddenly burns or stings, your skin may be overwhelmed by everything you layered *before* it.",
+      "photo": "woman applying lotion face"
+    },
+    {
+      "type": "point",
+      "num": 2,
+      "title": "Your skin feels *tight* all day",
+      "body": "Tightness that lasts for hours after washing, even with moisturizer, often means more acid or retinoid than your skin can *handle*.",
+      "photo": "woman touching cheek"
+    },
+    {
+      "type": "point",
+      "num": 3,
+      "title": "Flaking shows up in *new* spots",
+      "body": "Flakes around your nose, mouth or chin after adding a product usually point to irritation, not a need to exfoliate *more*.",
+      "photo": "dry skin texture"
+    },
+    {
+      "type": "point",
+      "num": 4,
+      "title": "Shiny, but not in a *good* way",
+      "body": "A tight, waxy, overly smooth shine can mean you've been exfoliating too much. It isn't the same as a healthy *glow*.",
+      "photo": "woman face closeup"
+    },
+    {
+      "type": "list",
+      "title": "Do this *instead*",
+      "items": [
+        "Pause acids and retinoids for a bit",
+        "Keep cleanser, moisturizer and *SPF*",
+        "Add back *one* active at a time",
+        "Still burning or rashy? See a dermatologist"
+      ],
+      "photo": "cosmetic bottles bathroom"
+    },
+    {
+      "type": "app",
+      "title": "Down to one active? *Glowtrack* scans your skin weekly and shows if your *skin score* climbs.",
+      "screenshot": 0
+    }
+  ],
+  "tr": {
+    "title": "Fazla aktif mi? 4 işaret",
+    "caption": "Viral bir rutini kopyalamak çoğu zaman asit, retinoid ve C vitaminini aynı anda üst üste sürmek demek. EADV 2026'da sunulan bir çalışmada, sosyal medyada önerilen ürünlerden sonra cildi kötüleşenlerin %63'ü üçten fazla aktif kullanıyordu. Cildin genelde fazla geldiğini söyler. Sen bu işaretlerden hangisini fark ettin? #ciltbakımı #ciltbakimi #ciltbariyeri #skincare #skintok",
+    "slides": [
+      {
+        "text": "Rutininde *fazla aktif* var, eğer…",
+        "sub": "4. işareti çoğu kişi kaçırıyor"
+      },
+      {
+        "title": "Nemlendiricin artık *yakıyor*",
+        "body": "Sade bir nemlendirici birden yakıyor ya da batıyorsa, cildin ondan *önce* sürdüğün her şeyden bunalmış olabilir."
+      },
+      {
+        "title": "Cildin gün boyu *gergin*",
+        "body": "Yıkadıktan saatler sonra bile, nemlendiriciye rağmen süren gerginlik genelde cildinin kaldırabileceğinden *fazla* asit ya da retinoid demek."
+      },
+      {
+        "title": "*Yeni* yerlerde pullanma",
+        "body": "Yeni bir ürünün ardından burun, ağız ya da çene çevresinde pullanma başladıysa bu genelde tahriştir; *daha çok* peeling ihtiyacı değil."
+      },
+      {
+        "title": "Parlak ama *iyi* anlamda değil",
+        "body": "Gergin, mumsu, aşırı pürüzsüz bir parlaklık fazla peeling yaptığını gösterebilir. Sağlıklı bir *ışıltı* ile aynı şey değil."
+      },
+      {
+        "title": "Bunun *yerine* şunu yap",
+        "items": [
+          "Asit ve retinoide bir süre ara ver",
+          "Temizleyici, nemlendirici ve *SPF* kalsın",
+          "Aktifleri *tek tek* geri ekle",
+          "Yanma ya da kızarıklık sürüyorsa dermatoloğa git"
+        ]
+      },
+      {
+        "title": "Tek aktife mi indin? *Işılda* cildini her hafta tarar, *cilt skorunun* yükselip yükselmediğini gösterir."
+      }
+    ]
+  }
+}
