@@ -1,0 +1,80 @@
+{
+  "id": "2026-12-29-2-january-1-skin",
+  "title": "What your skin needs on January 1",
+  "date": "2026-12-29",
+  "slot": 2,
+  "style": "photo",
+  "hook_formula": "F2",
+  "mentions_app": true,
+  "caption": "New Year's Eve usually means makeup, a late night and maybe a few drinks, and your skin can look dull and dry the next morning. You don't need a big rescue routine, just a few gentle basics. Save this for the morning after. What's your New Year's Day routine: full skincare or straight back to bed? #newyearsday #skincaretips #skincareroutine #skintok #nye",
+  "slides": [
+    {
+      "type": "hook",
+      "text": "4 things your skin needs on *January 1*",
+      "sub": "#3 is the one people skip",
+      "photo": "new year party"
+    },
+    {
+      "type": "point",
+      "num": 1,
+      "title": "Clean skin before *bed*",
+      "body": "However late it gets, take off makeup and sunscreen. Sleeping in them can leave skin looking dull and congested by *morning*.",
+      "photo": "removing makeup"
+    },
+    {
+      "type": "point",
+      "num": 2,
+      "title": "Water inside, *moisturizer* outside",
+      "body": "Alcohol and late nights can leave skin dehydrated. Drink water, but also apply moisturizer to slightly *damp* skin.",
+      "photo": "glass of water"
+    },
+    {
+      "type": "point",
+      "num": 3,
+      "title": "Skip the *strong actives*",
+      "body": "A dry, stressed barrier doesn't need acids or retinoids the morning after. Gentle cleanser and cream for a *day or two*.",
+      "photo": "face cream jar"
+    },
+    {
+      "type": "point",
+      "num": 4,
+      "title": "SPF, even on a *lazy* day",
+      "body": "Heading out for a walk or brunch? Sunscreen still goes on. Clear winter skies still bring *UV*.",
+      "photo": "sunscreen"
+    },
+    {
+      "type": "app",
+      "title": "Long night? *Glowtrack* scans your skin and builds an *easy* routine for the *days after*.",
+      "screenshot": 0
+    }
+  ],
+  "tr": {
+    "title": "1 Ocak sabahı cildin",
+    "caption": "Yılbaşı gecesi genelde makyaj, geç saatler ve belki birkaç kadeh demek; ertesi sabah cilt mat ve kuru görünebiliyor. Büyük bir kurtarma rutinine gerek yok, birkaç nazik temel adım yeterli. Ertesi sabah için kaydet. Senin 1 Ocak rutinin ne: tam bakım mı, direkt yatağa geri dönmek mi? #ciltbakımı #ciltbakimi #yılbaşı #skincare #skintok",
+    "slides": [
+      {
+        "text": "Cildinin *1 Ocak* sabahı istediği 4 şey",
+        "sub": "3. maddeyi herkes atlıyor"
+      },
+      {
+        "title": "Yatmadan önce *temizle*",
+        "body": "Saat kaç olursa olsun makyajını ve güneş kremini çıkar. Onlarla uyumak sabah cildini mat ve *tıkanmış* gösterebilir."
+      },
+      {
+        "title": "İçeriden su, dışarıdan *nemlendirici*",
+        "body": "Alkol ve uykusuzluk cildi susuz bırakabilir. Su iç ama nemlendiricini de hafif *nemli* cilde sürmeyi unutma."
+      },
+      {
+        "title": "Güçlü *aktiflere* ara ver",
+        "body": "Kurumuş, yorgun bir bariyerin ertesi sabah asite ya da retinoide ihtiyacı yok. *Bir iki gün* nazik temizleyici ve krem yeter."
+      },
+      {
+        "title": "Tembel günde bile *SPF*",
+        "body": "Yürüyüşe ya da kahvaltıya mı çıkıyorsun? Güneş kremi yine sürülür. Açık kış gökyüzü de *UV* getirir."
+      },
+      {
+        "title": "Uzun bir gece mi? *Işılda* cildini tarar, sonraki *günler* için kolay bir rutin hazırlar."
+      }
+    ]
+  }
+}

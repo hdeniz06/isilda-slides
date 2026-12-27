@@ -1,0 +1,100 @@
+{
+  "id": "2026-12-29-1-itchy-winter-skin",
+  "title": "Itchy winter skin, save this",
+  "date": "2026-12-29",
+  "slot": 1,
+  "style": "photo",
+  "hook_formula": "F8",
+  "mentions_app": true,
+  "caption": "Dry indoor heat, cold air and long hot showers add up, and for a lot of people winter means itchy, tight skin on the arms, legs and back. Small shower habits make a real difference. Which one are you guilty of: the long hot shower or the scrubbing mitt? #winterskincare #dryskin #itchyskin #skincaretips #skintok",
+  "slides": [
+    {
+      "type": "hook",
+      "text": "If your skin *itches* every winter, save this",
+      "sub": "#2 is a habit you probably love",
+      "photo": "woman winter sweater"
+    },
+    {
+      "type": "point",
+      "num": 1,
+      "title": "Keep showers *short* and lukewarm",
+      "body": "Aim for about 5 to 10 minutes in lukewarm water. Long, hot showers pull oils from skin that's already *dry*.",
+      "photo": "shower water"
+    },
+    {
+      "type": "point",
+      "num": 2,
+      "title": "Put down the *scrubbing mitt*",
+      "body": "Rough loofahs and exfoliating mitts rub already dry winter skin. Your hands and a gentle body wash are *enough* for now.",
+      "photo": "bath sponge"
+    },
+    {
+      "type": "point",
+      "num": 3,
+      "title": "Moisturize while skin is *damp*",
+      "body": "Pat dry, then apply a fragrance-free cream within a few minutes of your shower, so it helps hold that water *in*.",
+      "photo": "body lotion"
+    },
+    {
+      "type": "point",
+      "num": 4,
+      "title": "Pick *fragrance-free* washes",
+      "body": "Scented body washes and lotions can bother itchy, touchy winter skin. Check the label for *fragrance-free* on both.",
+      "photo": "lotion bottle"
+    },
+    {
+      "type": "list",
+      "title": "Also worth *trying*",
+      "items": [
+        "Gloves when washing dishes",
+        "A humidifier in your bedroom",
+        "Thicker cream on the *driest* spots",
+        "Itch keeps you up at night? See a dermatologist"
+      ],
+      "photo": "humidifier"
+    },
+    {
+      "type": "app",
+      "title": "Body sorted? *Glowtrack* scans your face and tracks your *skin score* through the dry months.",
+      "screenshot": 0
+    }
+  ],
+  "tr": {
+    "title": "Kışın kaşınan cilt",
+    "caption": "Kaloriferin kuru havası, soğuk ve uzun sıcak duşlar üst üste binince birçok kişi için kış; kollarda, bacaklarda ve sırtta kaşıntı ve gerginlik demek. Küçük duş alışkanlıkları burada fark yaratıyor. Sen hangisinden vazgeçemiyorsun: uzun sıcak duş mu, kese mi? #ciltbakımı #ciltbakimi #kuruçilt #kışbakımı #skincare",
+    "slides": [
+      {
+        "text": "Cildin her kış *kaşınıyorsa*, bunu kaydet",
+        "sub": "2. madde muhtemelen en sevdiğin alışkanlık"
+      },
+      {
+        "title": "Duşu *kısa* ve ılık tut",
+        "body": "Ilık suyla 5–10 dakika yeterli. Uzun ve sıcak duş, zaten kuru olan cildin *yağını* alıp götürür."
+      },
+      {
+        "title": "Keseyi *şimdilik* bırak",
+        "body": "Kese ve sert lifler kışın kuruyan cildi tahriş eder. Şu an elin ve nazik bir duş jeli *yeterli*."
+      },
+      {
+        "title": "Cildin *nemliyken* nemlendir",
+        "body": "Havluyla hafifçe kurula, duştan sonraki birkaç dakika içinde parfümsüz kremini sür; suyu cildinde *tutmaya* yardım eder."
+      },
+      {
+        "title": "*Parfümsüz* ürün seç",
+        "body": "Kokulu duş jeli ve losyonlar kaşınan, hassas kış cildini rahatsız edebilir. Etikette *parfümsüz* ibaresine bak."
+      },
+      {
+        "title": "Bunları da *dene*",
+        "items": [
+          "Bulaşık yıkarken eldiven",
+          "Yatak odasında nemlendirici cihaz",
+          "En *kuru* yerlere daha yoğun krem",
+          "Kaşıntı uykunu bölüyorsa dermatoloğa git"
+        ]
+      },
+      {
+        "title": "Vücut tamam mı? *Işılda* yüzünü tarar, kuru aylar boyunca *cilt skorunu* takip eder."
+      }
+    ]
+  }
+}
