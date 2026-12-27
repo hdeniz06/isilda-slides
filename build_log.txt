@@ -1,18 +1,17 @@
-slide 1: pixabay px-8551487 (cosmetics)
-slide 2: pixabay px-3688219 (woman skincare)
-slide 3: reused pixabay photo
-slide 4: reused pixabay photo
-slide 5: reused pixabay photo
-slide 6: reused pixabay photo
+slide 1: pixabay px-5015990 (woman winter sweater)
+slide 2: pixabay px-8323895 (shower water)
+slide 3: pixabay px-4633117 (bath sponge)
+slide 4: pixabay px-4399322 (body lotion)
+slide 5: pixabay px-5581794 (lotion bottle)
+slide 6: no photo for 'humidifier', rendering without
 slide 7: app screenshot 0
 slide 7: app screenshot 0 (tr)
-rendered 2026-12-28-1-too-many-actives-if en+tr
-slide 1: reused pixabay photo
-slide 2: pixabay px-2583943 (face wash)
-slide 3: reused pixabay photo
-slide 4: reused pixabay photo
-slide 5: reused pixabay photo
-slide 6: reused pixabay photo
-slide 7: app screenshot 0
-slide 7: app screenshot 0 (tr)
-rendered 2026-12-28-2-washcloth-vs-fingertips en+tr
+rendered 2026-12-29-1-itchy-winter-skin en+tr
+slide 1: pixabay px-8472673 (new year party)
+slide 2: pixabay px-1547507 (removing makeup)
+slide 3: pixabay px-7233992 (glass of water)
+slide 4: pixabay px-2549125 (face cream jar)
+slide 5: pixabay px-3508365 (sunscreen)
+slide 6: app screenshot 0
+slide 6: app screenshot 0 (tr)
+rendered 2026-12-29-2-january-1-skin en+tr
