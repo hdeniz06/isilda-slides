@@ -1,16 +1,16 @@
-slide 1: pixabay px-1466631 (woman looking mirror)
-slide 2: pixabay px-775347 (woman face closeup)
-slide 3: pixabay px-3562927 (dry skin closeup)
-slide 4: pixabay px-8539164 (washing face sink)
-slide 5: no photo for 'face cream jar', rendering without
+slide 1: reused pixabay photo
+slide 2: reused pixabay photo
+slide 3: reused pixabay photo
+slide 4: reused pixabay photo
+slide 5: pixabay px-5705180 (moisturizer cream)
 slide 6: app screenshot 0
 slide 6: app screenshot 0 (tr)
 rendered 2026-12-30-1-skin-type-shifts en+tr
-slide 1: no photo for 'skincare products shelf', rendering without
-slide 2: pixabay px-7294279 (skincare routine woman)
-slide 3: pixabay px-5441158 (serum dropper bottle)
-slide 4: pixabay px-7292233 (calendar notebook)
-slide 5: pixabay px-1503256 (cosmetic bottles collection)
+slide 1: pixabay px-1951036 (skincare products)
+slide 2: reused pixabay photo
+slide 3: reused pixabay photo
+slide 4: reused pixabay photo
+slide 5: reused pixabay photo
 slide 6: app screenshot 0
 slide 6: app screenshot 0 (tr)
 rendered 2026-12-30-2-first-routine-wish en+tr

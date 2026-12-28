@@ -8638,5 +8638,23 @@
   "url": "https://pixabay.com/photos/bottle-perfume-glass-cork-nilang-1503256/",
   "photographer": "Passagere",
   "provider": "pixabay"
+ },
+ "px-5705180": {
+  "slideshow": "2026-12-30-1-skin-type-shifts",
+  "slide": 5,
+  "query": "moisturizer cream",
+  "src": "https://pixabay.com/get/gbd3173b983a0620b0814dea5d2cf80e48972c3bed324007cb7aeeb31aa4f6202b784c351d19f70a6e03017fdaeb548f502759c8b9083207263c282c4cda66f53_1280.jpg",
+  "url": "https://pixabay.com/photos/breakfast-waffles-fruit-milk-5705180/",
+  "photographer": "Tikovka1355",
+  "provider": "pixabay"
+ },
+ "px-1951036": {
+  "slideshow": "2026-12-30-2-first-routine-wish",
+  "slide": 1,
+  "query": "skincare products",
+  "src": "https://pixabay.com/get/g69d7a4be2c2872c00c4d51272d693bfaa1c5340f2f1e80ab20ab2343ec1e9865602fbd019f687bee9570b4f35b8987b8f085d50dab491f52f1f9f648f989e694_1280.jpg",
+  "url": "https://pixabay.com/photos/bees-wax-lip-balm-brown-lips-1951036/",
+  "photographer": "ljalbert",
+  "provider": "pixabay"
  }
 }
