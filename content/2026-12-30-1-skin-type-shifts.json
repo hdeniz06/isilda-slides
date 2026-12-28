@@ -1,0 +1,89 @@
+{
+  "id": "2026-12-30-1-skin-type-shifts",
+  "title": "Your skin type can change in winter",
+  "date": "2026-12-30",
+  "slot": 1,
+  "style": "photo",
+  "hook_formula": "F12",
+  "mentions_app": true,
+  "caption": "Skin type isn't a label you get once. Cold air, indoor heating, age and hormones can all change how your skin behaves, so the routine that worked in summer can feel wrong by December. Recheck before you buy anything new. Has your skin type changed this winter, or does it feel the same all year? #skincaretips #winterskincare #skintype #skintok",
+  "slides": [
+    {
+      "type": "hook",
+      "text": "Your skin type can *change* this winter",
+      "sub": "4 signs on slide 3",
+      "photo": "woman looking mirror"
+    },
+    {
+      "type": "point",
+      "num": 1,
+      "title": "Skin type isn't *fixed*",
+      "body": "Season, age, hormones and climate can all shift how oily or dry your skin feels. Last summer's routine might not fit *now*.",
+      "photo": "woman face closeup"
+    },
+    {
+      "type": "list",
+      "title": "Signs your routine no longer fits",
+      "items": [
+        "Tight right after *washing*",
+        "Flakes around your nose or brows",
+        "Oily by noon, *flaky* by night",
+        "Your usual products start to *sting*"
+      ],
+      "photo": "dry skin closeup"
+    },
+    {
+      "type": "point",
+      "num": 2,
+      "title": "Recheck with a *bare face*",
+      "body": "Wash with a gentle cleanser, apply nothing, wait 30 minutes. Notice how your T-zone and cheeks *feel*.",
+      "photo": "washing face sink"
+    },
+    {
+      "type": "point",
+      "num": 3,
+      "title": "Change *one* thing at a time",
+      "body": "Try a gentler cleanser or a richer night cream first. Swap everything at once and you won't know what *helped*.",
+      "photo": "face cream jar"
+    },
+    {
+      "type": "app",
+      "title": "Winter skin, different needs. *Glowtrack* scans your skin and builds a routine *to match*.",
+      "screenshot": 0
+    }
+  ],
+  "tr": {
+    "title": "Cilt tipin kışın değişebilir",
+    "caption": "Cilt tipi bir kere öğrenip geçtiğin bir etiket değil. Soğuk hava, kalorifer, yaş ve hormonlar cildinin davranışını değiştirebilir; yazın işe yarayan rutin aralıkta ters gelebilir. Yeni bir şey almadan önce cildini yeniden kontrol et. Senin cilt tipin bu kış değişti mi, yoksa bütün yıl aynı mı? #ciltbakımı #ciltbakimi #kışcildi #ciltbakımırutini #skincare",
+    "slides": [
+      {
+        "text": "Cilt tipin bu kış *değişebilir*",
+        "sub": "4 işaret 3. slaytta"
+      },
+      {
+        "title": "Cilt tipi *sabit* değil",
+        "body": "Mevsim, yaş, hormonlar ve iklim cildinin ne kadar yağlı ya da kuru hissettiğini değiştirebilir. Yazın uyan rutin şimdi *uymayabilir*."
+      },
+      {
+        "title": "Rutinin artık uymuyorsa",
+        "items": [
+          "Yıkar yıkamaz *gerginlik*",
+          "Burun ve kaş çevresinde pullanma",
+          "Öğlen yağlı, akşam *pul pul*",
+          "Hep kullandığın ürün *yakmaya* başladı"
+        ]
+      },
+      {
+        "title": "*Çıplak cilt* testiyle kontrol et",
+        "body": "Nazik bir temizleyiciyle yıka, hiçbir şey sürme, 30 dakika bekle. T bölgen ve yanakların nasıl *hissediyor*, bak."
+      },
+      {
+        "title": "Her seferinde *tek* şeyi değiştir",
+        "body": "Önce daha nazik bir temizleyici ya da daha zengin bir gece kremi dene. Hepsini birden değiştirirsen neyin *işe yaradığını* bilemezsin."
+      },
+      {
+        "title": "Kış cildi başka şeyler ister. *Işılda* cildini tarar ve ona *uygun* bir rutin hazırlar."
+      }
+    ]
+  }
+}

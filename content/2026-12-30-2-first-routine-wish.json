@@ -1,0 +1,80 @@
+{
+  "id": "2026-12-30-2-first-routine-wish",
+  "title": "First routine: what I wish I knew",
+  "date": "2026-12-30",
+  "slot": 2,
+  "style": "photo",
+  "hook_formula": "F10",
+  "mentions_app": true,
+  "caption": "Starting a skincare routine for the new year? The most common beginner mistake isn't the wrong product, it's too many products at once. Start small, add slowly and give things time before you judge them. What's the one thing you wish someone had told you before your first routine? #skincareforbeginners #skincaretips #newyear #skincareroutine #skintok",
+  "slides": [
+    {
+      "type": "hook",
+      "text": "Wish I knew this before my *first routine*",
+      "sub": "#4 saves you money",
+      "photo": "skincare products shelf"
+    },
+    {
+      "type": "point",
+      "num": 1,
+      "title": "Start with *3 basics*",
+      "body": "Gentle cleanser, moisturizer, and sunscreen in the morning. Get those steady before adding any *serum*.",
+      "photo": "skincare routine woman"
+    },
+    {
+      "type": "point",
+      "num": 2,
+      "title": "Add *one* product at a time",
+      "body": "Give each new product a couple of weeks alone. Add three at once and a reaction has no clear *suspect*.",
+      "photo": "serum dropper bottle"
+    },
+    {
+      "type": "point",
+      "num": 3,
+      "title": "Results take *weeks*, not days",
+      "body": "Most products need consistent use over several weeks. Judging after three days mostly measures your *patience*.",
+      "photo": "calendar notebook"
+    },
+    {
+      "type": "point",
+      "num": 4,
+      "title": "Someone else's routine isn't *yours*",
+      "body": "A viral 10-step routine was built for someone else's skin. Copying it is how drawers fill with *unused* bottles.",
+      "photo": "cosmetic bottles collection"
+    },
+    {
+      "type": "app",
+      "title": "First routine this January? I built *Glowtrack* to scan your skin and build a *simple* one.",
+      "screenshot": 0
+    }
+  ],
+  "tr": {
+    "title": "İlk rutinim: keşke bilseydim",
+    "caption": "Yeni yılda cilt bakımına mı başlıyorsun? Yeni başlayanların en sık hatası yanlış ürün değil, aynı anda çok fazla ürün. Küçük başla, yavaş ekle ve karar vermeden önce ürünlere zaman tanı. İlk rutinine başlamadan önce 'keşke bilseydim' dediğin şey ne oldu? #ciltbakımı #ciltbakimi #yenibaşlayanlar #yeniyıl #skincare",
+    "slides": [
+      {
+        "text": "İlk rutinimden önce *keşke* bunları bilseydim",
+        "sub": "4. madde paranı korur"
+      },
+      {
+        "title": "*3 temel* adımla başla",
+        "body": "Nazik temizleyici, nemlendirici ve sabahları güneş kremi. Bunlar oturmadan *serum* eklemeye kalkma."
+      },
+      {
+        "title": "Her seferinde *tek* ürün ekle",
+        "body": "Her yeni ürüne birkaç hafta tek başına şans ver. Üçünü birden eklersen bir tepki olduğunda *suçluyu* bulamazsın."
+      },
+      {
+        "title": "Sonuç *haftalar* sürer, günler değil",
+        "body": "Çoğu ürün birkaç hafta düzenli kullanım ister. Üç günde karar vermek sadece *sabrını* ölçer."
+      },
+      {
+        "title": "Başkasının rutini *senin* değil",
+        "body": "Viral 10 adımlık rutin başka birinin cildine göre kurulmuş. Kopyalarsan çekmecen *yarım kalmış* şişelerle dolar."
+      },
+      {
+        "title": "İlk rutinine bu ocak mı başlıyorsun? *Işılda*'yı cildini tarayıp *sade* bir rutin kurman için geliştirdim."
+      }
+    ]
+  }
+}
