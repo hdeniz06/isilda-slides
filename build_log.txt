@@ -1,16 +1,16 @@
-slide 1: reused pixabay photo
-slide 2: reused pixabay photo
-slide 3: reused pixabay photo
-slide 4: reused pixabay photo
-slide 5: pixabay px-5705180 (moisturizer cream)
+slide 1: pixabay px-7744486 (woman spraying perfume)
+slide 2: pixabay px-7775485 (perfume bottle)
+slide 3: pixabay px-6242562 (woman wearing scarf)
+slide 4: pixabay px-7387540 (woman shaving legs)
+slide 5: pixabay px-2525184 (perfume collection)
 slide 6: app screenshot 0
 slide 6: app screenshot 0 (tr)
-rendered 2026-12-30-1-skin-type-shifts en+tr
-slide 1: pixabay px-1951036 (skincare products)
-slide 2: reused pixabay photo
-slide 3: reused pixabay photo
-slide 4: reused pixabay photo
-slide 5: reused pixabay photo
+rendered 2026-12-31-1-perfume-wrong-spot en+tr
+slide 1: pixabay px-2090213 (woman applying body lotion)
+slide 2: pixabay px-857830 (shaving legs bathroom)
+slide 3: pixabay px-4887139 (bathroom skincare shelf)
+slide 4: pixabay px-841167 (sunscreen on arm)
+slide 5: pixabay px-890887 (body cream jar)
 slide 6: app screenshot 0
 slide 6: app screenshot 0 (tr)
-rendered 2026-12-30-2-first-routine-wish en+tr
+rendered 2026-12-31-2-body-acids-mistakes en+tr
