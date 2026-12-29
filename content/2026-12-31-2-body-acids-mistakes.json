@@ -1,0 +1,89 @@
+{
+  "id": "2026-12-31-2-body-acids-mistakes",
+  "title": "Face acids on your body: 3 mistakes",
+  "date": "2026-12-31",
+  "slot": 2,
+  "style": "photo",
+  "hook_formula": "F2",
+  "mentions_app": true,
+  "caption": "Face acids on the body are on a lot of 2027 trend lists. They can be a nice step for rough arms or legs, but body skin can still get irritated, and AHAs can make skin more sensitive to the sun. Start slow, skip freshly shaved skin and cover up bare areas. Have you tried an acid on your body yet? #bodycare #skincaretips #aha #skincare2027 #skintok",
+  "slides": [
+    {
+      "type": "hook",
+      "text": "3 mistakes with *face acids* on your body",
+      "sub": "#3 matters even in winter",
+      "photo": "woman applying body lotion"
+    },
+    {
+      "type": "point",
+      "num": 1,
+      "title": "Using them right after *shaving*",
+      "body": "Freshly shaved legs or underarms sting easily. Use acids on nights you *don't* shave, or wait a day.",
+      "photo": "shaving legs bathroom"
+    },
+    {
+      "type": "point",
+      "num": 2,
+      "title": "Going *daily* from day one",
+      "body": "Start two or three times a week on clean, dry skin. Build up only if your skin stays *comfortable*.",
+      "photo": "bathroom skincare shelf"
+    },
+    {
+      "type": "point",
+      "num": 3,
+      "title": "Skipping *sun protection* on bare skin",
+      "body": "Per the FDA, AHAs can raise sun sensitivity, during use and for a week after. Protect exposed arms, hands and *chest*.",
+      "photo": "sunscreen on arm"
+    },
+    {
+      "type": "list",
+      "title": "Starting *gently*",
+      "items": [
+        "Pick *one* area first",
+        "Skip broken or irritated skin",
+        "Don't stack it with a *scrub*",
+        "Moisturize after it absorbs"
+      ],
+      "photo": "body cream jar"
+    },
+    {
+      "type": "app",
+      "title": "New acid this year? I built *Glowtrack* to scan your skin and track how it *responds*.",
+      "screenshot": 0
+    }
+  ],
+  "tr": {
+    "title": "Yüz asitleri vücutta: 3 hata",
+    "caption": "Yüz asitlerini vücutta kullanmak 2027 trend listelerinin çoğunda. Pürüzlü kollar ya da bacaklar için güzel bir adım olabilir ama vücut cildi de tahriş olabilir ve AHA'lar cildi güneşe karşı daha hassas yapabilir. Yavaş başla, yeni tıraş olmuş cilde sürme ve açıkta kalan yerleri koru. Sen vücudunda asit denedin mi? #ciltbakımı #ciltbakimi #vücutbakımı #aha #bodycare",
+    "slides": [
+      {
+        "text": "Yüz asitlerini *vücuduna* sürerken 3 hata",
+        "sub": "3. madde kışın da geçerli"
+      },
+      {
+        "title": "*Tıraştan* hemen sonra sürmek",
+        "body": "Yeni tıraş olmuş bacak ya da koltuk altı kolayca yanar. Asidi tıraş *olmadığın* akşamlara sakla ya da bir gün bekle."
+      },
+      {
+        "title": "İlk günden *her gün* kullanmak",
+        "body": "Temiz ve kuru cilde haftada iki üç kez başla. Cildin *rahat* kalıyorsa yavaş yavaş artır."
+      },
+      {
+        "title": "Açık yerlerde *güneş korumasını* atlamak",
+        "body": "FDA'ya göre AHA'lar kullanım boyunca ve sonraki bir hafta güneş hassasiyetini artırabilir. Kollarını, ellerini ve *göğsünü* koru."
+      },
+      {
+        "title": "*Yavaş* başlamak için",
+        "items": [
+          "Önce *tek* bir bölge seç",
+          "Tahriş olmuş ya da yaralı cilde sürme",
+          "Aynı akşam *peeling* yapma",
+          "Emildikten sonra nemlendir"
+        ]
+      },
+      {
+        "title": "Yeni yılda yeni asit mi? *Işılda*'yı cildini tarayıp nasıl *tepki* verdiğini takip etmen için geliştirdim."
+      }
+    ]
+  }
+}

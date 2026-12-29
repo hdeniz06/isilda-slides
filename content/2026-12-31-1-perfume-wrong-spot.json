@@ -1,0 +1,89 @@
+{
+  "id": "2026-12-31-1-perfume-wrong-spot",
+  "title": "Perfume: the wrong spot",
+  "date": "2026-12-31",
+  "slot": 1,
+  "style": "photo",
+  "hook_formula": "F1",
+  "mentions_app": true,
+  "caption": "Getting ready for New Year's Eve? Fragrance is a common cause of allergic skin reactions, and spraying it straight onto your neck puts it right on delicate skin. Your clothes hold scent too, so you can still smell amazing at midnight. Where do you usually spray your perfume? #perfumetok #sensitiveskin #skincaretips #newyearseve #skintok",
+  "slides": [
+    {
+      "type": "hook",
+      "text": "You're probably spraying perfume in the *wrong spot*",
+      "sub": "especially if your neck gets itchy",
+      "photo": "woman spraying perfume"
+    },
+    {
+      "type": "point",
+      "num": 1,
+      "title": "Fragrance is a *common* trigger",
+      "body": "Fragrance is one of the common causes of allergic skin reactions. Itchy or red patches right where you spray are a *clue*.",
+      "photo": "perfume bottle"
+    },
+    {
+      "type": "point",
+      "num": 2,
+      "title": "Try your *clothes* instead",
+      "body": "A mist on your scarf, collar or coat keeps the scent close and off your skin. Test a hidden spot first, some fabrics *stain*.",
+      "photo": "woman wearing scarf"
+    },
+    {
+      "type": "point",
+      "num": 3,
+      "title": "Skip *freshly* shaved or exfoliated skin",
+      "body": "Right after shaving, an acid or a retinoid, skin stings more easily. Spray somewhere *else* that night.",
+      "photo": "woman shaving legs"
+    },
+    {
+      "type": "list",
+      "title": "Trying a *new* scent?",
+      "items": [
+        "Spray it on *clothes* first",
+        "Watch your skin for a day or two",
+        "Note any itch where you spray",
+        "Keep your skincare *fragrance-free* if it reacts"
+      ],
+      "photo": "perfume collection"
+    },
+    {
+      "type": "app",
+      "title": "Perfume on your coat tonight? *Glowtrack* scans your skin and builds a *gentle* routine.",
+      "screenshot": 0
+    }
+  ],
+  "tr": {
+    "title": "Parfüm: yanlış yer",
+    "caption": "Yılbaşı gecesi için hazırlanıyor musun? Koku, alerjik cilt tepkilerinin yaygın nedenlerinden biri ve parfümü doğrudan boynuna sıkmak onu tam da hassas cildin üstüne koyuyor. Kıyafetin de kokuyu tutar, yani gece yarısı yine harika kokarsın. Sen parfümünü genelde nereye sıkıyorsun? #ciltbakımı #ciltbakimi #hassascilt #yılbaşı #perfumetok",
+    "slides": [
+      {
+        "text": "Parfümünü büyük ihtimalle *yanlış yere* sıkıyorsun",
+        "sub": "hele boynun kaşınıyorsa"
+      },
+      {
+        "title": "Koku *yaygın* bir tetikleyici",
+        "body": "Koku, alerjik cilt tepkilerinin yaygın nedenlerinden biri. Tam sıktığın yerde kaşıntı ya da kızarıklık varsa bu bir *ipucu*."
+      },
+      {
+        "title": "*Kıyafetine* sık",
+        "body": "Şalına, yakana ya da montuna bir fıs: koku yanında kalır, cildine değmez. Önce görünmeyen bir yerde dene, bazı kumaşlar *leke* yapar."
+      },
+      {
+        "title": "Tıraş ya da peeling sonrası *oraya* sıkma",
+        "body": "Tıraştan, asitten ya da retinoidden hemen sonra cilt daha kolay yanar. O akşam parfümü *başka* bir yere sık."
+      },
+      {
+        "title": "*Yeni* bir koku mu deniyorsun?",
+        "items": [
+          "Önce *kıyafetine* sık",
+          "Bir iki gün cildini gözle",
+          "Sıktığın yerde kaşıntı var mı, bak",
+          "Tepki verirse cilt bakımını *kokusuz* seç"
+        ]
+      },
+      {
+        "title": "Bu akşam parfüm montunda mı? *Işılda* cildini tarar ve sana *nazik* bir rutin kurar."
+      }
+    ]
+  }
+}
