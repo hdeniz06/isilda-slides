@@ -1,16 +1,8 @@
-slide 1: pixabay px-5078746 (body lotion pump bottle)
-slide 2: pixabay px-5377835 (lotion on hand)
-slide 3: no photo for 'face cream jar', rendering without
-slide 4: pixabay px-4947355 (petroleum jelly jar)
-slide 5: pixabay px-10093781 (woman applying face cream)
+slide 1: reused pixabay photo
+slide 2: reused pixabay photo
+slide 3: pixabay px-2592595 (cream jar)
+slide 4: reused pixabay photo
+slide 5: reused pixabay photo
 slide 6: app screenshot 0
 slide 6: app screenshot 0 (tr)
 rendered 2027-01-01-1-lotion-cream-ointment en+tr
-slide 1: pixabay px-2535318 (coconut oil jar)
-slide 2: pixabay px-4974728 (woman looking mirror skin)
-slide 3: pixabay px-7304926 (woman touching face)
-slide 4: pixabay px-9717302 (applying hand cream)
-slide 5: pixabay px-9984909 (skincare bottles bathroom)
-slide 6: app screenshot 0
-slide 6: app screenshot 0 (tr)
-rendered 2027-01-01-2-coconut-oil-face en+tr
