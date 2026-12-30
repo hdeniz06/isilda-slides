@@ -1,0 +1,89 @@
+{
+  "id": "2027-01-01-2-coconut-oil-face",
+  "title": "Coconut oil on your face",
+  "date": "2027-01-01",
+  "slot": 2,
+  "style": "photo",
+  "hook_formula": "F3",
+  "mentions_app": true,
+  "caption": "Coconut oil gets passed around as an all-natural face moisturizer, but it's known for clogging pores, and on its own it doesn't add water to dry skin. It can still be a nice pick for elbows, shins and hands. If you break out easily, keep it off your face. Have you ever tried coconut oil on your face? #skincaretips #coconutoil #skincaremyths #acneproneskin #skintok",
+  "slides": [
+    {
+      "type": "hook",
+      "text": "Stop putting *coconut oil* on your face",
+      "sub": "unless slide 4 is you",
+      "photo": "coconut oil jar"
+    },
+    {
+      "type": "point",
+      "num": 1,
+      "title": "It's known for *clogging pores*",
+      "body": "Coconut oil is one of the oils best known for clogging pores. If you break out easily, it can mean more *blackheads* and bumps.",
+      "photo": "woman looking mirror skin"
+    },
+    {
+      "type": "point",
+      "num": 2,
+      "title": "Oil alone isn't a *moisturizer*",
+      "body": "Oil seals in what's already there but adds no water. Used alone, dry winter skin can still feel *tight* underneath.",
+      "photo": "woman touching face"
+    },
+    {
+      "type": "point",
+      "num": 3,
+      "title": "Where it *can* work",
+      "body": "Elbows, shins and hands usually handle it fine, and so can very dry skin that rarely breaks out. Patch test *first*.",
+      "photo": "applying hand cream"
+    },
+    {
+      "type": "list",
+      "title": "For your face, *try this* instead",
+      "items": [
+        "A fragrance-free moisturizer",
+        "*Non-comedogenic* on the label",
+        "Squalane if you like an oil feel",
+        "Save coconut oil for your *body*"
+      ],
+      "photo": "skincare bottles bathroom"
+    },
+    {
+      "type": "app",
+      "title": "Swapping your face oil? *Glowtrack* scans your skin and tracks your score *week to week*.",
+      "screenshot": 0
+    }
+  ],
+  "tr": {
+    "title": "Yüzde hindistan cevizi yağı",
+    "caption": "Hindistan cevizi yağı doğal bir yüz nemlendiricisi diye çok önerilir ama gözenek tıkamasıyla bilinir ve tek başına kuru cilde su katmaz. Dirsek, bacak ve eller için yine güzel bir seçenek olabilir. Kolay sivilcelenen bir cildin varsa yüzünden uzak tut. Sen hiç yüzüne hindistan cevizi yağı sürdün mü? #ciltbakımı #ciltbakimi #ciltbakımımitleri #sivilce #skincare",
+    "slides": [
+      {
+        "text": "*Hindistan cevizi yağını* yüzüne sürmeyi bırak",
+        "sub": "4. slayt sensen hariç"
+      },
+      {
+        "title": "Gözenek *tıkamasıyla* bilinir",
+        "body": "Hindistan cevizi yağı, gözenek tıkamasıyla en çok bilinen yağlardan. Kolay sivilcelenen bir cildin varsa daha fazla *siyah nokta* ve sivilce demek olabilir."
+      },
+      {
+        "title": "Tek başına yağ *nemlendirmez*",
+        "body": "Yağ ciltteki nemi hapseder ama su eklemez. Tek başına kullanınca kuru kış cildi altta yine *gergin* kalabilir."
+      },
+      {
+        "title": "*İşe yarayabileceği* yerler",
+        "body": "Dirsek, bacak ve eller genelde sorun çıkarmaz, sivilceye yatkın olmayan çok kuru ciltler de öyle. Önce *yama testi* yap."
+      },
+      {
+        "title": "Yüzün için *bunları* dene",
+        "items": [
+          "Parfümsüz bir nemlendirici",
+          "Etikette *non-komedojenik* ibaresi",
+          "Yağ hissi seviyorsan skualan",
+          "Hindistan cevizi yağını *vücuduna* sakla"
+        ]
+      },
+      {
+        "title": "Yüz yağını mı değiştiriyorsun? *Işılda* cildini tarar ve skorunu *hafta hafta* takip eder."
+      }
+    ]
+  }
+}

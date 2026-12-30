@@ -1,0 +1,89 @@
+{
+  "id": "2027-01-01-1-lotion-cream-ointment",
+  "title": "Lotion vs cream vs ointment",
+  "date": "2027-01-01",
+  "slot": 1,
+  "style": "photo",
+  "hook_formula": "F7",
+  "mentions_app": true,
+  "caption": "Lotion, cream and ointment can share the same ingredients, but the texture changes how long the moisture stays. Light pump lotions fade fast in dry winter air, while thicker creams and ointments hold on longer. Match the texture to your skin and the spot you're treating. Which one is on your shelf right now? #skincaretips #winterskincare #moisturizer #dryskin #skintok",
+  "slides": [
+    {
+      "type": "hook",
+      "text": "Lotion, cream or ointment: which works *harder*?",
+      "sub": "#3 is the winter one",
+      "photo": "body lotion pump bottle"
+    },
+    {
+      "type": "point",
+      "num": 1,
+      "title": "*Lotion*: light and fast",
+      "body": "Mostly water, easy to spread, usually in a *pump*. Great for oily skin or humid days, but it fades fast in dry air.",
+      "photo": "lotion on hand"
+    },
+    {
+      "type": "point",
+      "num": 2,
+      "title": "*Cream*: the everyday middle",
+      "body": "Thicker, usually in a jar or tube. More oil than a lotion, so it holds moisture *longer* on dry winter skin.",
+      "photo": "face cream jar"
+    },
+    {
+      "type": "point",
+      "num": 3,
+      "title": "*Ointment*: the strongest seal",
+      "body": "Mostly oil, little or no water, like petrolatum. It protects best but feels *greasy*. Think lips, dry patches, rough hands.",
+      "photo": "petroleum jelly jar"
+    },
+    {
+      "type": "list",
+      "title": "How to pick this *winter*",
+      "items": [
+        "Oily face: a light lotion",
+        "Dry face: a cream, morning and night",
+        "Rough patches: a thin *ointment* layer at night",
+        "Apply right after washing, while skin is *damp*"
+      ],
+      "photo": "woman applying face cream"
+    },
+    {
+      "type": "app",
+      "title": "Pump, jar or tube? *Glowtrack* scans your skin and builds a routine for *today's* skin.",
+      "screenshot": 0
+    }
+  ],
+  "tr": {
+    "title": "Losyon, krem, merhem",
+    "caption": "Losyon, krem ve merhem aynı içerikleri taşıyabilir ama doku, nemin ciltte ne kadar kalacağını değiştirir. Pompalı hafif losyonlar kuru kış havasında çabuk uçar, yoğun krem ve merhemler nemi daha uzun tutar. Dokuyu cildine ve bakım yaptığın bölgeye göre seç. Şu an rafında hangisi var? #ciltbakımı #ciltbakimi #kışbakımı #nemlendirici #skincare",
+    "slides": [
+      {
+        "text": "Losyon, krem, merhem: hangisi daha *güçlü*?",
+        "sub": "3. kışın en çok işine yarayan"
+      },
+      {
+        "title": "*Losyon*: hafif ve hızlı",
+        "body": "Çoğu su, kolay yayılır, genelde *pompalı* şişede. Yağlı cilde ve nemli günlere iyi gelir ama kuru havada çabuk uçar."
+      },
+      {
+        "title": "*Krem*: her günün dengesi",
+        "body": "Daha yoğun, genelde kavanoz ya da tüpte. Losyondan fazla yağ içerir, kuru kış cildinde nemi *daha uzun* tutar."
+      },
+      {
+        "title": "*Merhem*: en güçlü koruma",
+        "body": "Neredeyse tamamen yağ, vazelin gibi. En iyi korur ama *yağlı* his bırakır. Dudaklar, kuru bölgeler ve çatlak eller için ideal."
+      },
+      {
+        "title": "Bu kış nasıl *seçersin*?",
+        "items": [
+          "Yağlı yüz: hafif bir losyon",
+          "Kuru yüz: sabah akşam krem",
+          "Pürüzlü bölgeler: gece ince bir kat *merhem*",
+          "Yüzünü yıkadıktan hemen sonra, cilt *nemliyken* sür"
+        ]
+      },
+      {
+        "title": "Pompa mı, kavanoz mu, tüp mü? *Işılda* cildini tarar ve *bugünkü* cildine göre rutin oluşturur."
+      }
+    ]
+  }
+}
