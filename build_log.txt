@@ -1,16 +1,16 @@
-slide 1: pixabay px-7744486 (woman spraying perfume)
-slide 2: pixabay px-7775485 (perfume bottle)
-slide 3: pixabay px-6242562 (woman wearing scarf)
-slide 4: pixabay px-7387540 (woman shaving legs)
-slide 5: pixabay px-2525184 (perfume collection)
+slide 1: pixabay px-5078746 (body lotion pump bottle)
+slide 2: pixabay px-5377835 (lotion on hand)
+slide 3: no photo for 'face cream jar', rendering without
+slide 4: pixabay px-4947355 (petroleum jelly jar)
+slide 5: pixabay px-10093781 (woman applying face cream)
 slide 6: app screenshot 0
 slide 6: app screenshot 0 (tr)
-rendered 2026-12-31-1-perfume-wrong-spot en+tr
-slide 1: pixabay px-2090213 (woman applying body lotion)
-slide 2: pixabay px-857830 (shaving legs bathroom)
-slide 3: pixabay px-4887139 (bathroom skincare shelf)
-slide 4: pixabay px-841167 (sunscreen on arm)
-slide 5: pixabay px-890887 (body cream jar)
+rendered 2027-01-01-1-lotion-cream-ointment en+tr
+slide 1: pixabay px-2535318 (coconut oil jar)
+slide 2: pixabay px-4974728 (woman looking mirror skin)
+slide 3: pixabay px-7304926 (woman touching face)
+slide 4: pixabay px-9717302 (applying hand cream)
+slide 5: pixabay px-9984909 (skincare bottles bathroom)
 slide 6: app screenshot 0
 slide 6: app screenshot 0 (tr)
-rendered 2026-12-31-2-body-acids-mistakes en+tr
+rendered 2027-01-01-2-coconut-oil-face en+tr
