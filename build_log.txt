@@ -1,16 +1,8 @@
-slide 1: pixabay px-1370998 (shower head water)
-slide 2: pixabay px-8227622 (bar of soap)
-slide 3: pixabay px-4399823 (rinsing hands water)
-slide 4: pixabay px-4865368 (liquid soap bottle)
-slide 5: pixabay px-11931 (bathroom towels shelf)
-slide 6: app screenshot 0
-slide 6: app screenshot 0 (tr)
-rendered 2027-01-02-1-soap-where-needed en+tr
-slide 1: pixabay px-10625300 (serum dropper face)
-slide 2: pixabay px-7364456 (water drops leaf)
-slide 3: pixabay px-4836088 (woman looking mirror)
-slide 4: pixabay px-2894875 (beauty clinic)
-slide 5: no photo for 'skincare serum bottle', rendering without
+slide 1: reused pixabay photo
+slide 2: reused pixabay photo
+slide 3: reused pixabay photo
+slide 4: reused pixabay photo
+slide 5: pixabay px-1433656 (cosmetic bottles)
 slide 6: app screenshot 0
 slide 6: app screenshot 0 (tr)
 rendered 2027-01-02-2-hyaluronic-acid-myth en+tr
