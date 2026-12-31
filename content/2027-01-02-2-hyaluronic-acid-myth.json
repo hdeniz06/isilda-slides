@@ -1,0 +1,89 @@
+{
+  "id": "2027-01-02-2-hyaluronic-acid-myth",
+  "title": "Hyaluronic acid, myth check",
+  "date": "2027-01-02",
+  "slot": 2,
+  "style": "photo",
+  "hook_formula": "F5",
+  "mentions_app": true,
+  "caption": "Hyaluronic acid gets sold like a wrinkle filler in a bottle, but on your skin it works as a humectant: it holds water in the top layers. That hydration can make lines look softer for a while, and it fades as skin dries out. Injected fillers are a different thing entirely. What did you think hyaluronic acid serum did? #hyaluronicacid #skincaremyths #skincaretips #hydration #skintok",
+  "slides": [
+    {
+      "type": "hook",
+      "text": "Hyaluronic acid won't *fill* your fine lines",
+      "sub": "here's what it actually does",
+      "photo": "serum dropper face"
+    },
+    {
+      "type": "point",
+      "num": 1,
+      "title": "It's a *humectant*",
+      "body": "Hyaluronic acid pulls water into the top layers of skin and holds it there. That's hydration, not *rebuilding*.",
+      "photo": "water drops leaf"
+    },
+    {
+      "type": "point",
+      "num": 2,
+      "title": "The plump is *temporary*",
+      "body": "Well-hydrated skin can make fine lines look softer for a while. As skin dries out again, that effect *fades*.",
+      "photo": "woman looking mirror"
+    },
+    {
+      "type": "point",
+      "num": 3,
+      "title": "Fillers are a *different* thing",
+      "body": "Injected fillers can use hyaluronic acid too, but a professional places them under the skin. A serum stays on the *surface*.",
+      "photo": "beauty clinic"
+    },
+    {
+      "type": "list",
+      "title": "What it's *actually* good for",
+      "items": [
+        "Dehydrated, *tight* skin",
+        "Damp skin, moisturizer on top",
+        "Most skin types",
+        "Not a swap for SPF or *retinoids*"
+      ],
+      "photo": "skincare serum bottle"
+    },
+    {
+      "type": "app",
+      "title": "Plump today, or real change? *Glowtrack* scans your skin and tracks your score *over weeks*.",
+      "screenshot": 0
+    }
+  ],
+  "tr": {
+    "title": "Hyalüronik asit miti",
+    "caption": "Hyalüronik asit şişede kırışıklık dolgusu gibi satılıyor ama cilde sürülünce bir nem tutucu olarak çalışıyor: suyu üst katmanlarda tutuyor. Bu nem ince çizgileri bir süre daha yumuşak gösterebilir, cilt kurudukça da etkisi geçer. Enjeksiyonla yapılan dolgu ise bambaşka bir şey. Sen hyalüronik asit serumunun ne yaptığını düşünüyordun? #ciltbakımı #ciltbakimi #hyalüronikasit #ciltbakımımitleri #skincare",
+    "slides": [
+      {
+        "text": "Hyalüronik asit ince çizgileri *doldurmaz*",
+        "sub": "aslında ne yaptığı içeride"
+      },
+      {
+        "title": "O bir *nem tutucu*",
+        "body": "Hyalüronik asit suyu cildin üst katmanlarına çeker ve orada tutar. Bu nemlendirmek demek, cildi *yeniden yapmak* değil."
+      },
+      {
+        "title": "Dolgunluk *geçici*",
+        "body": "İyi nemlenen cilt ince çizgileri bir süre daha yumuşak gösterebilir. Cilt yeniden kurudukça bu etki *kaybolur*."
+      },
+      {
+        "title": "Dolgu *bambaşka* bir şey",
+        "body": "Enjeksiyonla yapılan dolgular da hyalüronik asit içerebilir ama bunu cildin altına bir uzman uygular. Serum *yüzeyde* kalır."
+      },
+      {
+        "title": "Asıl *işe yaradığı* yerler",
+        "items": [
+          "Susuz kalmış, *gergin* cilt",
+          "Nemli cilde sür, üstüne nemlendirici",
+          "Çoğu cilt tipine uyar",
+          "SPF'nin ya da retinoidin *yerini* tutmaz"
+        ]
+      },
+      {
+        "title": "Bir günlük dolgunluk mu, gerçek değişim mi? *Işılda* cildini tarar ve skorunu *haftalarca* takip eder."
+      }
+    ]
+  }
+}

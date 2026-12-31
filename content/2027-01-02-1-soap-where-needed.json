@@ -1,0 +1,89 @@
+{
+  "id": "2027-01-02-1-soap-where-needed",
+  "title": "Soap only where you need it",
+  "date": "2027-01-02",
+  "slot": 1,
+  "style": "photo",
+  "hook_formula": "F6",
+  "mentions_app": true,
+  "caption": "Lathering your whole body every day can leave winter skin tighter and itchier than it needs to be. Soap matters most on the sweaty spots, and the rest usually does fine with a lukewarm rinse and a moisturizer after. Do you soap up head to toe every shower, or just the essentials? #skincaretips #bodycare #winterskin #dryskin #showerroutine",
+  "slides": [
+    {
+      "type": "hook",
+      "text": "Most of your body doesn't need *soap* daily",
+      "sub": "slide 2 shows where it does",
+      "photo": "shower head water"
+    },
+    {
+      "type": "point",
+      "num": 1,
+      "title": "Soap goes *where it counts*",
+      "body": "Underarms, groin, feet, and anywhere sweaty or visibly dirty. That's where a cleanser really earns its place every day.",
+      "photo": "bar of soap"
+    },
+    {
+      "type": "point",
+      "num": 2,
+      "title": "The rest? A *rinse* is enough",
+      "body": "Arms, legs and back usually do fine with lukewarm water most days. Extra soap there can leave winter skin *tighter*.",
+      "photo": "rinsing hands water"
+    },
+    {
+      "type": "point",
+      "num": 3,
+      "title": "Pick a *gentler* wash",
+      "body": "Fragrance-free, soap-free cleansers are usually kinder to dry skin than classic bar soap. A *small* amount goes far.",
+      "photo": "liquid soap bottle"
+    },
+    {
+      "type": "list",
+      "title": "Still do these *every time*",
+      "items": [
+        "Lukewarm water, not hot",
+        "*Short* showers, around 5–10 minutes",
+        "Moisturize within a few minutes",
+        "Worked out? Wash the *sweaty* spots"
+      ],
+      "photo": "bathroom towels shelf"
+    },
+    {
+      "type": "app",
+      "title": "Showering smarter now? For your face, *Glowtrack* scans your skin and builds a *gentle* routine.",
+      "screenshot": 0
+    }
+  ],
+  "tr": {
+    "title": "Sabun sadece gereken yere",
+    "caption": "Her duşta bütün vücudu sabunlamak kışın cildi olması gerekenden daha gergin ve kaşıntılı bırakabilir. Sabun en çok terleyen bölgelerde gerekli; gerisi çoğu gün ılık suyla durulanıp ardından nemlendirilince gayet rahat eder. Sen her duşta baştan aşağı sabunlanıyor musun, yoksa sadece gereken yerleri mi? #ciltbakımı #ciltbakimi #vücutbakımı #kurucilt #skincare",
+    "slides": [
+      {
+        "text": "Vücudunun çoğu her gün *sabun* istemez",
+        "sub": "2. slayt nerede istediğini gösteriyor"
+      },
+      {
+        "title": "Sabun *gereken yere*",
+        "body": "Koltuk altı, kasık, ayaklar ve terleyen ya da gözle görülür kirli her yer. Temizleyici asıl orada işe yarar."
+      },
+      {
+        "title": "Gerisine *ılık su* yeter",
+        "body": "Kollar, bacaklar ve sırt çoğu gün ılık suyla durulanınca rahat eder. Oraya fazla sabun kışın cildi *gerer*."
+      },
+      {
+        "title": "Daha *nazik* bir temizleyici seç",
+        "body": "Parfümsüz, sabunsuz temizleyiciler kuru cilde klasik kalıp sabundan genelde daha naziktir. *Az* miktar yeter."
+      },
+      {
+        "title": "Bunlar *her duşta* geçerli",
+        "items": [
+          "Sıcak değil, ılık su",
+          "*Kısa* duş, 5–10 dakika civarı",
+          "Birkaç dakika içinde nemlendir",
+          "Spor yaptıysan *terleyen* yerleri yıka"
+        ]
+      },
+      {
+        "title": "Duş rutinin değişti mi? Yüzün için *Işılda* cildini tarar ve sana *nazik* bir rutin çıkarır."
+      }
+    ]
+  }
+}
