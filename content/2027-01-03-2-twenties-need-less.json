@@ -1,0 +1,89 @@
+{
+  "id": "2027-01-03-2-twenties-need-less",
+  "title": "In your 20s? Your routine needs less",
+  "date": "2027-01-03",
+  "slot": 2,
+  "style": "photo",
+  "hook_formula": "F8",
+  "mentions_app": true,
+  "caption": "A lot of 2027 predictions say skincare is moving away from age-based anti-aging. In your 20s, your skin type matters more than your birth year, and a gentle cleanser, moisturizer and daily SPF cover most routines. How many products are in your routine right now? #skincareroutine #skincaretips #spf #minimalskincare #skintok",
+  "slides": [
+    {
+      "type": "hook",
+      "text": "In your *20s*? Your routine needs less",
+      "sub": "#3 is the one that counts most",
+      "photo": "young woman mirror skincare"
+    },
+    {
+      "type": "point",
+      "num": 1,
+      "title": "Age isn't a *skin type*",
+      "body": "Oily, dry, acne-prone or sensitive matters more than your birth year. Shop for your skin, not the *age* on the box.",
+      "photo": "skincare products flatlay"
+    },
+    {
+      "type": "point",
+      "num": 2,
+      "title": "A serum stack isn't *required*",
+      "body": "A gentle cleanser, moisturizer and sunscreen cover most routines. Add one active only if you have a *specific* goal.",
+      "photo": "face cream jar"
+    },
+    {
+      "type": "point",
+      "num": 3,
+      "title": "Daily SPF does the *heavy lifting*",
+      "body": "Sun exposure is a major cause of visible skin aging. Broad-spectrum SPF 30+ every morning is the step *not to skip*.",
+      "photo": "sunscreen on face"
+    },
+    {
+      "type": "list",
+      "title": "A *simple* 20s routine",
+      "items": [
+        "AM: cleanse, moisturize, *SPF*",
+        "PM: cleanse, moisturize",
+        "One active, if you want one",
+        "Give it *weeks* before judging"
+      ],
+      "photo": "morning bathroom routine"
+    },
+    {
+      "type": "app",
+      "title": "Skin first, age second. *Glowtrack* scans your skin and matches your routine *to it*.",
+      "screenshot": 0
+    }
+  ],
+  "tr": {
+    "title": "20'lerde rutinine daha azı yeter",
+    "caption": "2027 tahminlerinin çoğu, cilt bakımının yaşa göre anti-aging anlayışından uzaklaştığını söylüyor. 20'li yaşlarda cilt tipin doğum yılından daha önemli; nazik bir temizleyici, nemlendirici ve her gün güneş kremi çoğu rutini karşılar. Senin rutininde şu an kaç ürün var? #ciltbakımı #ciltbakimi #güneşkremi #sadebakım #skincareroutine",
+    "slides": [
+      {
+        "text": "20'lerde misin? Rutinine *daha azı* yeter",
+        "sub": "3. madde en önemlisi"
+      },
+      {
+        "title": "Yaş bir *cilt tipi* değil",
+        "body": "Yağlı, kuru, akneye yatkın ya da hassas olman doğum yılından daha önemli. Kutudaki *yaşa* değil, cildine göre seç."
+      },
+      {
+        "title": "Serum yığınına *gerek yok*",
+        "body": "Nazik bir temizleyici, nemlendirici ve güneş kremi çoğu rutini karşılar. *Belirli* bir hedefin varsa tek bir aktif ekle."
+      },
+      {
+        "title": "Asıl işi *güneş kremi* yapar",
+        "body": "Güneş, görünür cilt yaşlanmasının başlıca nedenlerinden. Her sabah geniş spektrumlu SPF 30+ *atlanmaz*."
+      },
+      {
+        "title": "20'lerde *sade* bir rutin",
+        "items": [
+          "Sabah: temizle, nemlendir, *SPF*",
+          "Akşam: temizle, nemlendir",
+          "İstersen tek bir aktif",
+          "Karar vermeden önce *haftalarca* dene"
+        ]
+      },
+      {
+        "title": "Önce cildin, sonra yaşın. *Işılda* cildini tarar ve rutinini *ona göre* kurar."
+      }
+    ]
+  }
+}

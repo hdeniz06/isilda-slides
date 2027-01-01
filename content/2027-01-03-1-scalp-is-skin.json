@@ -1,0 +1,100 @@
+{
+  "id": "2027-01-03-1-scalp-is-skin",
+  "title": "Your scalp is skin too",
+  "date": "2027-01-03",
+  "slot": 1,
+  "style": "photo",
+  "hook_formula": "F6",
+  "mentions_app": true,
+  "caption": "Scalp care is showing up on a lot of 2027 trend lists, and it makes sense: your scalp is skin, with oil glands and buildup of its own. Washing the scalp gently, rinsing well and covering up on long sunny days are easy wins. Do you actually wash your scalp, or just your hair? #scalpcare #haircare #skincaretips #skintok",
+  "slides": [
+    {
+      "type": "hook",
+      "text": "The skin you *never* put skincare on",
+      "sub": "#2 is where you burn first",
+      "photo": "woman washing hair shower"
+    },
+    {
+      "type": "point",
+      "num": 1,
+      "title": "Your scalp is *skin* too",
+      "body": "It has pores and oil glands like your face. Oil, dead skin and product can *build up* there between washes.",
+      "photo": "woman hair closeup"
+    },
+    {
+      "type": "point",
+      "num": 2,
+      "title": "Your *part line* can sunburn",
+      "body": "Hair doesn't fully cover a wide part. On long days outside, a *hat* protects your scalp.",
+      "photo": "woman wearing sun hat"
+    },
+    {
+      "type": "point",
+      "num": 3,
+      "title": "Dry shampoo isn't a *wash*",
+      "body": "It soaks up oil but leaves it on your scalp. Wash your hair regularly so it doesn't *pile up*.",
+      "photo": "hair spray bottle"
+    },
+    {
+      "type": "point",
+      "num": 4,
+      "title": "Fingertips, *not* nails",
+      "body": "Nails can scratch your scalp. Massage shampoo in *gently* with the pads of your fingers.",
+      "photo": "shampoo hair massage"
+    },
+    {
+      "type": "list",
+      "title": "Scalp *basics*",
+      "items": [
+        "Shampoo the *scalp*, not the ends",
+        "Rinse out every bit of product",
+        "Lukewarm water, not *hot*",
+        "Hat on long sunny days"
+      ],
+      "photo": "shampoo bottles bathroom"
+    },
+    {
+      "type": "app",
+      "title": "Treating your scalp like skin? *Glowtrack* scans your face and gives you a *skin score*.",
+      "screenshot": 0
+    }
+  ],
+  "tr": {
+    "title": "Saç derin de cilt",
+    "caption": "Saç derisi bakımı 2027 trend listelerinin çoğunda ve çok mantıklı: saç derin de bir cilt, kendi yağ bezleri ve birikintisi var. Saç derini nazikçe yıkamak, iyice durulamak ve uzun güneşli günlerde şapka takmak kolay kazançlar. Sen saç derini mi yıkıyorsun, yoksa sadece saçını mı? #ciltbakımı #ciltbakimi #saçbakımı #saçderisi #scalpcare",
+    "slides": [
+      {
+        "text": "Bakım yapmayı unuttuğun cilt: *saç derin*",
+        "sub": "2. madde ilk yanan yer"
+      },
+      {
+        "title": "Saç derin de *cilt*",
+        "body": "Yüzün gibi gözenekleri ve yağ bezleri var. Yağ, ölü deri ve ürün kalıntısı iki yıkama arasında orada *birikir*."
+      },
+      {
+        "title": "Saç ayrımın *güneşte yanar*",
+        "body": "Saçın geniş bir ayrımı tam kapatmaz. Dışarıda uzun kalacaksan *şapka* saç derini korur."
+      },
+      {
+        "title": "Kuru şampuan *yıkamak* değil",
+        "body": "Yağı emer ama saç derinde bırakır. Birikmesin diye saçını düzenli *yıka*."
+      },
+      {
+        "title": "Tırnakla değil, *parmak uçlarıyla*",
+        "body": "Tırnaklar saç derini çizebilir. Şampuanı parmak uçlarınla *nazikçe* masaj yaparak dağıt."
+      },
+      {
+        "title": "Saç derisi için *temel* kurallar",
+        "items": [
+          "Şampuanı *diplere* sür, uçlara değil",
+          "Ürünü iyice durula",
+          "Sıcak değil, *ılık* su",
+          "Uzun güneşli günlerde şapka"
+        ]
+      },
+      {
+        "title": "Saç derine cilt gibi bakıyorsan yüzünü de unutma: *Işılda* cildini tarar ve sana *cilt skoru* verir."
+      }
+    ]
+  }
+}
