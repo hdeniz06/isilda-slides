@@ -1,18 +1,9 @@
-slide 1: pixabay px-1010656 (skincare product label)
-slide 2: pixabay px-7097764 (toner bottle cotton pad)
-slide 3: pixabay px-9921178 (face cream texture)
-slide 4: pixabay px-7474084 (woman reading product bottle)
-slide 5: pixabay px-8437008 (winter snow window)
-slide 6: pixabay px-4421378 (skincare bottles shelf)
-slide 7: app screenshot 0
-slide 7: app screenshot 0 (tr)
-rendered 2027-01-04-1-not-every-alcohol en+tr
-slide 1: pixabay px-4807648 (sunscreen bottle)
-slide 2: pixabay px-10531368 (sunscreen cream fingers)
-slide 3: no photo for 'woman applying sunscreen face', rendering without
-slide 4: pixabay px-4965460 (cream tube bathroom)
-slide 5: pixabay px-6167396 (woman neck skincare)
-slide 6: pixabay px-7698753 (winter walk sunny)
+slide 1: reused pixabay photo
+slide 2: reused pixabay photo
+slide 3: pixabay px-10609904 (woman applying cream)
+slide 4: reused pixabay photo
+slide 5: reused pixabay photo
+slide 6: reused pixabay photo
 slide 7: app screenshot 0
 slide 7: app screenshot 0 (tr)
 rendered 2027-01-04-2-too-little-sunscreen en+tr
