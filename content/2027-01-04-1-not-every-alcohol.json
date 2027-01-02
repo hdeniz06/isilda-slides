@@ -1,0 +1,100 @@
+{
+  "id": "2027-01-04-1-not-every-alcohol",
+  "title": "Not every alcohol dries skin",
+  "date": "2027-01-04",
+  "slot": 1,
+  "style": "photo",
+  "hook_formula": "F5",
+  "mentions_app": true,
+  "caption": "Seeing \"alcohol\" on an ingredient list doesn't automatically mean a product will dry you out. Fast-evaporating alcohols like alcohol denat. can feel tight in winter, while fatty alcohols like cetyl and cetearyl are what make many creams soft and thick. Have you ever tossed a product just because it said alcohol? #skincaretips #ingredientcheck #winterskincare #dryskin #skintok",
+  "slides": [
+    {
+      "type": "hook",
+      "text": "Not every *alcohol* on your label dries skin",
+      "sub": "#2 is in most of your creams",
+      "photo": "skincare product label"
+    },
+    {
+      "type": "point",
+      "num": 1,
+      "title": "*Drying* alcohols have short names",
+      "body": "Alcohol denat., ethanol, SD alcohol and isopropyl alcohol evaporate fast. High on the list, they can leave skin feeling *tight*.",
+      "photo": "toner bottle cotton pad"
+    },
+    {
+      "type": "point",
+      "num": 2,
+      "title": "*Fatty* alcohols are the opposite",
+      "body": "Cetyl, cetearyl and stearyl alcohol are waxy ingredients that soften skin and give creams their *thick* texture.",
+      "photo": "face cream texture"
+    },
+    {
+      "type": "point",
+      "num": 3,
+      "title": "Check *where* it sits",
+      "body": "Ingredients are listed from most to least. A drying alcohol near the top matters more than one near the *end*.",
+      "photo": "woman reading product bottle"
+    },
+    {
+      "type": "point",
+      "num": 4,
+      "title": "Winter makes it *more* noticeable",
+      "body": "Cold, dry air already pulls moisture from your skin. That's why alcohol-heavy toners are worth *limiting* until spring.",
+      "photo": "winter snow window"
+    },
+    {
+      "type": "list",
+      "title": "Quick *label* check",
+      "items": [
+        "Cetyl, cetearyl, stearyl: *keep*",
+        "Alcohol denat. near the top: *think twice*",
+        "Tight after using it? Try a gentler formula",
+        "Oily skin may handle a little fine"
+      ],
+      "photo": "skincare bottles shelf"
+    },
+    {
+      "type": "app",
+      "title": "Tight after toner? I built *Glowtrack* to scan your skin and build a *gentler* routine.",
+      "screenshot": 0
+    }
+  ],
+  "tr": {
+    "title": "Her alkol cildi kurutmaz",
+    "caption": "İçerik listesinde \"alcohol\" görmek, ürünün cildini kurutacağı anlamına gelmiyor. Alcohol denat. gibi hızla buharlaşan alkoller kışın gerginlik yapabilir; cetyl ve cetearyl gibi yağ alkolleri ise kremlere o yumuşak, yoğun kıvamı veren içerikler. Sen de sırf \"alkol\" yazıyor diye bir ürünü kenara attın mı? #ciltbakımı #ciltbakimi #kışbakımı #kurucilt #skincaretips",
+    "slides": [
+      {
+        "text": "Etiketteki her *alkol* cildi kurutmaz",
+        "sub": "2. madde çoğu kreminde var"
+      },
+      {
+        "title": "*Kurutan* alkollerin adı kısa",
+        "body": "Alcohol denat., ethanol, SD alcohol ve isopropyl alcohol hızla buharlaşır. Listenin başındaysa cildi *gerebilir*."
+      },
+      {
+        "title": "*Yağ alkolleri* tam tersi",
+        "body": "Cetyl, cetearyl ve stearyl alcohol cildi yumuşatan mumsu içeriklerdir. Kremlere o *yoğun* kıvamı onlar verir."
+      },
+      {
+        "title": "*Nerede* yazdığına bak",
+        "body": "İçerikler çoktan aza doğru sıralanır. Listenin başındaki kurutan alkol, sondakinden çok daha *önemlidir*."
+      },
+      {
+        "title": "Kışın *daha çok* hissedilir",
+        "body": "Soğuk ve kuru hava zaten cildin nemini çeker. Bu yüzden alkolü yüksek tonikleri bahara kadar *azaltmaya* değer."
+      },
+      {
+        "title": "Hızlı *etiket* kontrolü",
+        "items": [
+          "Cetyl, cetearyl, stearyl: *sorun yok*",
+          "Başlarda alcohol denat.: *bir düşün*",
+          "Sonrasında gerginlik mi? Daha nazik bir ürün dene",
+          "Yağlı cilt az miktarı sorunsuz kaldırabilir"
+        ]
+      },
+      {
+        "title": "Tonikten sonra cildin geriliyor mu? *Işılda*'yı cildini tarayıp daha *nazik* bir rutin kurmak için geliştirdim."
+      }
+    ]
+  }
+}

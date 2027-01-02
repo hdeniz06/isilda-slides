@@ -1,0 +1,91 @@
+{
+  "id": "2027-01-04-2-too-little-sunscreen",
+  "title": "Too little sunscreen signs",
+  "date": "2027-01-04",
+  "slot": 2,
+  "style": "photo",
+  "hook_formula": "F4",
+  "mentions_app": true,
+  "caption": "The SPF number on your bottle is measured with a generous layer, so a tiny dot gives you less protection than the label suggests. Winter is when most of us get stingy with sunscreen, even though UV doesn't take the season off. How long does one tube of sunscreen last you? #sunscreen #spf #skincaretips #winterskincare #skintok",
+  "slides": [
+    {
+      "type": "hook",
+      "text": "You're using *too little* sunscreen if…",
+      "sub": "#3 happens every winter",
+      "photo": "sunscreen bottle"
+    },
+    {
+      "type": "point",
+      "num": 1,
+      "title": "One *pea-sized* dot covers your face",
+      "body": "SPF is tested with a generous layer. A common guide for face and neck: two finger-lengths of *sunscreen*.",
+      "photo": "sunscreen cream fingers"
+    },
+    {
+      "type": "point",
+      "num": 2,
+      "title": "It's rubbed in within *seconds*",
+      "body": "If it disappears instantly, the layer is probably thin. Spread it evenly and add a *second* layer if needed.",
+      "photo": "woman applying sunscreen face"
+    },
+    {
+      "type": "point",
+      "num": 3,
+      "title": "One tube lasts *all winter*",
+      "body": "Daily face and neck use goes through a tube fairly fast. If yours lasts months, you're likely using *less* than you think.",
+      "photo": "cream tube bathroom"
+    },
+    {
+      "type": "point",
+      "num": 4,
+      "title": "Your *ears and neck* get skipped",
+      "body": "The sun doesn't stop at your jawline. Ears, neck and hairline need sunscreen too, and they're the spots people *forget*.",
+      "photo": "woman neck skincare"
+    },
+    {
+      "type": "point",
+      "num": 5,
+      "title": "You never *reapply* outside",
+      "body": "Spending hours outdoors? Reapply about every two hours, and right after sweating or swimming.",
+      "photo": "winter walk sunny"
+    },
+    {
+      "type": "app",
+      "title": "Two finger-lengths, every morning. *Glowtrack* scans your skin and builds your routine, *SPF step* included.",
+      "screenshot": 0
+    }
+  ],
+  "tr": {
+    "title": "Güneş kremini az sürmenin işaretleri",
+    "caption": "Şişedeki SPF değeri bol bir katmanla ölçülüyor; yani minicik bir nokta, etikette yazandan daha az koruma sağlıyor. Kışın çoğumuz güneş kremini cimri cimri sürüyoruz, oysa UV kışın tatile çıkmıyor. Senin bir tüp güneş kremin ne kadar sürede bitiyor? #güneşkremi #ciltbakımı #ciltbakimi #kışbakımı #spf",
+    "slides": [
+      {
+        "text": "Güneş kremini *az* sürüyorsun, eğer…",
+        "sub": "3. madde her kış oluyor"
+      },
+      {
+        "title": "Yüzüne *bezelye* kadar sürüyorsun",
+        "body": "SPF bol bir katmanla test edilir. Yüz ve boyun için bilinen ölçü: *iki parmak* boyu güneş kremi."
+      },
+      {
+        "title": "Saniyeler içinde *kayboluyor*",
+        "body": "Anında yok oluyorsa katman muhtemelen ince. Eşit şekilde yay, gerekirse *ikinci kat* sür."
+      },
+      {
+        "title": "Bir tüp *bütün kışı* çıkarıyor",
+        "body": "Yüze ve boyna her gün sürülen krem epey hızlı biter. Aylarca bitmiyorsa muhtemelen sandığından *az* sürüyorsun."
+      },
+      {
+        "title": "*Kulak ve boyun* atlanıyor",
+        "body": "Güneş çene hattında durmaz. Kulaklar, boyun ve saç çizgisi de krem ister; en çok *unutulan* yerler de buralar."
+      },
+      {
+        "title": "Dışarıda hiç *yenilemiyorsun*",
+        "body": "Saatlerce dışarıdaysan yaklaşık iki saatte bir, terledikten ya da yüzdükten hemen sonra *yeniden* sür."
+      },
+      {
+        "title": "Her sabah iki parmak. *Işılda* cildini tarar ve sabah rutinini *güneş kremi* adımıyla birlikte kurar."
+      }
+    ]
+  }
+}
